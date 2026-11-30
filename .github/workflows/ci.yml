@@ -100,6 +100,41 @@ jobs:
     steps:
       - uses: actions/checkout@v4
 
+      # The newest Xcode on the runner, and not the default one.
+      #
+      # The image's default is Xcode 16.4, and its SwiftPM refuses a
+      # dependency whose manifest declares swift-tools-version 6.2: the
+      # PostHog SDK does, from 4.x on, and the error it gives is a
+      # dependency-resolution failure rather than anything that names the
+      # toolchain. The runner has Xcode 26 installed as well, so the
+      # toolchain is picked here instead of waited for.
+      #
+      # This also brings CI closer to the machine the release is built on,
+      # which has Swift 6.3 and the macOS 26 SDK: the app has been built
+      # against that SDK for the releases, while CI was still building it
+      # against the 15.5 one.
+      - name: Select the newest Xcode
+        run: |
+          set -euo pipefail
+          version="$(ls -d /Applications/Xcode_*.app \
+            | sed 's|.*/Xcode_||; s|\.app$||' \
+            | awk -F. '$1 >= 26' \
+            | sort -V | tail -1)"
+          if [ -z "$version" ]; then
+            echo "::error::No Xcode 26 or newer on this runner." >&2
+            ls -d /Applications/Xcode_*.app >&2
+            exit 1
+          fi
+          echo "Using Xcode $version"
+          echo "DEVELOPER_DIR=/Applications/Xcode_${version}.app/Contents/Developer" >> "$GITHUB_ENV"
+
+      # The toolchain the tests actually ran on, in the log, so a failure is
+      # read against the compiler that produced it rather than a guess.
+      - name: Toolchain
+        run: |
+          swift --version
+          xcodebuild -version
+
       # The minifier rewrites somebody's code before it is published, and it
       # has broken a share twice by changing what the code meant.
       - name: Swift tests
