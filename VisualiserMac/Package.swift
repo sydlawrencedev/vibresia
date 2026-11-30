@@ -26,7 +26,7 @@ let package = Package(
         .executable(name: "VibresiaWatcher", targets: ["AudioVaneWatcher"])
     ],
     dependencies: [
-        .package(url: "https://github.com/PostHog/posthog-ios.git", from: "3.58.0"),
+        .package(url: "https://github.com/PostHog/posthog-ios.git", from: "4.0.2"),
         // The test framework. It ships with Xcode, but this machine has only
         // the Command Line Tools, and the minifier's tests are the ones that
         // have to run.
