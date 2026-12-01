@@ -19,7 +19,7 @@ Recurring dates:
 - **Eight weeks after launch**: decide which `later` rows in
   `content/url-plan.csv` to build, from impressions.
 
-## 2026-12-01 (not yet deployed): the November 2026 Search Console review
+## 2026-12-01 (deployed 2026-12-01): the November 2026 Search Console review
 
 The monthly review for November 2026 (issue 65) is the site's second month of
 data: 1,574 impressions and 46 clicks in the page table, and 256 impressions in
@@ -113,6 +113,23 @@ in `/sitemaps/comparisons.xml`, return their own canonical, carry
 hub. Nothing is wrong with them: they went live on 2026-11-02 and 2026-11-03,
 so they are a month old. Checking whether Google has indexed them needs URL
 Inspection, which this session could not run.
+
+### Checked live on 2026-12-01
+
+Every changed URL returns 200 with the new title, description and H1: the
+four referee pages, the Apple Music page, the VLC page and the Synesthesia
+page. The "iTunes visualizer on Mac" heading is on the Apple Music page, the
+first paragraph of both question pages links to the hub, and the "syneshtesia"
+answer is on the Synesthesia page.
+
+All four sitemaps serve, and the `lastmod` dates for the six changed URLs
+moved to 2026-12-01. Googlebot, GPTBot and ClaudeBot get 200. `llms.txt` is
+unchanged and byte-for-byte identical to the tree (MD5
+`396c093cccd4062e85cc74a70e6da2a3`). A `.html` URL still redirects to the
+clean URL with a 307.
+
+The sitemap is worth re-submitting in Search Console by hand, because the
+`lastmod` dates moved. That needs an account, so it was not done here.
 
 ## 2026-11-04 (deployed 2026-11-04): Parachord, on the list and with a page
 
