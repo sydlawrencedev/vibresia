@@ -176,10 +176,10 @@ on search pages, `/ingest` analytics proxy in the Worker.
 
 ## Next
 
-1. The November 2026 Search Console review's changes are deployed and checked
-   live (2026-12-01). Four referee pages had their title and description
-   rewritten (`/comparison/qlab-vs-resolume`, `/comparison/vmix-vs-resolume`,
-   `/comparison/touchdesigner-vs-after-effects`,
+1. The November 2026 Search Console review (issue 65, closed 2026-12-01) had
+   its changes deployed and checked live. Four referee pages had their title
+   and description rewritten (`/comparison/qlab-vs-resolume`,
+   `/comparison/vmix-vs-resolume`, `/comparison/touchdesigner-vs-after-effects`,
    `/comparison/resolume-vs-touchdesigner`), the Apple Music page gained the
    "iTunes visualizer on Mac" section and a hub link in its first paragraph,
    the VLC page's first paragraph now says "VLC visualizations" and "download"
