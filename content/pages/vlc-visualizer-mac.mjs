@@ -13,7 +13,7 @@ export default (h) => {
         title: "VLC Visualizations on Mac: How to Turn Them On",
         description: "VLC for Mac has built-in visualisations: Audio, then Visualizations. Here's how to turn them on, what they show, and what to use for every other app.",
         h1: "How to use VLC's visualizer on a Mac",
-        answer: `VLC for Mac has visualisations built in: play some audio, then choose Audio, then Visualizations, and pick one. They're effects on VLC's own audio, so they show what VLC is playing and nothing else. For visuals that follow Spotify, a browser or any other app as well, use one that listens to the Mac's sound: Vibresia, which we make, is free.`,
+        answer: `VLC visualizations are built into VLC for Mac: play some audio, then choose Audio, then Visualizations, and pick one. There is no separate visualiser to download, the visualisations come with the app. They're effects on VLC's own audio, so they show what VLC is playing and nothing else. For visuals that follow Spotify, a browser or any other app as well, use one that listens to the Mac's sound: Vibresia, which we make, is free, and <a href="/blog/best-music-visualizer-for-mac-2026">the best music visualizer for Mac in 2026</a> compares what there is.`,
         own: {
             h2: "What VLC's visualisations are",
             html: `<p>VideoLAN's documentation lists the effects in VLC's visualizer as scope, spectrum, spectrometer and VU meter, with spectrum the default. They're drawn in a separate video window while the audio plays. If you're playing a music file in VLC and want something on screen, they're already there and free.</p>
@@ -36,6 +36,6 @@ export default (h) => {
     <p>Open it, play something, then choose Audio, then Visualizations, and pick the effect you want.</p>`,
     });
 
-    page.updatedISO = "2026-11-22";
+    page.updatedISO = "2026-12-01";
     return page;
 };

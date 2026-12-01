@@ -5,12 +5,12 @@
 // USD, as the records list them: never converted.
 export default (h) => ({
     slug: "resolume-vs-touchdesigner", template: "2b",
-    publishedISO: "2026-11-02", updatedISO: "2026-11-02",
-    title: "Resolume vs TouchDesigner (2026): Which Should You Use?",
-    description: "Resolume is a VJ application; TouchDesigner is a node-based programming environment. Prices, free versions and who each one suits.",
+    publishedISO: "2026-11-02", updatedISO: "2026-12-01",
+    title: "Resolume vs TouchDesigner (2026): Which for Live Visuals?",
+    description: "Resolume or TouchDesigner for live visuals? A VJ application against a node-based environment. Prices, free versions and who each one suits.",
     eyebrow: "Resolume vs TouchDesigner",
     breadcrumb: "Resolume vs TouchDesigner",
-    h1: "Resolume vs TouchDesigner: a VJ application or a programming environment?",
+    h1: "Resolume vs TouchDesigner: a VJ application or a node-based environment?",
     answer: `Pick ${h.link("resolume")} if you want a ready-made VJ application for playing video to screens and projectors at a gig or a venue. Pick ${h.link("touchdesigner")} if you want to build your own live visuals, installations or interactive pieces from nodes, and don't mind building before anything plays. They're different kinds of tool, but both are used for live visuals, which is why people starting out often weigh one against the other.`,
     cta: "Try Vibresia free",
     connections: true,

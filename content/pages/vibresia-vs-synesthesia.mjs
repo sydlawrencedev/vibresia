@@ -11,7 +11,7 @@ export default (h) => ({
     template: "2c",
     versus: "synesthesia",
     publishedISO: "2026-11-02",
-    updatedISO: "2026-11-22",
+    updatedISO: "2026-12-01",
     title: "Synesthesia Alternative for Mac: Vibresia vs Synesthesia",
     description: `Want Synesthesia's visuals at home without paying ${h.cost("synesthesia", "Standard")}? Vibresia is a free app for whatever is playing, with a beta on Windows. Here's where each one wins.`,
     eyebrow: "Synesthesia alternative",
@@ -58,7 +58,7 @@ export default (h) => ({
     faq: [
         {
             q: "Is there a free alternative to Synesthesia?",
-            a: "For watching your own music on a Mac, yes: Vibresia is free with every feature and no watermark. For live performance, Synesthesia's free version works without time limit, with its logo on the video output.",
+            a: `For watching your own music on a Mac, yes: Vibresia is free with every feature and no watermark. For live performance, Synesthesia's free version works without time limit, with its logo on the video output. If you searched for "syneshtesia alternative", that is this app under a common misspelling: Synesthesia is the live one, Vibresia is the free one for listening at home.`,
         },
         {
             q: "Can Vibresia replace Synesthesia for VJing?",

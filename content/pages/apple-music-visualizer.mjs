@@ -11,13 +11,13 @@ export default (h) => ({
     hub: true,
     app: "apple-music",
     publishedISO: "2026-11-02",
-    updatedISO: "2026-11-22",
+    updatedISO: "2026-12-01",
     title: "Does Apple Music Have a Visualizer? Yes, on Mac. Here's How",
     description: "Apple Music's visualiser is in the Music app on a Mac: Window, then Visualizer. It only works with the Music app. Here's what works with every app.",
     eyebrow: "Music visualizers on Mac",
     breadcrumb: "Apple Music visualizer",
     h1: "Does Apple Music have a visualizer?",
-    answer: `Yes, on a Mac. Open the Music app, play a song, and choose Window, then Visualizer. It only visualises songs playing in the Music app, though, so it stops when you switch to Spotify, a browser or anything else. For visuals that follow every app, use one that listens to the Mac's sound: Vibresia, which we make, is free. Try a Vibresia scene below, live in this page.`,
+    answer: `Yes, on a Mac. Open the Music app, play a song, and choose Window, then Visualizer. It only visualises songs playing in the Music app, though, so it stops when you switch to Spotify, a browser or anything else. For visuals that follow every app, use one that listens to the Mac's sound: Vibresia, which we make, is free, and <a href="/blog/best-music-visualizer-for-mac-2026">the best music visualizer for Mac in 2026</a> compares what there is. Try a Vibresia scene below, live in this page.`,
     cta: "Get Vibresia free for every app",
     sections: [
         {
@@ -26,9 +26,9 @@ export default (h) => ({
     <p>${h.limit("apple-music-visualizer")}. That's the catch: it's a feature of the Music app, so it's only there for Apple Music and your own library in that app.</p>`,
         },
         {
-            h2: "Looking for the iTunes visualizer?",
+            h2: "iTunes visualizer on Mac: Apple's own, under the name people still type",
             html: `<p>If you searched for iTunes, what you want is Apple's own: ${h.rec("apple-music-visualizer").tagline.replace(/^The/, "the")} ${h.strength("apple-music-visualizer", 0).replace(/>/g, "&gt;")}. ${h.strength("apple-music-visualizer", 1).replace(/^Effects/, "The effects")}, and ${h.strength("apple-music-visualizer", 2).replace(/^Can/, "it can").replace(/>/g, "&gt;")}.</p>
-    <p>Its one limit is the one that catches people out. ${h.limit("apple-music-visualizer")}. If all your music is in the Music app, you will never meet that limit. If some of your music is in Spotify, a browser or another app, <a href="/blog/best-music-visualizer-for-mac-2026">the best music visualizer for Mac in 2026</a> compares what there is, including the ones that follow whatever is playing.</p>`,
+    <p>There is no iTunes visualizer to download separately and nothing to install: the iTunes visualizer on Mac is that effect, and it is free because it is part of the app. Its one limit is the one that catches people out. ${h.limit("apple-music-visualizer")}. If all your music is in the Music app, you will never meet that limit. If some of your music is in Spotify, a browser or another app, <a href="/blog/best-music-visualizer-for-mac-2026">the best music visualizer for Mac in 2026</a> compares what there is, including the ones that follow whatever is playing.</p>`,
         },
         {
             h2: "A visualiser for every music app",

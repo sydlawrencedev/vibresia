@@ -5,12 +5,12 @@
 // euros, so they are never converted.
 export default (h) => ({
     slug: "qlab-vs-resolume", template: "2b",
-    publishedISO: "2026-11-02", updatedISO: "2026-11-02",
-    title: "QLab vs Resolume (2026): Which for Live Shows?",
-    description: "QLab or Resolume for a live show? Show control against a VJ application. Prices, what each does and who each one suits, from each maker's own pages.",
+    publishedISO: "2026-11-02", updatedISO: "2026-12-01",
+    title: "QLab vs Resolume (2026): Licence Cost and Which to Use",
+    description: "QLab or Resolume for a live show? QLab cues sound, video and lights on Mac; Resolume is a VJ app. Licence prices and who each one suits.",
     eyebrow: "Live show compared",
     breadcrumb: "QLab vs Resolume",
-    h1: "QLab vs Resolume: show control or a VJ application?",
+    h1: "QLab vs Resolume: show control or a VJ application, and what it costs?",
     answer: `If you are running a designed show, where a technical director presses GO and cues fire in order across sound, video, lighting and the rest of the rig, pick ${h.link("qlab")}: Full-Featured is ${h.cost("qlab", "Full-Featured, Audio and Video and Lighting")} once, and it runs on a Mac. If you are performing video to a room, triggering clips and effects as the music goes, pick ${h.link("resolume")}: Avenue is ${h.cost("resolume", "Avenue")} and it runs on ${h.platforms("resolume")}. They overlap in one place, which is a Mac user with a rig who wants to know whether a show system or a VJ application is the right shape for the evening.`,
     cta: "Try Vibresia free",
     connections: true,

@@ -5,9 +5,9 @@
 // converted.
 export default (h) => ({
     slug: "touchdesigner-vs-after-effects", template: "2b",
-    publishedISO: "2026-11-03", updatedISO: "2026-11-03",
-    title: "TouchDesigner vs After Effects (2026): Which for Visuals?",
-    description: "TouchDesigner or After Effects for visuals? A live environment against a compositing application. Prices, what each does and who each one suits.",
+    publishedISO: "2026-11-03", updatedISO: "2026-12-01",
+    title: "TouchDesigner vs After Effects (2026): Which for Live Visuals?",
+    description: "TouchDesigner or After Effects for live visuals? One draws in real time, the other renders finished video. Prices and who each one suits.",
     eyebrow: "Creative tools compared",
     breadcrumb: "TouchDesigner vs After Effects",
     h1: "TouchDesigner vs After Effects: a live system or a rendered film?",

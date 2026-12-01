@@ -19,6 +19,101 @@ Recurring dates:
 - **Eight weeks after launch**: decide which `later` rows in
   `content/url-plan.csv` to build, from impressions.
 
+## 2026-12-01 (not yet deployed): the November 2026 Search Console review
+
+The monthly review for November 2026 (issue 65) is the site's second month of
+data: 1,574 impressions and 46 clicks in the page table, and 256 impressions in
+the query table, so most queries have one to twenty impressions and none
+reaches fifty. Nothing below is a proven fix; every change is a direction the
+review gave, to be checked next month. Source: Search Console
+(`sc-domain:vibresia.com`), tables `googlesearchconsole_search_analytics_by_page`,
+`_by_query` and `_by_query_page`, November 2026.
+
+### Titles and descriptions on four referee pages
+
+A query at position 1 to 20 with impressions and a click-through rate below
+what that position earns is a title problem, not a ranking problem (docs/seo.md,
+Phase 3). Each title below now carries the query's wording and promises the
+answer the page already gives.
+
+| URL | Impressions | Clicks | Title before | Title after |
+| --- | --- | --- | --- | --- |
+| `/comparison/qlab-vs-resolume` | 59 | 0 | QLab vs Resolume (2026): Which for Live Shows? | QLab vs Resolume (2026): Licence Cost and Which to Use |
+| `/comparison/vmix-vs-resolume` | 84 | 0 | vMix vs Resolume (2026): Switcher or VJ Software? | Resolume vs vMix (2026): Switcher or VJ Software? |
+| `/comparison/touchdesigner-vs-after-effects` | 81 | 1 | TouchDesigner vs After Effects (2026): Which for Visuals? | TouchDesigner vs After Effects (2026): Which for Live Visuals? |
+| `/comparison/resolume-vs-touchdesigner` | 59 | 0 | Resolume vs TouchDesigner (2026): Which Should You Use? | Resolume vs TouchDesigner (2026): Which for Live Visuals? |
+
+- QLab's page ranked first for "qlab license cost" and was clicked zero times,
+  so the title names the cost and the H1 asks for it: "QLab vs Resolume: show
+  control or a VJ application, and what it costs?"
+- vMix's page now leads with the order that ranked better: "resolume vs vmix"
+  sat at 4.3 and "vmix vs resolume" at 5.0. The URL and the breadcrumb keep
+  the pair's own order, which is what `resolume-vs-vdmx` already does.
+- Every description was rewritten to one shape: the question in the reader's
+  words, the difference in a sentence, then prices and who each one suits.
+- Every title is 65 characters or fewer and every description 160 or fewer,
+  which is what the generator's own validator enforces.
+
+### The iTunes visualizer, and the Mac hub
+
+`/blog/apple-music-visualizer` sat at position 15.5 with 238 impressions.
+Its own query ranks well ("does apple music have a visualizer", 7.7 to 11);
+the generic ones pull the average down ("apple music visualizer", 37.1;
+"itunes visualizer", 31.2; "music visualizer mac", 46.3).
+
+- The section headed "Looking for the iTunes visualizer?" is now headed
+  "iTunes visualizer on Mac: Apple's own, under the name people still type",
+  so the heading itself carries the query people still type. The section says
+  there is no iTunes visualizer to download separately and nothing to install.
+- The first paragraph now links to `/blog/best-music-visualizer-for-mac-2026`,
+  the hub that owns the generic "music visualizer for Mac" query. The link
+  text is the hub's own title, so the hub is the page that claims the query.
+- The title and H1 were left alone. "Does Apple Music Have a Visualizer? Yes,
+  on Mac. Here's How" is the answer to the page's own query, and "on Mac" is
+  the difference between the Mac, the iPhone and the Apple TV, not a claim on
+  the generic query. The review suggested removing generic wording from this
+  title and the VLC one; there was none to remove, and stripping the platform
+  would cost both pages the "visualizer on Mac" queries they are meant to win.
+
+### The VLC page
+
+`/blog/vlc-visualizer-mac` sat at position 14.0 with 62 impressions.
+
+- The first paragraph now says "VLC visualizations" and says there is nothing
+  separate to download, because "vlc visualizations download" (32.5) shows
+  people want the install steps rather than the menu path.
+- The first paragraph links to the hub, for the same reason as above.
+
+### One misspelling
+
+`/comparison/vibresia-vs-synesthesia` ranked for "syneshtesia alternative"
+(4 impressions, position 38.2). The FAQ answer for "Is there a free alternative
+to Synesthesia?" now says once that the misspelling is the same app.
+
+### Nothing changed on purpose
+
+- **No A/B test.** No template reached 1,000 pageviews in the month (2b 664,
+  2d 264, 2c 151, 2a 115), so no experiment was created. The 2b referee
+  pages are closest. They have had 576 visits and no download clicks, which
+  reads as a placement problem rather than a wording one.
+- **No pages merged.** Three pages rank for "music visualizer mac": the hub
+  at positions 50 to 87, the Apple Music page at 46 to 79 and the VLC page at
+  92. They answer three different questions, so nothing was merged.
+- **The VDMX pages were left alone.** "vdmx vs resolume" also ranked
+  `/comparison/vmix-vs-resolume` at 23 and `/comparison/touchdesigner-vs-vdmx`
+  at 26, but neither page says "VDMX vs Resolume" anywhere, so there was
+  nothing to remove.
+
+### Pages with no impressions, checked
+
+`/comparison/projectm-vs-milkdrop`, `/comparison/touchdesigner-vs-blender` and
+`/comparison/vibresia-vs-plane9` had no impressions in November. All three are
+in `/sitemaps/comparisons.xml`, return their own canonical, carry
+`index, follow`, run 1,200 to 2,400 words and are linked from the comparisons
+hub. Nothing is wrong with them: they went live on 2026-11-02 and 2026-11-03,
+so they are a month old. Checking whether Google has indexed them needs URL
+Inspection, which this session could not run.
+
 ## 2026-11-04 (deployed 2026-11-04): Parachord, on the list and with a page
 
 | URL | Target query |

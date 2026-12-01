@@ -1,7 +1,7 @@
 # SEO playbook: where we are
 
 Status of running `docs/seo.md` on vibresia.com, written so a new session can
-carry on. Last updated 2026-11-03. Update it at the end of every batch.
+carry on. Last updated 2026-12-01. Update it at the end of every batch.
 
 ## How to continue
 
@@ -156,26 +156,51 @@ on search pages, `/ingest` analytics proxy in the Worker.
 - A referee page is worth building when the searcher's market is one a Mac
   music visualiser could plausibly serve. That is the test EasyWorship and
   Proclaim failed, and the reason the comparison set has stopped growing.
+- A pair's title and H1 lead with the order the searcher is more likely to
+  type, while the URL and the breadcrumb keep the pair's own order. That is
+  the convention `resolume-vs-vdmx` and `touchdesigner-vs-vdmx` already set;
+  the November 2026 review put `vmix-vs-resolume` on the same footing, with
+  "Resolume vs vMix" in the title because that order ranked better.
+- The Apple Music and VLC pages keep the platform word in their titles and
+  H1s. "on Mac" is the difference between the Mac, the iPhone and the Apple
+  TV, and both pages target a "visualizer on Mac" query of their own. The
+  generic "music visualizer for Mac" query belongs to
+  `/blog/best-music-visualizer-for-mac-2026`, and both pages now link to it
+  from their first paragraph.
 
 ## Next
 
-1. Batch 10 is deployed and checked live (2026-11-03): the pages return
-   200, the comparisons hub links the new pairs, `llms.txt` lists all 28
-   referee pairs, and the deploy dates are in `SEO_CHANGELOG.md`. The Twitch
-   record's correction went out with it.
-2. Owner submits `/sitemaps/questions.xml` in Search Console with the
+1. The November 2026 Search Console review's changes are committed to main
+   but not deployed (deploying is the owner's). Four referee pages had their
+   title and description rewritten (`/comparison/qlab-vs-resolume`,
+   `/comparison/vmix-vs-resolume`, `/comparison/touchdesigner-vs-after-effects`,
+   `/comparison/resolume-vs-touchdesigner`), the Apple Music page gained the
+   "iTunes visualizer on Mac" section and a hub link in its first paragraph,
+   the VLC page's first paragraph now says "VLC visualizations" and "download"
+   and links to the hub, and one FAQ answer names the "syneshtesia"
+   misspelling. After the deploy, check that each of those URLs returns 200
+   with the new title and description, and that the sitemap `lastmod` dates
+   moved.
+2. Owner runs URL Inspection on `/comparison/projectm-vs-milkdrop`,
+   `/comparison/touchdesigner-vs-blender` and `/comparison/vibresia-vs-plane9`.
+   All three had no impressions in November. The build is right: they are in
+   `/sitemaps/comparisons.xml`, indexable, canonical, 1,200 to 2,400 words and
+   linked from the hub. They went live on 2026-11-02 and 2026-11-03, so they
+   are a month old, and the question is only whether Google has crawled them.
+   This session had no Search Console access, so it could not check.
+3. Owner submits `/sitemaps/questions.xml` in Search Console with the
    other two, so each template's impressions can be read apart. The monthly
    review reports by template and needs the sitemaps to match.
-3. Stats page (2e) from anonymous usage in PostHog project Shareware. It
+4. Stats page (2e) from anonymous usage in PostHog project Shareware. It
    needs read access to that project: this session had only the public
    ingest key, which cannot read, and there is no personal key on this
    machine. Ask for a personal API key (phx_...) or for the PostHog MCP to
    be connected to OpenCode, which is where it has to be configured.
-4. Owner tries one free tier and says what they saw, so a page can say
+5. Owner tries one free tier and says what they saw, so a page can say
    "we tried it" instead of "not confirmed". OBS Studio, Blender, projectM
    and MilkDrop all have a free version that needs no card, and those four
    records are the ones whose first-hand claim a reader would most believe.
-5. The next pages, leaning on blog and questions rather than comparisons.
+6. The next pages, leaning on blog and questions rather than comparisons.
    Demand found on 2026-11-03, in rough order of size:
    - "what is a music visualiser" and "what is a song visualizer": an
      explainer that answers the plainest question in the category and
@@ -191,9 +216,17 @@ on search pages, `/ingest` analytics proxy in the Worker.
    - "best music visualizer for iphone", "for ipad", "for android" and
      "for apple tv": the site already has MuVis, Butterchurn and Phosphor
      records for these, so the records are ready.
-6. The Resolume alternatives referee list (2a), which the URL plan has as a
+7. The Resolume alternatives referee list (2a), which the URL plan has as a
    "later" row. With 35 records it could list real alternatives now, but
    the searchers want a VJ tool rather than a visualiser, so it may be a
    page with no path to Vibresia. The owner's call.
-7. After 8 weeks (from early January 2027): decide what to build more of
-   from the monthly review's per-template numbers.
+8. After 8 weeks (from early January 2027): decide what to build more of
+   from the monthly review's per-template numbers. The 2b referee pages are
+   closest to the 1,000 pageviews a template needs before an A/B test, at
+   664 in November. Their 576 visits produced no download clicks, which
+   reads as a placement problem rather than a wording one, so look at where
+   the call to action sits before running an experiment on its wording.
+9. The December 2026 review is due on 2026-12-01 and should check whether
+   the four rewritten titles moved their click-through rate. The November
+   query table covered 16% of impressions and no query reached 50, so a
+   December review will still be reading small numbers.

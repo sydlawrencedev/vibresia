@@ -9,13 +9,13 @@ export default (h) => {
     const stops = (s) => `${s}`.replace(/\s+$/, "").replace(/[.!?]$/, "") + ".";
     return {
         slug: "vmix-vs-resolume", template: "2b",
-        publishedISO: "2026-11-02", updatedISO: "2026-11-02",
-        title: "vMix vs Resolume (2026): Switcher or VJ Software?",
-        description: "vMix or Resolume for live video? One is a Windows production switcher, one is a VJ application on Mac and Windows. Prices, connections, who each suits.",
+        publishedISO: "2026-11-02", updatedISO: "2026-12-01",
+        title: "Resolume vs vMix (2026): Switcher or VJ Software?",
+        description: "Resolume or vMix? vMix cuts cameras and streams on Windows; Resolume runs clips and effects on Mac and Windows. Prices and who each suits.",
         eyebrow: "Live video compared",
         breadcrumb: "vMix vs Resolume",
-        h1: "vMix vs Resolume: a production switcher or a VJ application?",
-        answer: `If you are mixing live cameras into a feed you then record and stream, pick ${h.link("vmix")}: it is a production switcher for Windows, and it is the one of the two that records and streams a show. If you are performing video to a room from decks of clips and effects, pick ${h.link("resolume")}: it is a VJ application, and it runs on macOS as well as Windows. The vMix vs Resolume question turns first on one fact: there is no macOS build of vMix.`,
+        h1: "Resolume vs vMix: a production switcher or a VJ application?",
+        answer: `If you are mixing live cameras into a feed you then record and stream, pick ${h.link("vmix")}: it is a production switcher for Windows, and it is the one of the two that records and streams a show. If you are performing video to a room from decks of clips and effects, pick ${h.link("resolume")}: it is a VJ application, and it runs on macOS as well as Windows. The question turns first on one fact: there is no macOS build of vMix.`,
         cta: "Try Vibresia free",
         connections: true,
         rows: [
