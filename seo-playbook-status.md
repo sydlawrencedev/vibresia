@@ -136,9 +136,15 @@ on search pages, `/ingest` analytics proxy in the Worker.
   head-to-heads and the hub. The monthly review reports by template and
   needs the sitemaps to match.
 - The homepage (`site/index.html`) and the agents page (`site/agents.html`)
-  still have em dashes in their hand-written copy. The generated pages and
-  the footer don't, because the style rules ban them and a check enforces
-  it. The homepage is the owner's voice, so that copy is theirs to change.
+  still have em dashes in their hand-written copy. The footer doesn't, because
+  the style rules ban them and a check enforces it. The homepage is the
+  owner's voice, so that copy is theirs to change.
+- The generated pages' own copy has no em dashes, and the check enforces that
+  too. The generator's shared chrome still has four: two in the referee note
+  on every 2b page, one in the table's help text and one in a CSS comment.
+  They are not page copy, so the check does not see them. Left alone on
+  2026-12-01 because the November review was about titles and queries, not
+  punctuation; they are the generator's strings, in `scripts/generate-seo-pages.mjs`.
 - The next wave of referee pairs came from fresh autocomplete demand rather
   than the URL plan, whose "later" rows are used up. The pairs with demand
   still unbuilt are listed under "Next".
