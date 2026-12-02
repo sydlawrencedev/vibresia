@@ -19,6 +19,45 @@ Recurring dates:
 - **Eight weeks after launch**: decide which `later` rows in
   `content/url-plan.csv` to build, from impressions.
 
+## 2026-12-02: the December 2026 Search Console review, measured, nothing shipped
+
+The monthly review ran on 2026-12-02 against Search Console
+(`sc-domain:vibresia.com`) for 2026-11-02 to 2026-11-30, the latest complete
+day. Totals: 49 clicks, 1,759 impressions, 2.79% click-through, average
+position 11.4. The previous 28 days were 0 clicks and 5 impressions, because
+the site had only just launched.
+
+The November title and copy changes went live on 2026-12-01, one day after
+this window closes, so this review cannot say whether those four titles moved
+their click-through rate. Rewriting them again would measure the old titles a
+second time. No page was edited.
+
+What the window does show, against the Phase 6 bars (position 11–20 with more
+than 50 impressions; position 1–10 with a weak click-through; one query on
+several URLs):
+
+- No query sits at position 11–20 with more than 50 impressions. The largest
+  page-2 page is `/comparison/nestdrop-vs-milkdrop` at position 12.6 with 51
+  impressions and 0 clicks, but its disclosed queries are "nestdrop" at
+  position 29.6, not the pair.
+- The only page-1 query with a weak click-through and more than a handful of
+  impressions is "touchdesigner vs after effects" (16 impressions, 0 clicks,
+  position 7.6). That page's title was rewritten on 2026-12-01, so it stays
+  on the 28-day cooldown.
+- The only query on more than one URL is the brand name "vibresia", split
+  across the homepage and two share pages. That is the product name, not two
+  articles competing.
+- `/blog/apple-music-visualizer` is still the largest page (248 impressions,
+  3 clicks, position 16.1). Its generic query "apple music visualizer" is at
+  position 36.9. The iTunes section shipped on 2026-12-01, after this window.
+
+No template is proposed for an A/B test. The bar is 1,000 visits a month, and
+this export is Search Console impressions, not visits. The November visit
+count for referee pages was 664.
+
+Next measurement is the January 2027 review, which will be the first window
+that contains the 2026-12-01 titles.
+
 ## 2026-12-01 (deployed 2026-12-01): the November 2026 Search Console review
 
 The monthly review for November 2026 (issue 65) is the site's second month of

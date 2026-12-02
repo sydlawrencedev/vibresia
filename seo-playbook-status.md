@@ -1,7 +1,7 @@
 # SEO playbook: where we are
 
 Status of running `docs/seo.md` on vibresia.com, written so a new session can
-carry on. Last updated 2026-12-01. Update it at the end of every batch.
+carry on. Last updated 2026-12-02. Update it at the end of every batch.
 
 ## How to continue
 
@@ -233,7 +233,9 @@ on search pages, `/ingest` analytics proxy in the Worker.
    664 in November. Their 576 visits produced no download clicks, which
    reads as a placement problem rather than a wording one, so look at where
    the call to action sits before running an experiment on its wording.
-9. The December 2026 review is due on 2026-12-01 and should check whether
-   the four rewritten titles moved their click-through rate. The November
-   query table covered 16% of impressions and no query reached 50, so a
-   December review will still be reading small numbers.
+9. The December 2026 review ran on 2026-12-02. Search Console's latest
+   complete day was 2026-11-30, so the four titles deployed on 2026-12-01
+   are not in the window and were left alone. The window was 49 clicks and
+   1,759 impressions. No query cleared the striking-distance bar, and no
+   template is near 1,000 visits, so nothing was shipped. The January 2027
+   review is the first one that can read those titles.
