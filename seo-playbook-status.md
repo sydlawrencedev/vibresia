@@ -198,11 +198,11 @@ on search pages, `/ingest` analytics proxy in the Worker.
    2026-12-03, with the other sitemaps, so each template's impressions can
    be read apart. The monthly review reports by template and needs the
    sitemaps to match.
-4. Stats page (2e) from anonymous usage in PostHog project Shareware. It
-   needs read access to that project: this session had only the public
-   ingest key, which cannot read, and there is no personal key on this
-   machine. Ask for a personal API key (phx_...) or for the PostHog MCP to
-   be connected to OpenCode, which is where it has to be configured.
+4. Stats page (2e) is parked as of 2026-12-03. It would come from anonymous
+   usage in PostHog project Shareware, and this environment only has the
+   public ingest key, which cannot read. The owner chose to leave it parked
+   until a personal API key (phx_...) or the PostHog connection in OpenCode
+   is added. Do not build it from guesses.
 5. Owner tries one free tier and says what they saw, so a page can say
    "we tried it" instead of "not confirmed". OBS Studio, Blender, projectM
    and MilkDrop all have a free version that needs no card, and those four
