@@ -56,6 +56,7 @@ export default (h) => ({
         { q: "Is a music visualiser the same as a VJ tool?", a: "No. A visualiser follows the music. A VJ tool is for performing visuals in a live show, with clips, cues and outputs a listening visualiser does not have." },
     ],
     related: [
+        { href: "/blog/how-to-make-a-music-visualizer", text: "How to make a music visualizer" },
         { href: "/blog/best-music-visualizer-for-mac-2026", text: "The best music visualizer for Mac in 2026" },
         { href: "/blog/does-milkdrop-work-on-mac", text: "Does MilkDrop work on a Mac?" },
         { href: "/blog/apple-music-visualizer", text: "A visualiser for every music app" },

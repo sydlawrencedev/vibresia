@@ -213,9 +213,11 @@ on search pages, `/ingest` analytics proxy in the Worker.
    is still the owner's. It does not name GooM: that
    query sits in the same cluster, and GooM still needs a sourced record.
    Demand found on 2026-11-03, still to decide, in rough order of size:
-   - "how to make a music visualizer", and its variants in CapCut, DaVinci
-     Resolve, Blender, After Effects and Premiere Pro: a guide page that
-     shows the long way and then the short way.
+   - "how to make a music visualizer" shipped on 2026-12-03 as
+     `/blog/how-to-make-a-music-visualizer`. The owner redirected it: the
+     page is how to build a vibescape in Vibresia, not a tour of other
+     editors. CapCut, Resolve, Blender, After Effects and Premiere are not
+     given steps.
    - "best free music visualizer", "best music visualizer for pc" and
      "for windows": a page for the platform, answered honestly, which
      Vibresia cannot serve because it is Mac only. Decide whether a page

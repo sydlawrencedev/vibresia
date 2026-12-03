@@ -26,6 +26,7 @@ Every fact about another app on these pages comes from that app's own site, stor
 - [MilkDrop alternatives for Mac in 2026](https://vibresia.com/blog/milkdrop-alternatives-mac-2026): five ways to get MilkDrop-style visuals on a Mac
 - [Does MilkDrop work on Mac?](https://vibresia.com/blog/does-milkdrop-work-on-mac): no; what does instead
 - [What is a music visualiser?](https://vibresia.com/blog/what-is-a-music-visualiser): what one listens for, and the difference between one app's effect and one that hears the whole Mac
+- [How to make a music visualizer](https://vibresia.com/blog/how-to-make-a-music-visualizer): how to build a vibescape, one GLSL function, and test it before saving
 - [Vibresia vs Synesthesia](https://vibresia.com/comparison/vibresia-vs-synesthesia): the free alternative for watching music at home, and when Synesthesia is the better pick
 - [Vibresia vs TouchDesigner](https://vibresia.com/comparison/vibresia-vs-touchdesigner): a finished music visualiser against a build-it-yourself environment
 - [Vibresia vs projectM](https://vibresia.com/comparison/vibresia-vs-projectm): a finished Mac app against the open-source MilkDrop rebuild
