@@ -1,7 +1,7 @@
 # SEO playbook: where we are
 
 Status of running `docs/seo.md` on vibresia.com, written so a new session can
-carry on. Last updated 2026-12-02. Update it at the end of every batch.
+carry on. Last updated 2026-12-03. Update it at the end of every batch.
 
 ## How to continue
 
@@ -186,8 +186,8 @@ on search pages, `/ingest` analytics proxy in the Worker.
    and links to the hub, and one FAQ answer names the "syneshtesia"
    misspelling. Every one of those URLs returns 200 with the new title,
    description and H1, the sitemaps serve with the `lastmod` dates moved, and
-   Googlebot, GPTBot and ClaudeBot get 200. What is left is a hand:
-   re-submit the sitemap in Search Console, because the `lastmod` dates moved.
+   Googlebot, GPTBot and ClaudeBot get 200. The owner resubmitted the
+   sitemap in Search Console on 2026-12-03, after those `lastmod` dates moved.
 2. Owner runs URL Inspection on `/comparison/projectm-vs-milkdrop`,
    `/comparison/touchdesigner-vs-blender` and `/comparison/vibresia-vs-plane9`.
    All three had no impressions in November. The build is right: they are in
