@@ -5,6 +5,10 @@ for which queries, and why. Newest first. It's how a ranking change gets
 explained later (docs/seo.md, Phase 6). Log the deploy date when a change goes
 live, not the commit date.
 
+## 2026-12-03 (not deployed): what is a music visualiser
+
+New explainer at `/blog/what-is-a-music-visualiser` for "what is a music visualiser" and "what is a song visualizer". It defines the category, splits one-app effects from system-audio visualisers, and links to the Mac list, the MilkDrop answer, and the app spokes. GooM is in the same cluster and is not named, because there is no sourced record yet. Held for review before merge. The best-of page links to it so it is not an orphan.
+
 Recurring dates:
 
 - **January each year**: refresh every page with the year in its title or

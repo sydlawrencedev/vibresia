@@ -208,11 +208,11 @@ on search pages, `/ingest` analytics proxy in the Worker.
    it" for any of them until the owner has actually opened that free tier
    and written what they saw.
 6. The next pages, leaning on blog and questions rather than comparisons.
-   Demand found on 2026-11-03, in rough order of size:
-   - "what is a music visualiser" and "what is a song visualizer": an
-     explainer that answers the plainest question in the category and
-     links to every spoke. "what a goom music visualizer" sits in the same
-     cluster, so GooM is worth a record.
+   On 2026-12-03 the owner chose the explainer first. The draft is
+   `/blog/what-is-a-music-visualiser`, held for review before it merges,
+   because it is the first page of this kind. It does not name GooM: that
+   query sits in the same cluster, and GooM still needs a sourced record.
+   Demand found on 2026-11-03, still to decide, in rough order of size:
    - "how to make a music visualizer", and its variants in CapCut, DaVinci
      Resolve, Blender, After Effects and Premiere Pro: a guide page that
      shows the long way and then the short way.

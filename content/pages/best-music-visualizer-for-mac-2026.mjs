@@ -103,6 +103,7 @@ export default (h) => ({
         },
     ],
     related: [
+        { href: "/blog/what-is-a-music-visualiser", text: "What is a music visualiser?" },
         { href: "/blog/milkdrop-alternatives-mac-2026", text: "MilkDrop alternatives for Mac (2026)" },
         { href: "/blog/does-milkdrop-work-on-mac", text: "Does MilkDrop work on a Mac?" },
         { href: "/comparison/vibresia-vs-synesthesia", text: "Vibresia vs Synesthesia" },
