@@ -188,13 +188,12 @@ on search pages, `/ingest` analytics proxy in the Worker.
    description and H1, the sitemaps serve with the `lastmod` dates moved, and
    Googlebot, GPTBot and ClaudeBot get 200. The owner resubmitted the
    sitemap in Search Console on 2026-12-03, after those `lastmod` dates moved.
-2. Owner runs URL Inspection on `/comparison/projectm-vs-milkdrop`,
-   `/comparison/touchdesigner-vs-blender` and `/comparison/vibresia-vs-plane9`.
-   All three had no impressions in November. The build is right: they are in
-   `/sitemaps/comparisons.xml`, indexable, canonical, 1,200 to 2,400 words and
-   linked from the hub. They went live on 2026-11-02 and 2026-11-03, so they
-   are a month old, and the question is only whether Google has crawled them.
-   This session had no Search Console access, so it could not check.
+2. The owner ran URL Inspection on 2026-12-03 for
+   `/comparison/projectm-vs-milkdrop`, `/comparison/touchdesigner-vs-blender`
+   and `/comparison/vibresia-vs-plane9`. All three had no impressions in
+   November. They are in `/sitemaps/comparisons.xml`, indexable, canonical,
+   1,200 to 2,400 words and linked from the hub, and they went live on
+   2026-11-02 and 2026-11-03. Inspection shows they are working fine.
 3. The owner submitted `/sitemaps/questions.xml` in Search Console on
    2026-12-03, with the other sitemaps, so each template's impressions can
    be read apart. The monthly review reports by template and needs the
