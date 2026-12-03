@@ -5,13 +5,13 @@ for which queries, and why. Newest first. It's how a ranking change gets
 explained later (docs/seo.md, Phase 6). Log the deploy date when a change goes
 live, not the commit date.
 
-## 2026-12-03 (merged, deploy pending): how to make a music visualizer
+## 2026-12-03 (deployed 2026-12-03): how to make a music visualizer
 
-New guide at `/blog/how-to-make-a-music-visualizer` for "how to make a music visualizer". It answers that query as how to build a vibescape: View All, then + Custom Vibescape, the `vec3 render(vec2 p, float t)` function, Test before save, and the local MCP server. It does not give steps for CapCut, Resolve, Blender, After Effects or Premiere. The explainer links to it. Deploy is still the owner's.
+New guide at `/blog/how-to-make-a-music-visualizer` for "how to make a music visualizer". It answers that query as how to build a vibescape: View All, then + Custom Vibescape, the `vec3 render(vec2 p, float t)` function, Test before save, and the local MCP server. It does not give steps for CapCut, Resolve, Blender, After Effects or Premiere. The explainer links to it. Deployed 2026-12-03 as Worker version eebc7304-bcbb-4167-8496-dd8a824a8058.
 
-## 2026-12-03 (merged, deploy pending): what is a music visualiser
+## 2026-12-03 (deployed 2026-12-03): what is a music visualiser
 
-New explainer at `/blog/what-is-a-music-visualiser` for "what is a music visualiser" and "what is a song visualizer". It defines the category, splits one-app effects from system-audio visualisers, and links to the Mac list, the MilkDrop answer, and the app spokes. GooM is in the same cluster and is not named, because there is no sourced record yet. The owner reviewed the draft and it merged on 2026-12-03. Deploy is still the owner's. The best-of page links to it so it is not an orphan.
+New explainer at `/blog/what-is-a-music-visualiser` for "what is a music visualiser" and "what is a song visualizer". It defines the category, splits one-app effects from system-audio visualisers, and links to the Mac list, the MilkDrop answer, and the app spokes. GooM is in the same cluster and is not named, because there is no sourced record yet. The owner reviewed the draft and it merged on 2026-12-03. Deployed the same day as Worker version eebc7304-bcbb-4167-8496-dd8a824a8058. The best-of page links to it so it is not an orphan.
 
 Recurring dates:
 

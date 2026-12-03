@@ -209,8 +209,8 @@ on search pages, `/ingest` analytics proxy in the Worker.
    and written what they saw.
 6. The next pages, leaning on blog and questions rather than comparisons.
    On 2026-12-03 the owner chose the explainer first, reviewed the draft,
-   and it merged. The page is `/blog/what-is-a-music-visualiser`. Deploy
-   is still the owner's. It does not name GooM: that
+   and it merged. The page is `/blog/what-is-a-music-visualiser`. Both
+   new pages deployed on 2026-12-03. It does not name GooM: that
    query sits in the same cluster, and GooM still needs a sourced record.
    Demand found on 2026-11-03, still to decide, in rough order of size:
    - "how to make a music visualizer" shipped on 2026-12-03 as
