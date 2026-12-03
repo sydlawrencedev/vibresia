@@ -195,9 +195,10 @@ on search pages, `/ingest` analytics proxy in the Worker.
    linked from the hub. They went live on 2026-11-02 and 2026-11-03, so they
    are a month old, and the question is only whether Google has crawled them.
    This session had no Search Console access, so it could not check.
-3. Owner submits `/sitemaps/questions.xml` in Search Console with the
-   other two, so each template's impressions can be read apart. The monthly
-   review reports by template and needs the sitemaps to match.
+3. The owner submitted `/sitemaps/questions.xml` in Search Console on
+   2026-12-03, with the other sitemaps, so each template's impressions can
+   be read apart. The monthly review reports by template and needs the
+   sitemaps to match.
 4. Stats page (2e) from anonymous usage in PostHog project Shareware. It
    needs read access to that project: this session had only the public
    ingest key, which cannot read, and there is no personal key on this
