@@ -203,10 +203,10 @@ on search pages, `/ingest` analytics proxy in the Worker.
    public ingest key, which cannot read. The owner chose to leave it parked
    until a personal API key (phx_...) or the PostHog connection in OpenCode
    is added. Do not build it from guesses.
-5. Owner tries one free tier and says what they saw, so a page can say
-   "we tried it" instead of "not confirmed". OBS Studio, Blender, projectM
-   and MilkDrop all have a free version that needs no card, and those four
-   records are the ones whose first-hand claim a reader would most believe.
+5. First-hand trials are skipped as of 2026-12-03. OBS Studio, Blender,
+   projectM and MilkDrop stay "not confirmed". A page may not say "we tried
+   it" for any of them until the owner has actually opened that free tier
+   and written what they saw.
 6. The next pages, leaning on blog and questions rather than comparisons.
    Demand found on 2026-11-03, in rough order of size:
    - "what is a music visualiser" and "what is a song visualizer": an
