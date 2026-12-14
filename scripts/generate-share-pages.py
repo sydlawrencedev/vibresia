@@ -170,11 +170,11 @@ def render(slug: str, title: str, desc: str) -> str:
   </div>
 
   <div class="cta-row">
-    <a class="btn primary" href="vibresia://open?p={slug}" data-share-open data-share-slug="{slug}">Open in Vibresia</a>
-    <a class="btn coffee" href="/download?src=share_{slug}" data-install data-install-platform data-share-download data-track="download_clicked" data-placement="share-cta" hidden>Download for Mac</a>
+    <a class="btn primary" href="/download?src=share_{slug}" data-install data-install-platform data-share-download data-track="download_clicked" data-placement="share-cta">Download for Mac</a>
+    <a class="btn coffee" href="vibresia://open?p={slug}" data-share-open data-share-slug="{slug}">Open in Vibresia</a>
   </div>
 
-  <p class="share-cta"><small class="say-mac">Press <strong>Open in Vibresia</strong> and the app will switch to {safe_title}. You’ll need Vibresia on your Mac — free, no account.</small><small class="say-phone">Send it to your Mac and open it there, and the app will switch to {safe_title}. You’ll need Vibresia on your Mac — free, no account.</small></p>
+  <p class="share-cta"><small class="say-mac">Get Vibresia free to play {safe_title} with your music. No account. Already installed? Choose <strong>Open in Vibresia</strong>.</small><small class="say-phone">Send it to your Mac and open it there, and the app will switch to {safe_title}. You’ll need Vibresia on your Mac — free, no account.</small></p>
 
   <section class="faq">
     <h2>Questions people ask</h2>

@@ -9,9 +9,8 @@
  *     `vibresia://open?d=<base64>`.
  *
  * Both branches share the same install-detection dance: try the URL scheme,
- * mark the install on visibility-hidden or blur, and after 1500ms show the
- * download CTA (only the first time around — once `localStorage.vibresia_installed`
- * is set the CTA stays hidden, so a returning recipient doesn't see it).
+ * mark the install on visibility-hidden or blur. The download CTA stays
+ * available for new visitors and returning visitors who need to reinstall.
  *
  * No framework, no analytics vendor — PostHog is loaded the same way the
  * homepage loads it (same `data-` attributes if you ever want to track
@@ -98,11 +97,6 @@
     dls.forEach(function (dl) { dl.hidden = false; });
   }
 
-  function hideDownloadForever() {
-    var dls = $$("[data-share-download]");
-    dls.forEach(function (dl) { dl.remove(); });
-  }
-
   // --- Wiring the button ---------------------------------------------------
 
   /* Attaches the click handler to a button, once.
@@ -131,7 +125,7 @@
       tryOpenAndDetect(url).then(function (installed) {
         if (installed) {
           markInstalled();
-          hideDownloadForever();
+
           // Browser will switch back to the tab a moment later if the user
           // returns to the page from the app, so nothing to do here.
         } else {
@@ -192,12 +186,8 @@
   // --- Main --------------------------------------------------------------
 
   function init() {
-    // Hide the download CTA if the user has clearly used Open successfully
-    // before. localStorage may be unavailable in some embed contexts, so
-    // wrap the read defensively.
-    var alreadyInstalled = false;
-    try { alreadyInstalled = localStorage.getItem(INSTALL_KEY) === "1"; } catch (_) {}
-    if (alreadyInstalled) hideDownloadForever();
+    // Downloads stay available even if an earlier app-open attempt appeared successful.
+    showDownloadFallback();
 
     startClip();
 

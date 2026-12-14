@@ -236,3 +236,15 @@ a { color: inherit; }
 .gallery-rules li {
   margin: 6px 0;
 }
+
+/* Keep the next step beside the introduction, before the gallery. */
+.gallery-download { margin: 22px 0; }
+.gallery-download-button {
+  display: inline-flex; align-items: center; justify-content: center;
+  min-height: 48px; padding: 12px 22px; border-radius: 8px;
+  background: var(--pink); color: var(--bg); font-weight: 700;
+  text-decoration: none;
+}
+.gallery-download-button:hover { background: var(--cyan); }
+.gallery-download-button:focus-visible { outline: 2px solid var(--cyan); outline-offset: 4px; }
+.gallery-download p { margin: 10px 0 0; color: var(--muted); font-size: 14px; max-width: 60ch; }
