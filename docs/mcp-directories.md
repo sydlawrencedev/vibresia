@@ -123,3 +123,8 @@ Should not use the server:
 1. "Visualise this sales data as a bar chart." → data charts, not music visuals.
 2. "Write me a song about the sea." → music writing, not visualisation.
 3. "Recommend some albums like Kid A." → music recommendations, nothing to draw.
+
+## Agent Phonebook (directory.banksyai.com)
+
+Copied from the official MCP Registry on 2026-12-11 as an unclaimed listing (`vibresia-com-mcp-vibresia`). Claimed by
+publishing `/.well-known/agent-phonebook.json` (decided 2026-12-16, awaiting deploy and the POST in `docs/issues/2026-12-16.md`).

@@ -2137,6 +2137,24 @@ export default {
         headers: { "cache-control": "public, max-age=3600" },
       });
     }
+    // The Agent Phonebook (directory.banksyai.com) copied the MCP Registry
+    // entry into an unclaimed listing. This file is what claims it: the
+    // directory reads it from the host, and every endpoint in it is on this
+    // host. Delete the route to leave the directory.
+    if (url.pathname === "/.well-known/agent-phonebook.json") {
+      return Response.json({
+        agents: [{
+          name: "Vibresia",
+          description: "Music visualiser (visualizer): write live GLSL music visualisations, shared as links that play.",
+          endpoint: "https://vibresia.com/mcp",
+          protocol: "mcp",
+          homepage: "https://vibresia.com/agents",
+          tags: ["music-visualiser", "glsl", "shaders", "mcp-registry"],
+        }],
+      }, {
+        headers: { "cache-control": "public, max-age=3600" },
+      });
+    }
     // How the registry knows this domain owns the com.vibresia namespace: the
     // public half of the key mcp-publisher signs with. The private half is in
     // the publisher's Keychain, as "vibresia-mcp-registry".

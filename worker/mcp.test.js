@@ -439,6 +439,21 @@ test("the registry's discovery file points at this server", async () => {
     assert.ok(body.name.startsWith("com.vibresia/"), "the name sits in the namespace the domain proves");
 });
 
+test("the Agent Phonebook file lists this server, on this host", async () => {
+    const { env } = makeEnv();
+    const response = await worker.fetch(
+        new Request("https://vibresia.com/.well-known/agent-phonebook.json"), env, { waitUntil: () => {} });
+    assert.equal(response.status, 200);
+    const { agents } = await response.json();
+    assert.equal(agents.length, 1);
+    const [agent] = agents;
+    assert.equal(agent.endpoint, "https://vibresia.com/mcp");
+    assert.equal(agent.protocol, "mcp");
+    assert.ok(agent.description.length >= 20, "the directory wants 20 or more characters");
+    assert.ok(agent.tags.length <= 8, "the directory takes at most eight tags");
+    assert.equal(new URL(agent.homepage).host, "vibresia.com", "every URL sits on the host that publishes the file");
+});
+
 test("the domain proves it owns the com.vibresia namespace", async () => {
     const { env } = makeEnv();
     const response = await worker.fetch(
