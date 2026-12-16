@@ -277,7 +277,7 @@
           "name": "Do they run on the same computers?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Both run on a Mac and on Windows, and Blender also runs on Linux. Blender needs Apple silicon with macOS 13 Ventura or later and 8GB of RAM, or Windows 8.1 or later; Blender 4.5 LTS is the last release to support Intel Macs, and TouchDesigner needs macOS 13 or later on a 2020-or-later Mac (Apple silicon highly recommended)."
+            "text": "Both run on a Mac and on Windows, and Blender also runs on Linux. Blender needs Apple silicon with macOS 13 Ventura or later and 8GB of RAM, a GPU with 2GB of VRAM and OpenGL 4.3 or Vulkan 1.3, or Windows 8.1 or later; Blender 4.5 LTS is the last release to support Intel Macs, and TouchDesigner needs macOS 13 or later on a 2020-or-later Mac (Apple silicon highly recommended)."
           }
         }
       ]
@@ -320,7 +320,7 @@
           <tr><th scope="row">What it is</th><td>Derivative's node-based visual programming environment for real-time interactive media.</td><td>The free and open source 3D creation suite, covering modelling, rigging, animation, simulation, rendering, compositing, motion tracking and video editing.</td></tr>
           <tr><th scope="row">Price</th><td>Free version; paid from US$300</td><td>Free</td></tr>
           <tr><th scope="row">Runs on</th><td>Windows, Mac</td><td>Mac, Windows, Linux</td></tr>
-          <tr><th scope="row">Requirements</th><td>macOS 13 or later on a 2020-or-later Mac (Apple silicon highly recommended); Windows 10 or 11</td><td>Apple silicon with macOS 13 Ventura or later and 8GB of RAM, or Windows 8.1 or later; Blender 4.5 LTS is the last release to support Intel Macs</td></tr>
+          <tr><th scope="row">Requirements</th><td>macOS 13 or later on a 2020-or-later Mac (Apple silicon highly recommended); Windows 10 or 11</td><td>Apple silicon with macOS 13 Ventura or later and 8GB of RAM, a GPU with 2GB of VRAM and OpenGL 4.3 or Vulkan 1.3, or Windows 8.1 or later; Blender 4.5 LTS is the last release to support Intel Macs</td></tr>
           <tr><th scope="row">Known for</th><td>A free Non-Commercial licence for personal use and learning</td><td>It covers the entire 3D pipeline in one application, from modelling and rigging through animation, simulation, rendering, compositing and motion tracking, and it includes video editing and game asset creation</td></tr>
           <tr><th scope="row">Best for</th><td>Artists and developers building interactive installations, live visuals and generative work.</td><td>Artists, animators and technical directors who want one application covering the whole 3D pipeline, who want to script it, and who are content to build a scene before anything appears on screen.</td></tr>
         </tbody>
@@ -359,7 +359,7 @@
     <p><b>It is three platforms.</b> Blender runs on Mac, Windows, Linux, so the same project opens on whatever the studio has. TouchDesigner runs on Windows, Mac.</p>
     <p><b>It has three engines.</b> It ships a realtime render engine in EEVEE, a fast preview engine in Workbench and a path tracer in Cycles, so the same scene can be previewed live and rendered at high quality</p>
     <h2>Where both fall short</h2>
-    <p><b>Neither is small.</b> Blender's download is listed at 330 MB for the macOS disk image and 349 MB for the Windows installer, and The stated minimum machine is 8GB of RAM with a GPU offering 2GB of VRAM and OpenGL 4.3 or Vulkan 1.3, with 32GB of RAM recommended, and a 1920 by 1080 display is advised for live use. TouchDesigner is a full environment too, and it wants a machine that can run it.</p>
+    <p><b>Neither is small.</b> The download itself is substantial: the macOS disk image for Blender 5.3.1 is about 360 MB, and the Windows installer in the same release directory is about 384 MB. Blender recommends a full HD display (1920x1080) or higher. TouchDesigner is a full environment too, and it wants a machine that can run it.</p>
     <p><b>Both are built to be driven by a person.</b> Neither plays by itself. Blender wants a scene built and then rendered; TouchDesigner wants a network of nodes built and then run. Either way, the result is only as good as the work you put in.</p>
     <p><b>Neither is a music visualiser.</b> Both are general tools, and both expect you to bring the content and decide how it reacts. If what you want is visuals that react to what the Mac is playing, with nothing to prepare, that is a different job than either of these does.</p>
     <h2>What it costs</h2>
@@ -376,7 +376,7 @@
       <h3>Can I use Blender for commercial work?</h3>
       <p>Yes. Blender is free and open source under the GNU General Public License, and its licence page states that it can be used commercially by artists and studios. TouchDesigner's free Non-Commercial licence is the one that rules out paid work.</p>
       <h3>Do they run on the same computers?</h3>
-      <p>Both run on a Mac and on Windows, and Blender also runs on Linux. Blender needs Apple silicon with macOS 13 Ventura or later and 8GB of RAM, or Windows 8.1 or later; Blender 4.5 LTS is the last release to support Intel Macs, and TouchDesigner needs macOS 13 or later on a 2020-or-later Mac (Apple silicon highly recommended).</p>
+      <p>Both run on a Mac and on Windows, and Blender also runs on Linux. Blender needs Apple silicon with macOS 13 Ventura or later and 8GB of RAM, a GPU with 2GB of VRAM and OpenGL 4.3 or Vulkan 1.3, or Windows 8.1 or later; Blender 4.5 LTS is the last release to support Intel Macs, and TouchDesigner needs macOS 13 or later on a 2020-or-later Mac (Apple silicon highly recommended).</p>
     </section>
 
     
@@ -440,6 +440,8 @@
         <li>Blender: <a href="https://www.blender.org/features/">https://www.blender.org/features/</a> (checked 2 November 2026)</li>
         <li>Blender: <a href="https://www.blender.org/about/license/">https://www.blender.org/about/license/</a> (checked 2 November 2026)</li>
         <li>Blender: <a href="https://www.blender.org/download/requirements/">https://www.blender.org/download/requirements/</a> (checked 2 November 2026)</li>
+        <li>Blender: <a href="https://docs.blender.org/manual/en/latest/getting_started/configuration/hardware.html">https://docs.blender.org/manual/en/latest/getting_started/configuration/hardware.html</a> (checked 16 December 2026)</li>
+        <li>Blender: <a href="https://download.blender.org/release/Blender5.3/">https://download.blender.org/release/Blender5.3/</a> (checked 16 December 2026)</li>
         <li>Blender: <a href="https://docs.blender.org/manual/en/latest/modeling/geometry_nodes/utilities/sound/sample_sound_frequencies.html">https://docs.blender.org/manual/en/latest/modeling/geometry_nodes/utilities/sound/sample_sound_frequencies.html</a> (checked 2 November 2026)</li>
         <li>Blender: <a href="https://extensions.blender.org/add-ons/simplemidi/">https://extensions.blender.org/add-ons/simplemidi/</a> (checked 2 November 2026)</li>
         <li>Blender: <a href="https://github.com/maybites/NodeOSC">https://github.com/maybites/NodeOSC</a> (checked 2 November 2026, third-party source)</li>

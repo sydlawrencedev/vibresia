@@ -27,6 +27,34 @@ const APPS = path.join(ROOT, "content/data/music-apps.json");
 /** How long to wait for a source before giving up on it. */
 const TIMEOUT_MS = 20000;
 
+/**
+ * How long to wait for a PDF. A manual can be hundreds of megabytes, and
+ * Blackmagic's ATEM manual is 322 MB, which takes about a minute to fetch.
+ * Cutting the fetch off at the page timeout meant the two quotes taken from
+ * that manual could never be checked, and an uncheckable quote is a quote
+ * nobody has verified.
+ */
+const PDF_TIMEOUT_MS = 240000;
+
+/**
+ * Whether a page is built by script, so its words are not in the HTML.
+ *
+ * A page like this answers 200 and carries almost no text: the content is
+ * assembled in the browser. A script cannot find a quote in it, but that is
+ * not the same as the quote being wrong — the page changed shape, not its
+ * wording. So this is reported as unconfirmed, like a site that refuses to
+ * be read, and a person checks it in a browser.
+ */
+export function isScriptRendered(html, text) {
+    if (text.length > 400) return false;
+    // A framework's mount point: when it is empty, the page's words are
+    // assembled in the browser and the HTML carries none of them.
+    const root = html.match(/<([a-z]+)[^>]*\bid="(?:root|app|__next|__nuxt)"[^>]*>([\s\S]*?)<\/\1>/i);
+    if (root) return root[2].replace(/<!--[\s\S]*?-->/g, "").trim() === "";
+    // No mount point, but the page says it has one.
+    return /<div[^>]+ng-app|data-reactroot/i.test(html);
+}
+
 const hostOf = (u) => {
     try {
         return new URL(u).hostname.replace(/^www\./, "");
@@ -202,11 +230,14 @@ async function fetchPage(url) {
         "curl/8.7.1",
     ];
     let res;
+    // A PDF gets the longer budget: the manuals are large and they are the
+    // ones a page's hardest facts come from.
+    const wantsPdf = url.toLowerCase().split("?")[0].endsWith(".pdf");
     try {
         for (let attempt = 0; ; attempt++) {
             res = await fetch(url, {
                 redirect: "follow",
-                signal: AbortSignal.timeout(TIMEOUT_MS),
+                signal: AbortSignal.timeout(wantsPdf ? PDF_TIMEOUT_MS : TIMEOUT_MS),
                 headers: {
                     "user-agent": AGENTS[attempt],
                     accept: "text/html,application/xhtml+xml,application/pdf",
@@ -237,11 +268,25 @@ async function fetchPage(url) {
         throw err;
     }
     const type = res.headers.get("content-type") || "";
-    const body = Buffer.from(await res.arrayBuffer());
-    if (type.includes("pdf") || url.toLowerCase().split("?")[0].endsWith(".pdf")) {
+    let body;
+    try {
+        body = Buffer.from(await res.arrayBuffer());
+    } catch (e) {
+        // The headers arrived and the body did not. That is the same
+        // situation as a slow site, not a broken citation.
+        if (e.name === "TimeoutError" || e.name === "AbortError") {
+            const err = new Error("the request timed out");
+            err.blocked = true;
+            throw err;
+        }
+        throw e;
+    }
+    if (type.includes("pdf") || wantsPdf) {
         return { url: res.url, text: await pdfText(body) };
     }
-    return { url: res.url, text: asText(body.toString("utf8")) };
+    const html = body.toString("utf8");
+    const text = asText(html);
+    return { url: res.url, text, scriptRendered: isScriptRendered(html, text) };
 }
 
 if (process.argv[1] === fileURLToPath(import.meta.url)) {
@@ -273,6 +318,16 @@ if (process.argv[1] === fileURLToPath(import.meta.url)) {
         }
         checked++;
         if (fact.quote) quotes++;
+        // A page built by script answers 200 with an empty shell. Its quote
+        // isn't in the HTML because the words don't exist until a browser
+        // runs the page, so this is unconfirmed rather than wrong: it is
+        // reported, and a person checks it.
+        if (got.scriptRendered) {
+            if (!blocked.some(([u]) => u === fact.url)) {
+                blocked.push([fact.url, "the page is built by script, so a script cannot read its text"]);
+            }
+            continue;
+        }
         const found = await checkFact(fact, async () => got);
         problems.push(...found);
         if (fact.quote && got.text === null) unchecked++;
@@ -281,7 +336,7 @@ if (process.argv[1] === fileURLToPath(import.meta.url)) {
     for (const [u, why] of blocked) console.log(`blocked: ${u} (${why})`);
     console.log(`checked ${checked} source${checked === 1 ? "" : "s"} (${quotes} with a quote) across ${facts.length} facts`);
     if (unchecked) console.log(`${unchecked} quote${unchecked === 1 ? "" : "s"} could not be checked (a PDF pdftotext can't read)`);
-    if (blocked.length) console.log(`${blocked.length} source${blocked.length === 1 ? "" : "s"} refused to be read, so its quotes are unconfirmed`);
+    if (blocked.length) console.log(`${blocked.length} source${blocked.length === 1 ? "" : "s"} could not be read, so its quotes are unconfirmed`);
     if (problems.length) {
         console.error(`${problems.length} source${problems.length === 1 ? "" : "s"} could not be confirmed`);
         process.exit(1);

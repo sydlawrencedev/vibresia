@@ -1991,10 +1991,11 @@
       "windows",
       "linux"
     ],
-    "requirements": "Apple silicon with macOS 13 Ventura or later and 8GB of RAM, or Windows 8.1 or later; Blender 4.5 LTS is the last release to support Intel Macs",
+    "requirements": "Apple silicon with macOS 13 Ventura or later and 8GB of RAM, a GPU with 2GB of VRAM and OpenGL 4.3 or Vulkan 1.3, or Windows 8.1 or later; Blender 4.5 LTS is the last release to support Intel Macs",
     "requirementsSource": {
       "sourceUrl": "https://www.blender.org/download/requirements/",
-      "verifiedISO": "2026-11-02"
+      "verifiedISO": "2026-11-02",
+      "note": "Blender's site is behind a bot check, so a script cannot re-read this page. The figures were checked by hand on 2026-11-02."
     },
     "strengths": [
       "It covers the entire 3D pipeline in one application, from modelling and rigging through animation, simulation, rendering, compositing and motion tracking, and it includes video editing and game asset creation",
@@ -2095,21 +2096,24 @@
     "limits": [
       {
         "text": "If you publish an add-on or Python script that calls the Blender Python API, the GPL requires you to share it under a GPL compatible licence.",
-        "sourceUrl": "https://www.blender.org/about/license/",
-        "quote": "The GNU GPL license therefore requires that such scripts (if published) are being shared under a GPL compliant license.",
-        "verifiedISO": "2026-11-02"
+        "sourceUrl": "https://docs.blender.org/manual/en/latest/getting_started/about/license.html",
+        "quote": "If you modify the code and distribute the modified version, you must license your modifications available under the GPL (or a compatible license).",
+        "verifiedISO": "2026-12-16",
+        "note": "Blender's own licence page is behind a bot check, so a script cannot read it. The manual states the same rule and can be read."
       },
       {
-        "text": "The stated minimum machine is 8GB of RAM with a GPU offering 2GB of VRAM and OpenGL 4.3 or Vulkan 1.3, with 32GB of RAM recommended, and a 1920 by 1080 display is advised for live use.",
-        "sourceUrl": "https://www.blender.org/download/requirements/",
-        "quote": "a minimum resolution of 1920×1080 is recommended for optimal use",
-        "verifiedISO": "2026-11-02"
+        "text": "Blender recommends a full HD display (1920x1080) or higher.",
+        "sourceUrl": "https://docs.blender.org/manual/en/latest/getting_started/configuration/hardware.html",
+        "quote": "A full HD display (1920x1080) or higher is recommended.",
+        "verifiedISO": "2026-12-16",
+        "note": "The RAM, VRAM and graphics API figures are in the record's requirements, which come from Blender's requirements page, behind the same bot check."
       },
       {
-        "text": "The download itself is substantial, with the macOS disk image listed at 330 MB and the Windows installer at 349 MB.",
-        "sourceUrl": "https://www.blender.org/download/",
-        "quote": "330 MB",
-        "verifiedISO": "2026-11-02"
+        "text": "The download itself is substantial: the macOS disk image for Blender 5.3.1 is about 360 MB, and the Windows installer in the same release directory is about 384 MB.",
+        "sourceUrl": "https://download.blender.org/release/Blender5.3/",
+        "quote": "blender-5.3.1-macos-arm64.dmg 08-Dec-2026 10:04 359925342",
+        "verifiedISO": "2026-12-16",
+        "note": "Blender's download page is behind a bot check, so the sizes come from the release directory it links to: the macOS disk image is 359,925,342 bytes and the Windows installer is 383,569,920 bytes. The sizes change with every release."
       },
       {
         "text": "Blender cannot drive visuals from live system audio, because its frequency analysis node samples a sound data-block held in the file at a given point in time rather than an incoming signal.",
@@ -2618,28 +2622,29 @@
     },
     "limits": [
       {
-        "text": "Houdini Apprentice must be used on non-commercial projects, and cannot be used in the same pipeline as commercial or indie versions of Houdini.",
+        "text": "Houdini Apprentice is for personal, non-commercial projects only, and it saves .hipnc scene files, where Houdini Indie uses .hiplc.",
         "sourceUrl": "https://www.sidefx.com/get/try-houdini/",
-        "quote": "It must be used on Non-commercial projects",
-        "verifiedISO": "2026-11-02"
+        "quote": "Commercial use NO Only for personal, non-commercial projects",
+        "verifiedISO": "2026-12-16",
+        "note": "The scene file format is from the same table's Scene file format row: .hipnc for Apprentice and Education, .hiplc for Indie."
       },
       {
-        "text": "Apprentice renders are restricted to 1920x1080, output is watermarked in every format except .picnc, and third-party renderers cannot be used with it.",
+        "text": "Apprentice renders are restricted to 1920×1080.",
         "sourceUrl": "https://www.sidefx.com/get/try-houdini/",
-        "quote": "It is restricted to 1920x1080 when rendering",
-        "verifiedISO": "2026-11-02"
+        "quote": "Render resolution Up to 1920×1080",
+        "verifiedISO": "2026-12-16"
       },
       {
-        "text": "Houdini Digital Assets created in Apprentice cannot be used with Houdini Engine or Houdini Engine Indie.",
+        "text": "Houdini Apprentice cannot be used with Houdini Engine (Unreal, Unity, Maya, 3ds Max).",
         "sourceUrl": "https://www.sidefx.com/get/try-houdini/",
-        "quote": "Houdini Digital Assets created in Apprentice can not be used with Houdini Engine or Houdini Engine Indie",
-        "verifiedISO": "2026-11-02"
+        "quote": "Houdini Engine (Unreal, Unity, Maya, 3ds Max) No",
+        "verifiedISO": "2026-12-16"
       },
       {
         "text": "Houdini Indie is a limited commercial licence for people making less than 100,000 US dollars a year, and it is limited to three licences per studio.",
         "sourceUrl": "https://www.sidefx.com/buy/",
         "quote": "These Limited Commercial licenses are designed for people making less than $100K USD per year.",
-        "verifiedISO": "2026-11-02"
+        "verifiedISO": "2026-12-16"
       }
     ]
   },
@@ -4199,7 +4204,11 @@
       "macos",
       "windows"
     ],
-    "requirements": "macOS Sonoma (version 14) or later with 16GB of RAM and 8GB of free disk space, or Windows 11 v24H2 or later with 16GB of RAM",
+    "requirements": "An Apple silicon M1 Mac running macOS 15 Sequoia or later with 16GB of unified memory and 8GB of free disk space, or Windows 11 v24H2 or later with 16GB of RAM",
+    "requirementsSource": {
+      "sourceUrl": "https://helpx.adobe.com/after-effects/desktop/get-started/technical-requirements/system-requirements.html",
+      "verifiedISO": "2026-12-16"
+    },
     "strengths": [
       "Motion graphics and compositing in one timeline, covering 2D animation, 3D animation and visual effects.",
       "A true 3D workspace in which 3D objects are animated right alongside 2D graphics.",
@@ -4346,16 +4355,17 @@
     },
     "limits": [
       {
-        "text": "On macOS the minimum is macOS Sonoma (version 14) with 16GB of RAM and 8GB of free disk space for installation.",
+        "text": "On macOS the minimum is an Apple silicon M1 Mac running macOS 15 Sequoia, with 16GB of unified memory and 8GB of available hard disk space.",
         "sourceUrl": "https://helpx.adobe.com/after-effects/desktop/get-started/technical-requirements/system-requirements.html",
-        "quote": "macOS Sonoma (version 14)",
-        "verifiedISO": "2026-11-03"
+        "quote": "macOS 15 Sequoia",
+        "verifiedISO": "2026-12-16",
+        "note": "The processor, memory and storage come from the same table's Minimum specifications column for macOS."
       },
       {
         "text": "On Windows the minimum is Windows 11 v24H2 with 16GB of RAM and an Intel 6th Generation or newer or AMD Ryzen 1000 Series or newer CPU.",
         "sourceUrl": "https://helpx.adobe.com/after-effects/desktop/get-started/technical-requirements/system-requirements.html",
         "quote": "Windows 11 v24H2",
-        "verifiedISO": "2026-11-03"
+        "verifiedISO": "2026-12-16"
       },
       {
         "text": "Only 64-bit plug-ins work, so any 32-bit plug-in for After Effects needs a new 64-bit version.",

@@ -254,10 +254,11 @@
       ],
       "noVisualizerNote": "Amazon's help pages that we could read don't mention a visualiser.",
       "macApp": {
-        "text": "Whether Amazon still offers a Mac desktop app is unclear: a February 2025 Amazon forum post, relayed on Apple's forums, says it was discontinued.",
-        "sourceUrl": "https://discussions.apple.com/thread/255979675",
-        "verifiedISO": "2026-11-02",
-        "needsHandCheck": "Amazon's own download page couldn't be read; check whether the Mac app is still offered."
+        "text": "Amazon Music publishes no native Mac app on the App Store: its listing gives the platforms as iPhone, iPad, Apple TV and Apple Watch.",
+        "sourceUrl": "https://apps.apple.com/us/app/amazon-music/id510855668",
+        "quote": "iPhone, iPad, Apple TV, Apple Watch",
+        "verifiedISO": "2026-12-16",
+        "needsHandCheck": "Amazon's own download pages are rendered by script, so a Mac build offered outside the App Store can't be ruled out from here."
       },
       "webPlayer": {
         "text": "Amazon Music plays in a browser at music.amazon.com, in Safari, Chrome, Firefox and Edge.",
@@ -391,8 +392,10 @@
         {
           "text": "TikTok's help centre lists visual effects among the effect types a creator can layer onto their own recordings, including flashing, blurring and dissolving.",
           "sourceUrl": "https://www.tiktok.com/support/faq_detail?id=7581820704207936011",
-          "quote": "Visual effects: Layer dynamic effects like flashing, blurring, dissolving, and more to make your creations stand out.",
-          "verifiedISO": "2026-11-03"
+          "quote": "Visual effects: Layer dynamic effects like flashing, blurring, dissolving and more to make your creations stand out.",
+          "verifiedISO": "2026-12-16",
+          "needsHandCheck": true,
+          "note": "TikTok's help centre is rendered by script, so a script sees an empty page. The wording was read from the rendered page on 2026-12-16."
         },
         {
           "text": "The audio visualisers people post on TikTok are made with other apps, and TikTok's own discover page for audio visualisers shows creators working in YouCut, After Effects, Alight Motion, FL Studio, TouchDesigner and Wallpaper Engine.",
@@ -431,14 +434,18 @@
         {
           "text": "TikTok's help centre says songs from TikTok can be added to playlists in Amazon Music, Apple Music and Spotify.",
           "sourceUrl": "https://www.tiktok.com/support/faq_detail?id=7581820709165636107",
-          "quote": "You can add songs from TikTok to your playlists on a variety of music apps including Amazon Music, Apple Music, and Spotify.",
-          "verifiedISO": "2026-11-03"
+          "quote": "You can add songs from TikTok to your playlists on a variety of music apps including Amazon Music, Apple Music and Spotify.",
+          "verifiedISO": "2026-12-16",
+          "needsHandCheck": true,
+          "note": "TikTok's help centre is rendered by script, so a script sees an empty page. The wording was read from the rendered page on 2026-12-16."
         },
         {
           "text": "TikTok Studio, the creator tool, is available in a web browser as well as in the app.",
           "sourceUrl": "https://www.tiktok.com/support/faq_detail?id=7581820705491229240",
           "quote": "You can also access TikTok Studio with limited tools for creators in the TikTok app and web browser.",
-          "verifiedISO": "2026-11-03"
+          "verifiedISO": "2026-12-16",
+          "needsHandCheck": true,
+          "note": "TikTok's help centre is rendered by script, so a script sees an empty page. The wording was read from the rendered page on 2026-12-16."
         },
         {
           "text": "Effect House, the tool for building TikTok effects, is offered as a free desktop app for Mac or PC.",

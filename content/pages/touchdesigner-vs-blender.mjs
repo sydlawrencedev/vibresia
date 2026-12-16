@@ -47,7 +47,7 @@ export default (h) => ({
         },
         {
             h2: "Where both fall short",
-            html: `<p><b>Neither is small.</b> Blender's download is listed at 330 MB for the macOS disk image and 349 MB for the Windows installer, and ${h.limit("blender", 1)} TouchDesigner is a full environment too, and it wants a machine that can run it.</p>
+            html: `<p><b>Neither is small.</b> ${h.limit("blender", 2)} ${h.limit("blender", 1)} TouchDesigner is a full environment too, and it wants a machine that can run it.</p>
     <p><b>Both are built to be driven by a person.</b> Neither plays by itself. Blender wants a scene built and then rendered; TouchDesigner wants a network of nodes built and then run. Either way, the result is only as good as the work you put in.</p>
     <p><b>Neither is a music visualiser.</b> Both are general tools, and both expect you to bring the content and decide how it reacts. If what you want is visuals that react to what the Mac is playing, with nothing to prepare, that is a different job than either of these does.</p>`,
         },

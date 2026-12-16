@@ -5,6 +5,54 @@ for which queries, and why. Newest first. It's how a ranking change gets
 explained later (docs/seo.md, Phase 6). Log the deploy date when a change goes
 live, not the commit date.
 
+## 2026-12-16 (not deployed yet): competitor facts corrected at the source
+
+`scripts/check-sources.mjs` could not confirm eleven facts on 2026-12-16. Ten were
+corrected at the source and one was dropped, and the checker itself was changed so
+the same failures cannot sit there unnoticed. Not a ranking change: a correction of
+facts about other products, on the pages that state them.
+
+- **After Effects' macOS requirement was wrong.** Adobe's system requirements page
+  now lists macOS 15 Sequoia as the minimum, on an Apple silicon M1 Mac, with 16GB
+  of unified memory. Our records said macOS Sonoma (version 14). Corrected in
+  `content/data/competitors.json` (verified 2026-12-16) and regenerated:
+  `/comparison/touchdesigner-vs-after-effects`, where the claim appeared in four
+  places. A `requirementsSource` was added, so the requirement is sourced rather
+  than floating on its own.
+- **Houdini's three quotes came from a page that was restructured.** SideFX replaced
+  the sentences on `/get/try-houdini/` with a comparison table. The facts still
+  hold; the quotes now quote the table (`Commercial use NO Only for personal,
+  non-commercial projects`, `Render resolution Up to 1920×1080`, `Houdini Engine
+  (Unreal, Unity, Maya, 3ds Max) No`). The claim that digital assets created in
+  Apprentice cannot be used with Houdini Engine was dropped: the page no longer
+  says it. Regenerated `/comparison/houdini-vs-touchdesigner`.
+- **Blender's three quotes came from a site behind a bot check.** blender.org
+  answers 403 to a script, so its quotes could never be confirmed. They now come
+  from pages a script can read: the manual for the GPL rule and the display
+  recommendation, and Blender's own release directory for the download sizes
+  (5.3.1 is about 360 MB for the macOS disk image and 384 MB for the Windows
+  installer, not the 330 MB and 349 MB our page said). The RAM, VRAM and graphics
+  API figures moved into the record's requirements, which keep the human-checked
+  source. Regenerated `/comparison/touchdesigner-vs-blender`.
+- **TikTok's three quotes were on pages built by script, and two had a serial comma
+  the page does not have.** The help centre renders in the browser, so the wording
+  was read from the rendered page on 2026-12-16 and the quotes corrected to
+  match: `dissolving and more`, not `dissolving, and more`, and `Apple Music and
+  Spotify`, not `Apple Music, and Spotify`. The facts are marked for a person to
+  check.
+- **Amazon Music's citation pointed at Apple's retired Discussions forum.**
+  `discussions.apple.com/thread/255979675` redirects to support.apple.com. The
+  fact now rests on Amazon Music's App Store listing, which gives the platforms
+  as iPhone, iPad, Apple TV and Apple Watch, so the page says Amazon publishes no
+  native Mac app rather than that it is unclear. Regenerated
+  `/blog/amazon-music-visualizer-mac`.
+- **The ATEM manual is 322 MB.** The two quotes taken from Blackmagic's manual
+  could never be checked because the fetch was cut off at the page timeout. PDFs
+  now get four minutes, and the checker tells a page built by script (an empty
+  framework root) apart from a page whose wording changed: the first is reported
+  as unconfirmed, the second still fails. `scripts/check-sources.test.mjs` covers
+  both.
+
 ## 2026-12-16 (not deployed yet): vMix output counts corrected
 
 vMix's own pages now say up to eight NDI outputs (`https://www.vmix.com/ndi/`) and list eight external and eight virtual outputs in the edition table (`https://www.vmix.com/purchase/`); our records said four, from 2 November. Updated `content/data/competitors.json` (verified 2026-12-16) and regenerated the six pages that use it: `propresenter-vs-vmix`, `vmix-vs-atem`, `vmix-vs-obs`, `vmix-vs-resolume`, `vmix-vs-tricaster`, `vmix-vs-wirecast`. The old claim that the extra outputs come "only with the 4K, Pro and Max editions" was dropped for the output table, because the flattened page does not show which edition has which count; the NDI sentence keeps it, because vMix says so in words. Not a ranking change: a correction of a competitor fact. Found by `scripts/check-sources.mjs`.

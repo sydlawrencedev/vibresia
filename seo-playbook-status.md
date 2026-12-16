@@ -250,7 +250,7 @@ Run against the playbook's gates with the project's own validators:
 |---|---|
 | 1a Product truth sheet (`content/product-truth.md`) | Exists, checked 2 November 2026. The contradiction search was not rerun |
 | 1b Competitor records | `node scripts/check-competitors.mjs`: 35 competitors, all sourced |
-| 1b Sources of quotes | `node scripts/check-sources.mjs`: 6 sources refused to be read and 13 could not be confirmed, so those quotes are unconfirmed. **Partly fixed 2026-12-16: the vMix quotes were stale (vMix now says eight outputs) and are corrected. Still open: 3 Houdini quotes (page restructured), 3 TikTok quotes, 1 After Effects quote (Adobe returns 403 to a script), 1 Amazon Music source that redirects to another site, 2 Atem quotes (PDF timed out), and 6 pages that refuse a script (Blender, Tidal, SoundCloud)** |
+| 1b Sources of quotes | `node scripts/check-sources.mjs`: **no failures on 2026-12-16.** 423 sources checked, 252 of them with a quote. Ten sources cannot be read by a script, so their quotes are unconfirmed and marked for a person to check: four behind a bot check (Blender, Tidal, SoundCloud) and six built by script (TikTok, Twitch). Every quote that could not be confirmed on 2026-12-16 was fixed at the source: the vMix counts, the After Effects macOS requirement (which was wrong: macOS 15 Sequoia on an Apple silicon M1, not Sonoma 14), the three Houdini quotes (the page was restructured into a table), the three Blender quotes (moved to the manual and to Blender's release directory), the three TikTok quotes (two had a serial comma the page does not have), the Amazon Music citation (Apple's Discussions forum is retired, so it points at the App Store listing) and the two ATEM quotes (the manual is 322 MB, so PDFs now get a longer budget) |
 | 1c Demand plan | `content/url-plan.csv`, 52 URLs |
 | 2g Page specs | `content/page-specs/` does not exist. The playbook's page-spec gate (Phase 5) is not in place |
 | 4 Schema | `node scripts/check-schema.mjs`: every indexable page has the Organization and WebSite nodes, and the FAQs it shows |
@@ -258,4 +258,4 @@ Run against the playbook's gates with the project's own validators:
 | 4 Crawl, status, robots | `docs/seo-audit/seo-audit-2026-12-16.md`: 58 sitemap URLs, all 200, no crawl findings, robots allows all |
 | 6 Changelog | `SEO_CHANGELOG.md`, newest entry 2026-12-03. January 2027 year refresh is due |
 
-The playbook is at its review gate, not finished: the unconfirmed quotes and the missing page specs are open.
+The playbook is at its review gate, not finished: the missing page specs are open, and the ten sources a script cannot read still need a person to look at them.
