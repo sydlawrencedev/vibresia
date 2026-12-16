@@ -4,8 +4,8 @@ The set of products Vibresia is compared against, and what each one is. The
 market scanner checks this list for new entrants and the harvest uses it to
 decide which comparisons are worth writing.
 
-Last reviewed: 11 November 2026. Derived from the comparison pages that exist
-in `site/comparison/`.
+Last reviewed: 16 December 2026. Derived from the comparison pages that exist
+in `site/comparison/`, plus competitors the market scanner has flagged.
 
 ## Direct competitors
 
@@ -24,6 +24,7 @@ a Mac.
 | ProjectM | Free, open source | Free for any use and open source under the MIT licence. |
 | MilkDrop | Free, open source | Free for any use, with no output cap and no licence tiers. |
 | NestDrop | Free, open source | The NestDrop competitor page. |
+| LUME | Free, system-audio visualiser | Imaginando, announced 10 December 2026. macOS 14.2 or later and Windows. Listens to system output. Fourteen visuals. No comparison page yet: brand search is under 20 impressions a month. |
 | VVVV | Paid | Live visuals and installations. |
 | Houdini | Paid | Procedural 3D, heavy for this job. |
 | Blender | Free and open source | The Blender comparison page. |
