@@ -5,12 +5,9 @@ for which queries, and why. Newest first. It's how a ranking change gets
 explained later (docs/seo.md, Phase 6). Log the deploy date when a change goes
 live, not the commit date.
 
-## 2026-12-16 (deployed 2026-12-16): competitor facts corrected at the source
+## 2026-12-16 (deployed 2026-12-16T12:47:56Z): competitor facts corrected at the source
 
-`scripts/check-sources.mjs` could not confirm eleven facts on 2026-12-16. Ten were
-corrected at the source and one was dropped, and the checker itself was changed so
-the same failures cannot sit there unnoticed. Not a ranking change: a correction of
-facts about other products, on the pages that state them.
+`scripts/check-sources.mjs` could not confirm twelve quotes across thirteen facts on 2026-12-16: ten whose source could be read but had changed, and three behind a bot check. One of them was a wrong fact and is now correct; the rest were re-quoted or re-sourced at the source, and one claim the page no longer supports was dropped. The checker itself was changed so the same failures cannot sit there unnoticed. Not a ranking change: a correction of facts about other products, on the pages that state them.
 
 - **After Effects' macOS requirement was wrong.** Adobe's system requirements page
   now lists macOS 15 Sequoia as the minimum, on an Apple silicon M1 Mac, with 16GB
@@ -45,13 +42,15 @@ facts about other products, on the pages that state them.
   fact now rests on Amazon Music's App Store listing, which gives the platforms
   as iPhone, iPad, Apple TV and Apple Watch, so the page says Amazon publishes no
   native Mac app rather than that it is unclear. Regenerated
-  `/blog/amazon-music-visualizer-mac`.
+  `/blog/amazon-music-visualizer-mac`, and the source list on
+  `/blog/apple-music-visualizer`, which carries the same record.
 - **The ATEM manual is 322 MB.** The two quotes taken from Blackmagic's manual
   could never be checked because the fetch was cut off at the page timeout. PDFs
   now get four minutes, and the checker tells a page built by script (an empty
   framework root) apart from a page whose wording changed: the first is reported
   as unconfirmed, the second still fails. `scripts/check-sources.test.mjs` covers
-  both. Deployed 2026-12-16 as Worker version 73b53966-47f3-4f22-8ad8-03d91fb8d411.
+  both. Deployed 2026-12-16T12:47:56Z as Worker version
+  73b53966-47f3-4f22-8ad8-03d91fb8d411.
 
 ## 2026-12-16 (deployed 2026-12-16T11:15:09Z): vMix output counts corrected
 

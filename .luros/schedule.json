@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "note": "Cron per routine from each module's references/onboarding.json (16 December 2026). The scheduler is the T3 task 'Vibresia Daily Routines' (weekdays 04:00), chosen by the owner on 16 December 2026 instead of launchd, because Luros's unattended Claude runner only allows `node scripts/*`. Instruction text: npm_config_cache=\"$PWD/.npm-cache\" npx -y @skillsvault-dev/cli@0.9.1 read <capability> references/routines/<routine>.md. Record each run with `node scripts/analytics.mjs record`.",
+  "note": "Cron per routine from each module's references/onboarding.json (16 December 2026). The scheduler is the T3 task 'Vibresia Daily Routines' (weekdays 04:00), chosen by the owner on 16 December 2026 instead of launchd, because Luros's unattended Claude runner only allows `node scripts/*`. Instruction text: npm_config_cache=\"$PWD/.npm-cache\" npx -y @skillsvault-dev/cli@0.9.1 read <capability> references/routines/<routine>.md. Record each run with `node scripts/analytics.mjs record`. A routine's work is merged into `main` and deployed rather than left in a pull request, by the owner's decision on 16 December 2026; see agents/growth/NOTES.md and agents/content-brand/NOTES.md, which every run reads before it starts.",
   "manual": [
     {
       "capability": "luros-engineering",
