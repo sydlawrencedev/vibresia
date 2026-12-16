@@ -160,7 +160,7 @@
       "id": "onboarding-complete",
       "label": "Onboarding complete",
       "status": "pending",
-      "detail": "Reopened 2026-12-16: files installed and access verified, but setup is not complete. See .luros/setup-progress.json: 10 playbooks await review, 1 audit-based first run is partial (AI visibility), and 3 weekend schedules are blocked."
+      "detail": "Reopened 2026-12-16: files installed and access verified, but setup is not complete. See .luros/setup-progress.json: playbooks await the owner's review, AI visibility is partial (Perplexity and Claude not asked), and the T3 task's first run on the new schedule table is unverified."
     }
   }
 }
