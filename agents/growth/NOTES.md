@@ -1,8 +1,7 @@
-# Notes for `growth`
+# Project-local notes
 
-Project-local overrides for the Growth agent. **These beat anything written in
-`AGENTS.md` for this project.** They do not touch the autonomy of a routine, its
-review list, the brand layer or the project's permissions.
+Anything here overrides the defaults in the agent's definition for this project only.
+It never overrides the brand layer.
 
 ## How this project ships
 
@@ -27,6 +26,43 @@ What this does not change:
 - A run that changed nothing still reports `SHIP=none`, and says so in the
   report rather than in a pull request nobody opened.
 - The run is still recorded with `node scripts/analytics.mjs record`.
+
+## Targets
+
+The growth targets live here. Set by the owner.
+
+**None set yet.** The first CRO run (11 November 2026) could not judge any
+change against a target, because there is no download target to judge it
+against, only the measured baseline. The baselines that were measured, to
+judge the next run against:
+
+| Measure | Baseline, 28 days to 2026-11-11 | Source |
+|---|---|---|
+| Downloads, whole site | 236 | Worker `download_requested`, `properties.$lib = 'vibresia-web'` |
+| Downloads, home page | 64 (27.0% of 237 visits) | Worker, `src` in `hero`, `after_gallery` |
+| Downloads, share pages | 87 | Worker, `src` like `share_%` |
+| Downloads, blog | 18 (30.5% of 59 visits) | Worker, `src` like `seo-...` for a blog slug |
+| Downloads, comparison | 10 (13.2% of 76 visits) | Worker, `src` like `seo-...` for a comparison slug |
+| Browser download clicks | 30 | `download_clicked` |
+| Install command copies | 8 | `install_command_copied` |
+
+The share page figure is a download count, not a rate. See the run note in
+`agents/growth/memory/2026-11-11.md` for why a rate cannot be calculated
+there until the share CTA carries a browser event.
+
+## Things the next run must not forget
+
+- Filter every query on `properties.$lib = 'vibresia-web'`. The PostHog
+  project also carries `audiovane-web`.
+- Use `$pageview` for visits. `page_view` is a legacy event that stopped on
+  2026-11-04.
+- Attribute downloads by the `src` parameter on the link. The `Referer`
+  header is missing on 53% of downloads.
+- The question-shaped pages are published under `/blog/` and are counted in
+  the Blog type. Use `sitemaps/questions.xml` as the authority on a page's
+  intended type.
+- The PostHog query API on this project answers inline in the POST body.
+  Polling `/api/projects/673583/query/{cache_key}/` returns 404.
 
 ## Learned
 

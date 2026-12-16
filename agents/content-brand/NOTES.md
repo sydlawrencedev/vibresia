@@ -1,8 +1,7 @@
-# Notes for `content-brand`
+# Project-local notes
 
-Project-local overrides for the Content Brand agent. **These beat anything
-written in `AGENTS.md` for this project.** They do not touch the autonomy of a
-routine, its review list, the brand layer or the project's permissions.
+Anything here overrides the defaults in the agent's definition for this project only.
+It never overrides the brand layer.
 
 ## How this project ships
 
