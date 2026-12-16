@@ -5,7 +5,7 @@ for which queries, and why. Newest first. It's how a ranking change gets
 explained later (docs/seo.md, Phase 6). Log the deploy date when a change goes
 live, not the commit date.
 
-## 2026-12-16 (not deployed yet): competitor facts corrected at the source
+## 2026-12-16 (deployed 2026-12-16): competitor facts corrected at the source
 
 `scripts/check-sources.mjs` could not confirm eleven facts on 2026-12-16. Ten were
 corrected at the source and one was dropped, and the checker itself was changed so
@@ -51,7 +51,7 @@ facts about other products, on the pages that state them.
   now get four minutes, and the checker tells a page built by script (an empty
   framework root) apart from a page whose wording changed: the first is reported
   as unconfirmed, the second still fails. `scripts/check-sources.test.mjs` covers
-  both.
+  both. Deployed 2026-12-16 as Worker version 73b53966-47f3-4f22-8ad8-03d91fb8d411.
 
 ## 2026-12-16 (not deployed yet): vMix output counts corrected
 
