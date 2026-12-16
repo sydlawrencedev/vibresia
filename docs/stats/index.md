@@ -24,6 +24,10 @@ the page rather than republishing under a new path.
 |---|---|---|
 | What people look for when they look for a Mac music visualiser | What do people actually reach for when they are looking for a music visualiser for a Mac? | Drafted 2026-11-12, waiting on the owner's written sign-off. Not published. |
 
+## Plans
+
+- [2026-Q4 shortlist](plans/2026-Q4-shortlist.md), written 2026-12-16.
+
 ## Notes
 
 - The first publication needs the owner's written sign-off on the draft.

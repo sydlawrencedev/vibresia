@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-16T08:43:10.160Z",
+  "updated_at": "2026-12-16T09:15:00.000Z",
   "answers": {
     "website_content_access": "Local change proposals only; no CMS write access configured",
     "product_facts": "docs/product-facts.md",
@@ -159,7 +159,8 @@
     "onboarding-complete": {
       "id": "onboarding-complete",
       "label": "Onboarding complete",
-      "status": "complete"
+      "status": "pending",
+      "detail": "Reopened 2026-12-16: files installed and access verified, but setup is not complete. See .luros/setup-progress.json: 10 playbooks await review, 1 audit-based first run is partial (AI visibility), and 3 weekend schedules are blocked."
     }
   }
 }

@@ -1,3 +1,15 @@
 {"kind":"routine","name":"gsc-keyword-harvesting","status":"completed","started":"2026-12-16T03:55:00Z","ended":"2026-12-16T04:02:00Z","recordedAt":"2026-12-16T04:02:25.022Z"}
 {"kind":"routine","name":"posthog-error-check","status":"completed","started":"2026-12-16T04:00:00Z","ended":"2026-12-16T04:02:30Z","recordedAt":"2026-12-16T04:02:25.044Z"}
 {"kind":"routine","name":"ongoing-market-scanner","status":"completed","started":"2026-12-16T03:58:00Z","ended":"2026-12-16T04:03:30Z","recordedAt":"2026-12-16T04:02:25.067Z"}
+{"kind":"routine","name":"seo-audit","status":"completed","started":"2026-12-16T08:46:00Z","ended":"2026-12-16T08:52:00Z","recordedAt":"2026-12-16T09:11:58.526Z"}
+{"kind":"routine","name":"fact-routing","status":"completed","started":"2026-12-16T08:52:00Z","ended":"2026-12-16T08:53:00Z","recordedAt":"2026-12-16T09:11:58.549Z"}
+{"kind":"routine","name":"link-building","status":"completed","started":"2026-12-16T08:53:00Z","ended":"2026-12-16T08:54:00Z","recordedAt":"2026-12-16T09:11:58.572Z"}
+{"kind":"routine","name":"channel-ledger","status":"completed","started":"2026-12-16T08:53:00Z","ended":"2026-12-16T08:54:00Z","recordedAt":"2026-12-16T09:11:58.594Z"}
+{"kind":"routine","name":"channel-map","status":"completed","started":"2026-12-16T08:54:00Z","ended":"2026-12-16T08:54:00Z","recordedAt":"2026-12-16T09:11:58.618Z"}
+{"kind":"routine","name":"internal-linking","status":"completed","started":"2026-12-16T08:54:00Z","ended":"2026-12-16T08:55:00Z","recordedAt":"2026-12-16T09:11:58.640Z"}
+{"kind":"routine","name":"original-statistics","status":"completed","started":"2026-12-16T08:55:00Z","ended":"2026-12-16T08:56:00Z","recordedAt":"2026-12-16T09:11:58.662Z"}
+{"kind":"routine","name":"conversion-rate-optimisation","status":"completed","started":"2026-12-16T08:56:00Z","ended":"2026-12-16T08:57:00Z","recordedAt":"2026-12-16T09:11:58.685Z"}
+{"kind":"routine","name":"organic-conversion-review","status":"completed","started":"2026-12-16T08:56:00Z","ended":"2026-12-16T08:57:00Z","recordedAt":"2026-12-16T09:11:58.710Z"}
+{"kind":"routine","name":"github-issue-triage","status":"completed","started":"2026-12-16T08:57:00Z","ended":"2026-12-16T08:58:00Z","recordedAt":"2026-12-16T09:11:58.733Z"}
+{"kind":"routine","name":"security-advisory-check","status":"completed","started":"2026-12-16T08:58:00Z","ended":"2026-12-16T09:00:00Z","recordedAt":"2026-12-16T09:11:58.756Z"}
+{"kind":"routine","name":"ai-visibility-check","status":"completed","started":"2026-12-16T09:00:00Z","ended":"2026-12-16T09:11:00Z","recordedAt":"2026-12-16T09:11:58.779Z"}

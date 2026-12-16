@@ -2095,3 +2095,58 @@ site does not fire. Until that is settled, this routine reports a failed
 data-health check and an empty queue every week.
 
 ---
+
+## 2026-12-16: first Luros run of the conversion check and the organic review
+
+Run by Claude in the Luros setup session, not by the runner. Window: 2026-11-19 to 2026-12-16 (28 days), because the
+7-day window is too thin for a first read. PostHog project 673583 and the Search Console export in
+`ops/seo/pulse/exports/gsc-28d.json` (latest complete date 2026-12-16). Nothing shipped.
+
+### Data health
+
+- Daily firing was checked for November only (`docs/channels/ledger.md`: `download_clicked` on 25 of 30 days). `$pageview` carries `$current_url`; `download_clicked` carries no page property, so
+  clicks are attributed to a page by joining on `$session_id` to the session's first page view.
+- Crawlers: the Worker marks automation, but this query does not apply that marker, so all session counts include any crawler
+  that ran the script. Comparison sessions are the most exposed: 22 search clicks and 1,464 impressions against 910 sessions.
+  Treat the comparison row as an upper bound on human sessions.
+- `download_requested` is one distinct id and cannot be joined to a visit (`docs/conversion-model.md`).
+
+### Visit to download click, by the session's landing page type (counts beside every rate)
+
+| Landing type | Sessions | Sessions with a download click | Rate |
+|---|---|---|---|
+| Home | 663 | 132 | 19.9% |
+| Blog | 362 | 6 | 1.7% |
+| Comparison | 910 | 1 | 0.1% |
+| Share | 429 | 0 | 0 |
+| Gallery (`/vibescapes`) | 206 | 0 | 0 |
+| Agents | 62 | 0 | 0 |
+| Other | 331 | 1 | 0.3% |
+
+The home page is the reference. The comparison pages are the bottom of the table and the largest landing type, so by the routine's own
+rule they are the type to work on. The one thing that could make this a false alarm is crawler traffic, which cannot be separated here.
+
+### Organic acquisition (search-engine first referrer, by the person's first page)
+
+| Landing type | Search clicks (GSC) | Impressions (GSC) | People from search engines (PostHog) | Of those, clicked download | Signal gate (10 per type) |
+|---|---|---|---|---|---|
+| Home | 34 | 120 | 65 | 36 | Passes. Mostly branded queries |
+| Blog | 8 | 625 | 31 | 5 | Insufficient signal |
+| Comparison | 22 | 1,464 | 38 | 1 | Insufficient signal (1 of 38) |
+| Share | 1 | 129 | 10 | 0 | Insufficient signal |
+
+Search columns and analytics columns are kept apart and not divided into each other. At these volumes one person moves a rate by
+several points, so none of this is a trend.
+
+### Review queue (at most 3, nothing applied)
+
+1. **Comparison pages: what a reader does after the verdict.** Evidence: 22 clicks, 1,464 impressions, 1 download click from 38
+   search-referred people. Proposed change: a single download call to action at the end of the verdict, worded by `content-brand`.
+   Primary metric: sessions with a download click per comparison landing session. Guardrail: bounce and time on page. Review
+   window: 28 days from deploy. Keep if the rate is above 0.5% on at least 300 sessions; revert if it falls; otherwise inconclusive.
+   Blocked on: separating crawler traffic, because 910 sessions may not be people.
+2. **Home page: title and subheading** (see `docs/homepage/review-2026-12-16.md`). Home is 20% of sessions to a click already, so the
+   upside is smaller than the comparison fix, and the hero needs the owner's approval.
+3. Not proposed: any change to `/share/*` or `/vibescapes`, which the lock script parks for seven days.
+
+No experiment freeze exists. No deploy date or SHA was recorded because nothing deployed.

@@ -1,0 +1,133 @@
+{
+  "schema_version": 1,
+  "note": "Cron per routine from each module's references/onboarding.json (16 December 2026). The scheduler is the T3 task 'Vibresia Daily Routines' (weekdays 04:00), chosen by the owner on 16 December 2026 instead of launchd, because Luros's unattended Claude runner only allows `node scripts/*`. Instruction text: npm_config_cache=\"$PWD/.npm-cache\" npx -y @skillsvault-dev/cli@0.9.1 read <capability> references/routines/<routine>.md. Record each run with `node scripts/analytics.mjs record`.",
+  "manual": [
+    {
+      "capability": "luros-engineering",
+      "routine": "dogfood-testing",
+      "trigger": "before a release"
+    }
+  ],
+  "routines": [
+    {
+      "capability": "luros-search",
+      "routine": "seo-audit",
+      "cadence": "weekly",
+      "cron": "29 3 * * 1",
+      "owner": "growth",
+      "instructions": "npm_config_cache=\"$PWD/.npm-cache\" npx -y @skillsvault-dev/cli@0.9.1 read luros-search references/routines/seo-audit.md"
+    },
+    {
+      "capability": "luros-search",
+      "routine": "gsc-keyword-harvesting",
+      "cadence": "daily",
+      "cron": "34 2 * * *",
+      "owner": "growth",
+      "instructions": "npm_config_cache=\"$PWD/.npm-cache\" npx -y @skillsvault-dev/cli@0.9.1 read luros-search references/routines/gsc-keyword-harvesting.md"
+    },
+    {
+      "capability": "luros-search",
+      "routine": "internal-linking",
+      "cadence": "weekly",
+      "cron": "5 3 * * 1",
+      "owner": "growth",
+      "instructions": "npm_config_cache=\"$PWD/.npm-cache\" npx -y @skillsvault-dev/cli@0.9.1 read luros-search references/routines/internal-linking.md"
+    },
+    {
+      "capability": "luros-search",
+      "routine": "ai-visibility-check",
+      "cadence": "weekly",
+      "cron": "48 3 * * 2",
+      "owner": "growth",
+      "instructions": "npm_config_cache=\"$PWD/.npm-cache\" npx -y @skillsvault-dev/cli@0.9.1 read luros-search references/routines/ai-visibility-check.md"
+    },
+    {
+      "capability": "luros-search",
+      "routine": "link-building",
+      "cadence": "weekly",
+      "cron": "12 3 * * 2",
+      "owner": "growth",
+      "instructions": "npm_config_cache=\"$PWD/.npm-cache\" npx -y @skillsvault-dev/cli@0.9.1 read luros-search references/routines/link-building.md"
+    },
+    {
+      "capability": "luros-search",
+      "routine": "original-statistics",
+      "cadence": "monthly",
+      "cron": "52 3 1 * *",
+      "owner": "content-brand",
+      "instructions": "npm_config_cache=\"$PWD/.npm-cache\" npx -y @skillsvault-dev/cli@0.9.1 read luros-search references/routines/original-statistics.md"
+    },
+    {
+      "capability": "luros-search",
+      "routine": "channel-map",
+      "cadence": "quarterly",
+      "cron": "20 3 1 */3 *",
+      "owner": "gtm-owner",
+      "instructions": "npm_config_cache=\"$PWD/.npm-cache\" npx -y @skillsvault-dev/cli@0.9.1 read luros-search references/routines/channel-map.md"
+    },
+    {
+      "capability": "luros-search",
+      "routine": "fact-routing",
+      "cadence": "weekly",
+      "cron": "37 3 * * 6",
+      "owner": "content-brand",
+      "instructions": "npm_config_cache=\"$PWD/.npm-cache\" npx -y @skillsvault-dev/cli@0.9.1 read luros-search references/routines/fact-routing.md"
+    },
+    {
+      "capability": "luros-conversion",
+      "routine": "conversion-rate-optimisation",
+      "cadence": "weekly",
+      "cron": "16 3 * * 4",
+      "owner": "growth",
+      "instructions": "npm_config_cache=\"$PWD/.npm-cache\" npx -y @skillsvault-dev/cli@0.9.1 read luros-conversion references/routines/conversion-rate-optimisation.md"
+    },
+    {
+      "capability": "luros-conversion",
+      "routine": "organic-conversion-review",
+      "cadence": "weekly",
+      "cron": "33 3 * * 4",
+      "owner": "growth",
+      "instructions": "npm_config_cache=\"$PWD/.npm-cache\" npx -y @skillsvault-dev/cli@0.9.1 read luros-conversion references/routines/organic-conversion-review.md"
+    },
+    {
+      "capability": "luros-plan",
+      "routine": "channel-ledger",
+      "cadence": "monthly",
+      "cron": "7 3 1 * *",
+      "owner": "biz-ops",
+      "instructions": "npm_config_cache=\"$PWD/.npm-cache\" npx -y @skillsvault-dev/cli@0.9.1 read luros-plan references/routines/channel-ledger.md"
+    },
+    {
+      "capability": "luros-plan",
+      "routine": "ongoing-market-scanner",
+      "cadence": "daily",
+      "cron": "2 2 * * *",
+      "owner": "market-strategy-synthesizer",
+      "instructions": "npm_config_cache=\"$PWD/.npm-cache\" npx -y @skillsvault-dev/cli@0.9.1 read luros-plan references/routines/ongoing-market-scanner.md"
+    },
+    {
+      "capability": "luros-engineering",
+      "routine": "github-issue-triage",
+      "cadence": "weekly",
+      "cron": "51 3 * * 0",
+      "owner": "version-control",
+      "instructions": "npm_config_cache=\"$PWD/.npm-cache\" npx -y @skillsvault-dev/cli@0.9.1 read luros-engineering references/routines/github-issue-triage.md"
+    },
+    {
+      "capability": "luros-engineering",
+      "routine": "posthog-error-check",
+      "cadence": "daily",
+      "cron": "38 2 * * *",
+      "owner": "tech-team",
+      "instructions": "npm_config_cache=\"$PWD/.npm-cache\" npx -y @skillsvault-dev/cli@0.9.1 read luros-engineering references/routines/posthog-error-check.md"
+    },
+    {
+      "capability": "luros-engineering",
+      "routine": "security-advisory-check",
+      "cadence": "weekly",
+      "cron": "22 3 * * 0",
+      "owner": "security-researcher",
+      "instructions": "npm_config_cache=\"$PWD/.npm-cache\" npx -y @skillsvault-dev/cli@0.9.1 read luros-engineering references/routines/security-advisory-check.md"
+    }
+  ]
+}

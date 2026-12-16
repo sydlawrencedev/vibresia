@@ -1,0 +1,41 @@
+# Channel map
+
+Run 2026-12-16 (first run). Stages: **Reach** (people find it), **Evaluate** (they decide it is for them),
+**Download** (the conversion) and **Return** (they keep using it). Ways: build, partner, pay, acquire.
+Product facts: `content/product-truth.md`. Last ledger: `docs/channels/ledger.md`.
+
+## The gaps
+
+1. **Return has no channel.** There is no email, account or newsletter, so nothing brings a user back
+   except the app updating itself. Nobody owns it, and the ledger cannot measure it.
+2. **Every Reach channel that works is rented or unowned.** Search (Google, 61 people in November) depends on one
+   engine. 83 per cent of people arrive as direct with no known source. The one site that sends people reliably
+   (synthtopia.com, 171 people in the 28 days to 16 December) is a third party the project does not control.
+3. **A competitor runs the same job and the project has no answer in Reach.** LUME (Imaginando, announced
+   10 December 2026) is a free Mac and Windows system-audio visualiser
+   (`docs/market-scan/2026-12-16.md`). Whether it runs channels the project lacks has not been checked.
+4. **Evaluate is built, not measured.** 34 comparison and 17 blog pages exist, but non-branded search gives
+   3 clicks in 28 days.
+
+## What to stop
+
+Nothing. No channel has run long enough or cost anything: there is no recorded spend.
+
+## The next two
+
+| | Channel one | Channel two |
+|---|---|---|
+| Stage and way | Evaluate and Download, **build**: improve the pages that already rank and the home page | Reach, **partner**: outreach to music and creative-coding sites like synthtopia.com |
+| Why these customers would be there | Google visitors clicked download at 26% (16 of 61) in November, against 2.7% of direct visitors | One partner site sent 171 people in 28 days, more than Google |
+| Who runs it | `growth` with `content-brand`, routines `seo-audit`, `gsc-keyword-harvesting`, `conversion-rate-optimisation` | `publicist`, by hand for now. No routine exists. `link-building` finds the targets |
+| First measurable result and date | Non-branded clicks above 10 in the 28 days to 31 March 2027 | One new referral source sending 20 or more people in 28 days, by 31 March 2027 |
+| Starting autonomy | `draft`, reviewed pages | `draft` |
+| What is stopped to pay for it | Nothing | Nothing |
+
+## Acquisitions
+
+No stage gap is big enough to list one. None approached.
+
+## Wishes (no owner, no routine)
+
+A first-touch property passed from the site to the app; a "how did you hear" question; a Return channel.

@@ -3,12 +3,459 @@
   "jobs": [
     {
       "capability": "luros-search",
+      "job_id": "playbook:measurement",
+      "phase": "playbook",
+      "status": "awaiting-review",
+      "output_path": "docs/measurement/baseline.md; docs/analytics/config.json",
+      "run_time": "2026-12-16T09:00:00.000Z",
+      "blocker": "Search Console and PostHog read and a baseline written. GA4 not used. The PostHog awareness dashboard is not created (a write to a third party, needs the owner's review); the agreed 90-day target is proposed, not agreed"
+    },
+    {
+      "capability": "luros-search",
+      "job_id": "playbook:seo",
+      "phase": "playbook",
+      "status": "awaiting-review",
+      "output_path": "seo-playbook-status.md; docs/seo-audit/seo-audit-2026-12-16.md",
+      "run_time": "2026-12-16T09:00:00.000Z",
+      "blocker": "Gates checked with the project's validators. Open: 13 unconfirmed quote sources (check-sources), no content/page-specs/, SERP read not done"
+    },
+    {
+      "capability": "luros-search",
+      "job_id": "playbook:positioning",
+      "phase": "playbook",
+      "status": "awaiting-review",
+      "output_path": "docs/positioning/context.md",
+      "run_time": "2026-12-16T09:00:00.000Z",
+      "blocker": "Written; the owner approves any external use and confirms the goal and the 90-day outcome"
+    },
+    {
+      "capability": "luros-search",
+      "job_id": "playbook:proof-library",
+      "phase": "playbook",
+      "status": "complete",
+      "output_path": "docs/proof/README.md; docs/proof/cards/; docs/proof/routes.md",
+      "run_time": "2026-12-16T09:00:00.000Z",
+      "blocker": null
+    },
+    {
+      "capability": "luros-search",
+      "job_id": "routine:seo-audit",
+      "phase": "audit",
+      "status": "complete",
+      "output_path": "docs/seo-audit/seo-audit-2026-12-16.md",
+      "run_time": "2026-12-16T09:00:00.000Z",
+      "blocker": null
+    },
+    {
+      "capability": "luros-search",
       "job_id": "routine:seo-audit",
       "phase": "first-run",
+      "status": "complete",
+      "output_path": "docs/seo-audit/seo-audit-2026-12-16.md",
+      "run_time": "2026-12-16T09:00:00.000Z",
+      "blocker": "Run in the setup session, not by the runner (the unattended Claude runner ended blocked 3 times: allowlist is node scripts/* only)"
+    },
+    {
+      "capability": "luros-search",
+      "job_id": "routine:seo-audit",
+      "phase": "schedule",
+      "status": "awaiting-review",
+      "output_path": null,
+      "run_time": "2026-12-16T09:00:00.000Z",
+      "blocker": "Daily T3 task 'Vibresia Daily Routines' (weekdays 04:00, enabled, next 2026-12-17T04:00:00Z) is the scheduler, chosen by the owner in place of launchd. Its prompt does not name .luros/schedule.json, so which routines it treats as due is unverified until its first run after this change",
+      "scheduler_id": "scheduled-task:0d27f169-ccac-4bab-a60f-9001dff73c48",
+      "cadence": "weekly (29 3 * * 1)",
+      "timezone": "machine local (GMT)",
+      "next_run": "2026-12-17T04:00:00.000Z (next daily run; this routine's own cron decides if it is due)"
+    },
+    {
+      "capability": "luros-search",
+      "job_id": "routine:gsc-keyword-harvesting",
+      "phase": "first-run",
+      "status": "complete",
+      "output_path": "docs/harvest/2026-12-16.md",
+      "run_time": "2026-12-16T09:00:00.000Z",
+      "blocker": "Reused: run by the T3 task on 2026-12-16"
+    },
+    {
+      "capability": "luros-search",
+      "job_id": "routine:gsc-keyword-harvesting",
+      "phase": "schedule",
+      "status": "complete",
+      "output_path": null,
+      "run_time": "2026-12-16T09:00:00.000Z",
+      "blocker": "Verified: the T3 task ran this routine on 2026-12-16 at about 04:00 and recorded it in docs/analytics/runs/ledger.jsonl",
+      "scheduler_id": "scheduled-task:0d27f169-ccac-4bab-a60f-9001dff73c48",
+      "cadence": "daily (34 2 * * *)",
+      "timezone": "machine local (GMT)",
+      "next_run": "2026-12-17T04:00:00.000Z (next daily run; this routine's own cron decides if it is due)"
+    },
+    {
+      "capability": "luros-search",
+      "job_id": "routine:internal-linking",
+      "phase": "first-run",
+      "status": "complete",
+      "output_path": "docs/internal-linking/2026-12-16.md; docs/internal-linking/proposals.jsonl",
+      "run_time": "2026-12-16T09:00:00.000Z",
+      "blocker": "4 link proposals await a person (the routine only proposes)"
+    },
+    {
+      "capability": "luros-search",
+      "job_id": "routine:internal-linking",
+      "phase": "schedule",
+      "status": "awaiting-review",
+      "output_path": null,
+      "run_time": "2026-12-16T09:00:00.000Z",
+      "blocker": "Daily T3 task 'Vibresia Daily Routines' (weekdays 04:00, enabled, next 2026-12-17T04:00:00Z) is the scheduler, chosen by the owner in place of launchd. Its prompt does not name .luros/schedule.json, so which routines it treats as due is unverified until its first run after this change",
+      "scheduler_id": "scheduled-task:0d27f169-ccac-4bab-a60f-9001dff73c48",
+      "cadence": "weekly (5 3 * * 1)",
+      "timezone": "machine local (GMT)",
+      "next_run": "2026-12-17T04:00:00.000Z (next daily run; this routine's own cron decides if it is due)"
+    },
+    {
+      "capability": "luros-search",
+      "job_id": "routine:ai-visibility-check",
+      "phase": "first-run",
+      "status": "awaiting-review",
+      "output_path": "ops/seo/ai-visibility/2026-12-16.md",
+      "run_time": "2026-12-16T09:00:00.000Z",
+      "blocker": "Partial: ChatGPT and Gemini asked; Perplexity needs `node scripts/assistant-browser.mjs --sign-in` (a person signs in once) and the Claude check refused to ask. Gemini citations not readable by the helper"
+    },
+    {
+      "capability": "luros-search",
+      "job_id": "routine:ai-visibility-check",
+      "phase": "schedule",
+      "status": "awaiting-review",
+      "output_path": null,
+      "run_time": "2026-12-16T09:00:00.000Z",
+      "blocker": "Also needs the browser sign-in before an unattended run is complete. Daily T3 task 'Vibresia Daily Routines' (weekdays 04:00, enabled, next 2026-12-17T04:00:00Z) is the scheduler, chosen by the owner in place of launchd. Its prompt does not name .luros/schedule.json, so which routines it treats as due is unverified until its first run after this change",
+      "scheduler_id": "scheduled-task:0d27f169-ccac-4bab-a60f-9001dff73c48",
+      "cadence": "weekly (48 3 * * 2)",
+      "timezone": "machine local (GMT)",
+      "next_run": "2026-12-17T04:00:00.000Z (next daily run; this routine's own cron decides if it is due)"
+    },
+    {
+      "capability": "luros-search",
+      "job_id": "routine:link-building",
+      "phase": "first-run",
+      "status": "complete",
+      "output_path": "docs/links/outreach.md",
+      "run_time": "2026-12-16T09:00:00.000Z",
+      "blocker": "Nothing sent: a person sends"
+    },
+    {
+      "capability": "luros-search",
+      "job_id": "routine:link-building",
+      "phase": "schedule",
+      "status": "awaiting-review",
+      "output_path": null,
+      "run_time": "2026-12-16T09:00:00.000Z",
+      "blocker": "Daily T3 task 'Vibresia Daily Routines' (weekdays 04:00, enabled, next 2026-12-17T04:00:00Z) is the scheduler, chosen by the owner in place of launchd. Its prompt does not name .luros/schedule.json, so which routines it treats as due is unverified until its first run after this change",
+      "scheduler_id": "scheduled-task:0d27f169-ccac-4bab-a60f-9001dff73c48",
+      "cadence": "weekly (12 3 * * 2)",
+      "timezone": "machine local (GMT)",
+      "next_run": "2026-12-17T04:00:00.000Z (next daily run; this routine's own cron decides if it is due)"
+    },
+    {
+      "capability": "luros-search",
+      "job_id": "routine:original-statistics",
+      "phase": "first-run",
+      "status": "awaiting-review",
+      "output_path": "docs/stats/plans/2026-Q4-shortlist.md; docs/stats/index.md",
+      "run_time": "2026-12-16T09:00:00.000Z",
+      "blocker": "Q4 plan written. The first publication (docs/stats/2026-11-*) still needs the owner's written sign-off on the draft"
+    },
+    {
+      "capability": "luros-search",
+      "job_id": "routine:original-statistics",
+      "phase": "schedule",
+      "status": "awaiting-review",
+      "output_path": null,
+      "run_time": "2026-12-16T09:00:00.000Z",
+      "blocker": "Daily T3 task 'Vibresia Daily Routines' (weekdays 04:00, enabled, next 2026-12-17T04:00:00Z) is the scheduler, chosen by the owner in place of launchd. Its prompt does not name .luros/schedule.json, so which routines it treats as due is unverified until its first run after this change; monthly cron on the 1st misses a weekend 1st",
+      "scheduler_id": "scheduled-task:0d27f169-ccac-4bab-a60f-9001dff73c48",
+      "cadence": "monthly (52 3 1 * *)",
+      "timezone": "machine local (GMT)",
+      "next_run": "2026-12-17T04:00:00.000Z (next daily run; this routine's own cron decides if it is due)"
+    },
+    {
+      "capability": "luros-search",
+      "job_id": "routine:channel-map",
+      "phase": "first-run",
+      "status": "complete",
+      "output_path": "docs/channels/map.md",
+      "run_time": "2026-12-16T09:00:00.000Z",
+      "blocker": null
+    },
+    {
+      "capability": "luros-search",
+      "job_id": "routine:channel-map",
+      "phase": "schedule",
+      "status": "awaiting-review",
+      "output_path": null,
+      "run_time": "2026-12-16T09:00:00.000Z",
+      "blocker": "Daily T3 task 'Vibresia Daily Routines' (weekdays 04:00, enabled, next 2026-12-17T04:00:00Z) is the scheduler, chosen by the owner in place of launchd. Its prompt does not name .luros/schedule.json, so which routines it treats as due is unverified until its first run after this change",
+      "scheduler_id": "scheduled-task:0d27f169-ccac-4bab-a60f-9001dff73c48",
+      "cadence": "quarterly (20 3 1 */3 *)",
+      "timezone": "machine local (GMT)",
+      "next_run": "2026-12-17T04:00:00.000Z (next daily run; this routine's own cron decides if it is due)"
+    },
+    {
+      "capability": "luros-search",
+      "job_id": "routine:fact-routing",
+      "phase": "first-run",
+      "status": "complete",
+      "output_path": "docs/proof/routes.md",
+      "run_time": "2026-12-16T09:00:00.000Z",
+      "blocker": null
+    },
+    {
+      "capability": "luros-search",
+      "job_id": "routine:fact-routing",
+      "phase": "schedule",
       "status": "blocked",
       "output_path": null,
-      "run_time": "2026-12-16T08:37:52.984Z",
-      "blocker": "host_not_allowlisted: a command reached www.google.com, which is not an allowed host; host_not_allowlisted: a command reached www.google.com, which is not an allowed host; outside_allowed_roots: campaigns/download-vibresia/brief.md was changed and is outside the routine's declared outputs"
+      "run_time": "2026-12-16T09:00:00.000Z",
+      "blocker": "The T3 task runs weekdays only, and this routine's cron falls on a weekend day, so it never fires on that schedule. Needs the owner to add weekend days or move the cron",
+      "scheduler_id": "scheduled-task:0d27f169-ccac-4bab-a60f-9001dff73c48",
+      "cadence": "weekly (37 3 * * 6)",
+      "timezone": "machine local (GMT)",
+      "next_run": null
+    },
+    {
+      "capability": "luros-conversion",
+      "job_id": "routine:conversion-rate-optimisation",
+      "phase": "first-run",
+      "status": "complete",
+      "output_path": "docs/cro-log.md (section 2026-12-16)",
+      "run_time": "2026-12-16T09:00:00.000Z",
+      "blocker": "Nothing shipped: first proposal blocked on separating crawler traffic"
+    },
+    {
+      "capability": "luros-conversion",
+      "job_id": "routine:conversion-rate-optimisation",
+      "phase": "schedule",
+      "status": "awaiting-review",
+      "output_path": null,
+      "run_time": "2026-12-16T09:00:00.000Z",
+      "blocker": "Daily T3 task 'Vibresia Daily Routines' (weekdays 04:00, enabled, next 2026-12-17T04:00:00Z) is the scheduler, chosen by the owner in place of launchd. Its prompt does not name .luros/schedule.json, so which routines it treats as due is unverified until its first run after this change",
+      "scheduler_id": "scheduled-task:0d27f169-ccac-4bab-a60f-9001dff73c48",
+      "cadence": "weekly (16 3 * * 4)",
+      "timezone": "machine local (GMT)",
+      "next_run": "2026-12-17T04:00:00.000Z (next daily run; this routine's own cron decides if it is due)"
+    },
+    {
+      "capability": "luros-conversion",
+      "job_id": "routine:organic-conversion-review",
+      "phase": "first-run",
+      "status": "complete",
+      "output_path": "docs/cro-log.md; docs/organic-acquisition-baseline.md",
+      "run_time": "2026-12-16T09:00:00.000Z",
+      "blocker": "Nothing shipped: first proposal blocked on separating crawler traffic"
+    },
+    {
+      "capability": "luros-conversion",
+      "job_id": "routine:organic-conversion-review",
+      "phase": "schedule",
+      "status": "awaiting-review",
+      "output_path": null,
+      "run_time": "2026-12-16T09:00:00.000Z",
+      "blocker": "Daily T3 task 'Vibresia Daily Routines' (weekdays 04:00, enabled, next 2026-12-17T04:00:00Z) is the scheduler, chosen by the owner in place of launchd. Its prompt does not name .luros/schedule.json, so which routines it treats as due is unverified until its first run after this change",
+      "scheduler_id": "scheduled-task:0d27f169-ccac-4bab-a60f-9001dff73c48",
+      "cadence": "weekly (33 3 * * 4)",
+      "timezone": "machine local (GMT)",
+      "next_run": "2026-12-17T04:00:00.000Z (next daily run; this routine's own cron decides if it is due)"
+    },
+    {
+      "capability": "luros-conversion",
+      "job_id": "playbook:conversion",
+      "phase": "playbook",
+      "status": "awaiting-review",
+      "output_path": "docs/offers/download-vibresia.md; campaigns/download-vibresia/brief.md; docs/cro-log.md",
+      "run_time": "2026-12-16T09:00:00.000Z",
+      "blocker": "The path is documented and measured; changes need the owner (price, offer, headline). No change shipped"
+    },
+    {
+      "capability": "luros-conversion",
+      "job_id": "playbook:homepage",
+      "phase": "playbook",
+      "status": "awaiting-review",
+      "output_path": "docs/homepage/review-2026-12-16.md",
+      "run_time": "2026-12-16T09:00:00.000Z",
+      "blocker": "Review only. The hero changes only with the owner's approval. 10-second test and Core Web Vitals not run"
+    },
+    {
+      "capability": "luros-conversion",
+      "job_id": "playbook:delight",
+      "phase": "playbook",
+      "status": "awaiting-review",
+      "output_path": "docs/delight/2026-12-16.md",
+      "run_time": "2026-12-16T09:00:00.000Z",
+      "blocker": "Audit from source only; the browser pass at 1280 and 390 was not done; nothing added"
+    },
+    {
+      "capability": "luros-conversion",
+      "job_id": "playbook:launch",
+      "phase": "playbook",
+      "status": "awaiting-review",
+      "output_path": "docs/launches/draft-vibresia-assistant-scenes/plan.md",
+      "run_time": "2026-12-16T09:00:00.000Z",
+      "blocker": "Draft. Date and the decision to launch are the owner's"
+    },
+    {
+      "capability": "luros-conversion",
+      "job_id": "playbook:offers",
+      "phase": "playbook",
+      "status": "awaiting-review",
+      "output_path": "docs/offers/download-vibresia.md",
+      "run_time": "2026-12-16T09:00:00.000Z",
+      "blocker": "The owner approves the offer, price and terms"
+    },
+    {
+      "capability": "luros-conversion",
+      "job_id": "playbook:waitlist",
+      "phase": "playbook",
+      "status": "deferred",
+      "output_path": null,
+      "run_time": "2026-12-16T09:00:00.000Z",
+      "blocker": "Not applicable: Vibresia is free with no account and no waitlist, so there is no queue to run"
+    },
+    {
+      "capability": "luros-plan",
+      "job_id": "playbook:gtm-plan",
+      "phase": "playbook",
+      "status": "awaiting-review",
+      "output_path": "docs/gtm/plan.md",
+      "run_time": "2026-12-16T09:00:00.000Z",
+      "blocker": "No budget given; objective and target proposed for the owner to confirm"
+    },
+    {
+      "capability": "luros-plan",
+      "job_id": "playbook:marketing-department",
+      "phase": "playbook",
+      "status": "awaiting-review",
+      "output_path": "docs/department/board.md",
+      "run_time": "2026-12-16T09:00:00.000Z",
+      "blocker": "Six of fourteen roles are not staffed (agents not installed or no budget); the owner confirms"
+    },
+    {
+      "capability": "luros-plan",
+      "job_id": "routine:channel-ledger",
+      "phase": "first-run",
+      "status": "complete",
+      "output_path": "docs/channels/ledger.md",
+      "run_time": "2026-12-16T09:00:00.000Z",
+      "blocker": "No spend or time recorded, so cost per customer is n/a; there is no how-did-you-hear question"
+    },
+    {
+      "capability": "luros-plan",
+      "job_id": "routine:channel-ledger",
+      "phase": "schedule",
+      "status": "awaiting-review",
+      "output_path": null,
+      "run_time": "2026-12-16T09:00:00.000Z",
+      "blocker": "Daily T3 task 'Vibresia Daily Routines' (weekdays 04:00, enabled, next 2026-12-17T04:00:00Z) is the scheduler, chosen by the owner in place of launchd. Its prompt does not name .luros/schedule.json, so which routines it treats as due is unverified until its first run after this change; monthly cron on the 1st misses a weekend 1st",
+      "scheduler_id": "scheduled-task:0d27f169-ccac-4bab-a60f-9001dff73c48",
+      "cadence": "monthly (7 3 1 * *)",
+      "timezone": "machine local (GMT)",
+      "next_run": "2026-12-17T04:00:00.000Z (next daily run; this routine's own cron decides if it is due)"
+    },
+    {
+      "capability": "luros-plan",
+      "job_id": "routine:ongoing-market-scanner",
+      "phase": "first-run",
+      "status": "complete",
+      "output_path": "docs/market-scan/2026-12-16.md",
+      "run_time": "2026-12-16T09:00:00.000Z",
+      "blocker": "Reused: run by the T3 task on 2026-12-16"
+    },
+    {
+      "capability": "luros-plan",
+      "job_id": "routine:ongoing-market-scanner",
+      "phase": "schedule",
+      "status": "complete",
+      "output_path": null,
+      "run_time": "2026-12-16T09:00:00.000Z",
+      "blocker": "Verified: the T3 task ran this routine on 2026-12-16 at about 04:00 and recorded it in docs/analytics/runs/ledger.jsonl",
+      "scheduler_id": "scheduled-task:0d27f169-ccac-4bab-a60f-9001dff73c48",
+      "cadence": "daily (2 2 * * *)",
+      "timezone": "machine local (GMT)",
+      "next_run": "2026-12-17T04:00:00.000Z (next daily run; this routine's own cron decides if it is due)"
+    },
+    {
+      "capability": "luros-engineering",
+      "job_id": "routine:dogfood-testing",
+      "phase": "first-run",
+      "status": "complete",
+      "output_path": "docs/dogfood/2026-11-22.md",
+      "run_time": "2026-12-16T09:00:00.000Z",
+      "blocker": "Reused: the 2026-11-22 report against production. Manual routine, re-run before the next release"
+    },
+    {
+      "capability": "luros-engineering",
+      "job_id": "routine:github-issue-triage",
+      "phase": "first-run",
+      "status": "complete",
+      "output_path": "docs/issues/2026-12-16.md; docs/issues/triaged.jsonl",
+      "run_time": "2026-12-16T09:00:00.000Z",
+      "blocker": "Read-only: no comment, close or pull request was made"
+    },
+    {
+      "capability": "luros-engineering",
+      "job_id": "routine:github-issue-triage",
+      "phase": "schedule",
+      "status": "blocked",
+      "output_path": null,
+      "run_time": "2026-12-16T09:00:00.000Z",
+      "blocker": "The T3 task runs weekdays only, and this routine's cron falls on a weekend day, so it never fires on that schedule. Needs the owner to add weekend days or move the cron",
+      "scheduler_id": "scheduled-task:0d27f169-ccac-4bab-a60f-9001dff73c48",
+      "cadence": "weekly (51 3 * * 0)",
+      "timezone": "machine local (GMT)",
+      "next_run": null
+    },
+    {
+      "capability": "luros-engineering",
+      "job_id": "routine:posthog-error-check",
+      "phase": "first-run",
+      "status": "complete",
+      "output_path": "docs/error-reports/2026-12-16.md",
+      "run_time": "2026-12-16T09:00:00.000Z",
+      "blocker": "Reused: run by the T3 task on 2026-12-16"
+    },
+    {
+      "capability": "luros-engineering",
+      "job_id": "routine:posthog-error-check",
+      "phase": "schedule",
+      "status": "complete",
+      "output_path": null,
+      "run_time": "2026-12-16T09:00:00.000Z",
+      "blocker": "Verified: the T3 task ran this routine on 2026-12-16 at about 04:00 and recorded it in docs/analytics/runs/ledger.jsonl",
+      "scheduler_id": "scheduled-task:0d27f169-ccac-4bab-a60f-9001dff73c48",
+      "cadence": "daily (38 2 * * *)",
+      "timezone": "machine local (GMT)",
+      "next_run": "2026-12-17T04:00:00.000Z (next daily run; this routine's own cron decides if it is due)"
+    },
+    {
+      "capability": "luros-engineering",
+      "job_id": "routine:security-advisory-check",
+      "phase": "first-run",
+      "status": "complete",
+      "output_path": "docs/security-advisories/2026-12-16.md; docs/security-advisories/reviewed.jsonl",
+      "run_time": "2026-12-16T09:00:00.000Z",
+      "blocker": "One briefing unclear (node2shell); no issue filed. Dependency audit not run (no lockfile)"
+    },
+    {
+      "capability": "luros-engineering",
+      "job_id": "routine:security-advisory-check",
+      "phase": "schedule",
+      "status": "blocked",
+      "output_path": null,
+      "run_time": "2026-12-16T09:00:00.000Z",
+      "blocker": "The T3 task runs weekdays only, and this routine's cron falls on a weekend day, so it never fires on that schedule. Needs the owner to add weekend days or move the cron",
+      "scheduler_id": "scheduled-task:0d27f169-ccac-4bab-a60f-9001dff73c48",
+      "cadence": "weekly (22 3 * * 0)",
+      "timezone": "machine local (GMT)",
+      "next_run": null
     }
   ]
 }

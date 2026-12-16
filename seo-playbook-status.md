@@ -241,3 +241,21 @@ on search pages, `/ingest` analytics proxy in the Worker.
    1,759 impressions. No query cleared the striking-distance bar, and no
    template is near 1,000 visits, so nothing was shipped. The January 2027
    review is the first one that can read those titles.
+
+## Luros setup check, 16 December 2026
+
+Run against the playbook's gates with the project's own validators:
+
+| Gate | Result |
+|---|---|
+| 1a Product truth sheet (`content/product-truth.md`) | Exists, checked 2 November 2026. The contradiction search was not rerun |
+| 1b Competitor records | `node scripts/check-competitors.mjs`: 35 competitors, all sourced |
+| 1b Sources of quotes | `node scripts/check-sources.mjs`: 6 sources refused to be read and 13 could not be confirmed, so those quotes are unconfirmed. **Open: a person decides whether to re-source or cut them** |
+| 1c Demand plan | `content/url-plan.csv`, 52 URLs |
+| 2g Page specs | `content/page-specs/` does not exist. The playbook's page-spec gate (Phase 5) is not in place |
+| 4 Schema | `node scripts/check-schema.mjs`: every indexable page has the Organization and WebSite nodes, and the FAQs it shows |
+| 4 Internal links | `node scripts/check-links.mjs`: every sitemap page is linked, none broken, `llms.txt` covers all (79 pages reached) |
+| 4 Crawl, status, robots | `docs/seo-audit/seo-audit-2026-12-16.md`: 58 sitemap URLs, all 200, no crawl findings, robots allows all |
+| 6 Changelog | `SEO_CHANGELOG.md`, newest entry 2026-12-03. January 2027 year refresh is due |
+
+The playbook is at its review gate, not finished: the unconfirmed quotes and the missing page specs are open.

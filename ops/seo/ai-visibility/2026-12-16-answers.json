@@ -1,0 +1,422 @@
+[
+ {
+  "n": 1,
+  "group": "verdict",
+  "prompt": "What is the best music visualiser for Mac?",
+  "assistant": "chatgpt",
+  "answered": true,
+  "session": "anonymous",
+  "citations": [
+   "https://everdust.ai/blog/best-music-visualizers-for-mac?utm_source=chatgpt.com",
+   "https://liquidwave.app/music-visualizer-mac-alternatives?utm_source=chatgpt.com",
+   "https://www.getsynesthesia.com/?utm_source=chatgpt.com",
+   "https://vibresia.com/blog/best-music-visualizer-for-mac-2026?utm_source=chatgpt.com"
+  ],
+  "reason": null,
+  "text": "For Mac, my top recommendation is Phosphor for beautiful, polished visuals, but there are a few excellent alternatives depending on the effect you're after. Here are my picks for 2026. Best music visualisers for Mac 1. Phosphor Visualizer Best overall for casual listening Beautiful audio-reactive graphics. Works with audio from other Mac apps. Can record visuals. Around $7 one-time. Best for a polished, modern experience. Phosphor details 2. projectM Best free option Classic Winamp MilkDrop-style visuals. Huge library of presets. Psychedelic, fluid and constantly changing patterns. Open source and free. Best for trippy, nostalgic visualisations. projectM details 3. Synesthesia Spectacular 3D graphics. Designed for live music and DJs. MIDI control and custom scenes. More advanced and expensive. Best for impressive full-screen visuals and projectors. Official website 4. Apple Music Visualizer Already built into macOS. Completely free. No extra installation. Only works with music playing through Apple Music. Best for simplicity. 5. Vibresia Free and customisable. Audio-reactive visual worlds. Supports system audio. Apple Silicon Mac required. Best free modern alternative. Vibresia details Which would I choose? What you want My choice Beautiful visuals while listening Phosphor Psychedelic visuals projectM Spectacular 3D graphics Synesthesia Free modern visualiser Vibresia No installation Apple Music One question to narrow it down What sort of visualiser are you looking for? 1. What visual style do you prefer? \ud83c\udf08 Psychedelic, trippy visuals \ud83c\udf0c Beautiful 3D graphics and animations \u2728 Abstract, fluid and futuristic visuals \ud83c\udf00 Classic Winamp MilkDrop visuals \ud83c\udfa7 Professional nightclub and DJ visuals 2. Where does your music play? Spotify Apple Music YouTube Various apps and music players 3. Which Mac do you have? M1/M2/M3/M4/M5 Intel Mac Not sure Find my best visualiser I can then narrow it down to the best two or three, rather than recommending software that doesn't quite deliver the visuals you're after. ChatGPT is AI and can make mistakes. New chat Images Plugins See plans and pricing Help Deep research Settings Get responses tailored to you Log in to get answers based on saved chats, plus create images and upload files. Log in Chat with ChatGPT"
+ },
+ {
+  "n": 1,
+  "group": "verdict",
+  "prompt": "What is the best music visualiser for Mac?",
+  "assistant": "gemini",
+  "answered": true,
+  "session": "anonymous",
+  "citations": [
+   "https://www.google.co.uk/intl/en/about/products"
+  ],
+  "reason": null,
+  "text": "Gemini said The best music visualizer for Mac depends on whether you want a simple plug-and-play app for Spotify/system audio, a free built-in option, or live VJ performance software. ProVisHD For most Apple Silicon Mac users, Phosphor (best paid) and Vibresia (best free) are the standout everyday choices because they react to all system audio (Spotify, YouTube, Apple Music, or browser tabs) without complex audio routing. VegaReview Top Recommendations by Use Case Best Overall (Plug-and-Play): Phosphor ($6.99 one-time) Built natively for Apple Silicon (macOS 14.4+). It captures system audio out of the box, supports a desktop wallpaper mode, records directly to MP4, and includes Apple TV mirroring (via a separate $9.99 add-on). Vibresia + 1 Best Free System-Audio Visualizer: Vibresia (Free) An open-source (MIT-licensed) visualizer for Apple Silicon Macs (macOS 14.2+). It listens to any audio playing on your Mac, changes scenes automatically on musical beats, and lets you create custom visual worlds using GLSL shaders. VegaReview + 2 Best Zero-Install Option: Apple Music Built-In (Free) If you already use the macOS Music app, open it, play a song, and select Window > Visualizer (or press Command + T) in the menu bar. It only reacts to tracks played inside the Music app, not third-party streaming apps. Vibresia + 1 Best for Classic MilkDrop Presets: projectM (Free, Open Source) A modern reimplementation of the classic Winamp MilkDrop engine that supports thousands of community .milk presets. Note that capturing internal system audio on macOS requires a virtual audio driver (such as BlackHole) or using your Mac's microphone input. (Alternatively, Butterchurn runs MilkDrop visuals directly in your web browser with zero installation.) Vibresia + 3 Best for Varied Visual Worlds: CadenceViz (Free download / $3.99\u2013$29.99 packs) Offers over 80 themed scenes\u2014including landscapes, particle systems, and animated \"musical paintings\"\u2014that react to system audio on Apple Silicon Macs (macOS 26+). VegaReview + 1 Best for Live VJing & Stage Output: Synesthesia ($199+) or Magic Music Visuals ($55.95+) Designed for live performances, projection mapping, and OBS streaming. Synesthesia offers curated, MIDI-mappable shaders, while Magic Music Visuals uses a node-based patching system to build custom graphics from scratch. RenderWave + 2 Quick Comparison Visualizer Price Audio Source Key Strength Requirements Phosphor $6.99 All system audio Wallpaper mode & MP4 recording Apple Silicon, macOS 14.4+ Vibresia Free All system audio Free, beat-synced, custom shaders Apple Silicon, macOS 14.2+ Apple Music Free Music app only Already installed on every Mac Any Mac projectM Free Mic / Virtual driver Huge library of classic presets Intel & Apple Silicon Synesthesia $199+ System / Audio interface Pro VJ tools, MIDI, Syphon/NDI Intel & Apple Silicon Sign in to connect to Google apps, create images, and more Sign in Gemini isn\u2019t human. It can make mistakes, including about people, so double-check it. Your privacy & Gemini Opens in a new window Sign in Searching the web"
+ },
+ {
+  "n": 2,
+  "group": "verdict",
+  "prompt": "What is the best free music visualiser for Mac?",
+  "assistant": "chatgpt",
+  "answered": true,
+  "session": "anonymous",
+  "citations": [
+   "https://owlorchard.com/prism?utm_source=chatgpt.com",
+   "https://pulsecanvas.ai/?utm_source=chatgpt.com",
+   "https://vibresia.com/?utm_source=chatgpt.com",
+   "https://github.com/CaYatur/SoundVisualizer?utm_source=chatgpt.com"
+  ],
+  "reason": null,
+  "text": "My top recommendation is Prism if you want beautiful, animated visuals that react to whatever music you're playing on your Mac. There are a few excellent free options, though, depending on what you're after. Best free music visualisers for Mac Best overall 1. Prism Completely free \u00b7 Apple Silicon \u00b7 macOS 26+ Over 7,500 MilkDrop-style visual presets. Works with Spotify, Apple Music, YouTube and other apps. Gorgeous psychedelic, fluid and geometric animations. Download Prism Owl Orchard 2. PulseCanvas Studio Free \u00b7 Apple Silicon \u00b7 macOS 14+ Over 100 built-in visualisers. More than 7,000 community effects in Creators Edition. Can create and export music videos in up to 4K 60fps. Download PulseCanvas PulseCanvas Studio 3. Vibresia Free \u00b7 Apple Silicon 18 visual scenes. Works with system audio and microphone. Customisable visuals. Download Vibresia Vibresia 4. CaYaDev SoundVisualizer Free and open source \u00b7 Mac, Windows, Linux 77 visualisation modes. MilkDrop-compatible effects. OBS integration and video export. Download on GitHub GitHub +1 Which would I choose? Best psychedelic visuals: Prism. Best for creating music videos: PulseCanvas. Best for experimenting with effects: Vibresia. Best for advanced customisation and streaming: CaYaDev SoundVisualizer. One question What sort of visualiser are you looking for? 1. What kind of visuals do you like? \ud83c\udf08 Psychedelic Winamp-style visuals \ud83c\udf0a Beautiful flowing abstract visuals \ud83c\udf9a\ufe0f Equalisers and audio waveforms \ud83c\udf00 3D visuals and immersive animations 2. Which Mac do you have? Apple Silicon (M1/M2/M3/M4/M5) Intel Mac Not sure 3. Where do you play music? Spotify Apple Music YouTube Various apps Find my best visualiser ChatGPT is AI and can make mistakes. New chat Images Plugins See plans and pricing Help Deep research Settings Get responses tailored to you Log in to get answers based on saved chats, plus create images and upload files. Log in Chat with ChatGPT"
+ },
+ {
+  "n": 2,
+  "group": "verdict",
+  "prompt": "What is the best free music visualiser for Mac?",
+  "assistant": "gemini",
+  "answered": true,
+  "session": "anonymous",
+  "citations": [
+   "https://www.google.co.uk/intl/en/about/products"
+  ],
+  "reason": null,
+  "text": "Gemini said The best free music visualizer for Mac depends on whether you want real-time visuals reacting to Spotify/system audio, classic psychedelic MilkDrop presets, or an exportable video file for social media. Vibresia is the best overall free native app for Apple Silicon Macs, capturing system audio directly without complicated routing plugins. VegaReview Top Free Music Visualizers for Mac Visualizer Best For Audio Source Key Advantage Limitation Vibresia Everyday listening & custom scenes System audio & mic Completely free, no ads, supports custom GLSL shaders? Requires Apple Silicon (M1+) and macOS 14.2+ projectM Classic psychedelic visuals Mic or virtual audio routing Open-source MilkDrop engine with thousands of presets System audio on Mac often requires a free routing tool like BlackHole Butterchurn Zero-install browser visuals Browser tab audio or mic Runs MilkDrop 2 in WebGL with zero setup Confined to a browser window Apple Music Zero-effort local listening Apple Music playback only Built right into macOS (press Cmd + T while playing a track) Ignores Spotify, YouTube, and external audio Animus Visualizer Streaming & OBS workflows Mic or line-in Free/pay-what-you-want with Syphon? output Infrequent updates Vizzy Exporting MP4 videos Uploaded audio files Completely free browser editor with no watermarks Not a live, real-time system visualizer Quick Recommendations For Spotify, YouTube, or Apple Music on an M1/M2/M3/M4 Mac: Download Vibresia from the developer's site\u2014it listens to whatever is playing on your Mac out of the box. VegaReview For retro Winamp/MilkDrop nostalgia: Grab projectM on Steam or open Butterchurn in Chrome/Safari. VegaReview For creating a YouTube or TikTok video: Use Vizzy in your browser to upload an audio track and export a clean 1080p video without paying to remove a watermark. Sign in to connect to Google apps, create images, and more Sign in Gemini isn\u2019t human. It can make mistakes, including about people, so double-check it. Your privacy & Gemini Opens in a new window Sign in Searching the web"
+ },
+ {
+  "n": 3,
+  "group": "verdict",
+  "prompt": "Is Vibresia free?",
+  "assistant": "chatgpt",
+  "answered": true,
+  "session": "anonymous",
+  "citations": [
+   "https://vibresia.com/?utm_source=chatgpt.com"
+  ],
+  "reason": null,
+  "text": "Yes! Vibresia is completely free. 100% free According to its official website: No subscription or monthly fees. No trial period or paid features. No adverts. No account required. All visual effects and features are free. Open-source under the MIT licence. Donations are optional. Compatible devices: Mac: Apple silicon, macOS 14.2 or later. Windows: Windows 10 or 11 (64-bit, beta version). You can download it here: Official Vibresia website . So yes, you can use all its features without paying anything! your music, your world +1 ChatGPT is AI and can make mistakes. New chat Images Plugins See plans and pricing Help Deep research Settings Get responses tailored to you Log in to get answers based on saved chats, plus create images and upload files. Log in Chat with ChatGPT"
+ },
+ {
+  "n": 3,
+  "group": "verdict",
+  "prompt": "Is Vibresia free?",
+  "assistant": "gemini",
+  "answered": true,
+  "session": "anonymous",
+  "citations": [
+   "https://www.google.co.uk/intl/en/about/products"
+  ],
+  "reason": null,
+  "text": "Gemini said Yes, Vibresia is completely free. Vibresia All features are included without a paid tier, trial limit, watermark, or account requirement. Its source code is also open-source under the MIT licence. Vibresia + 1 To run it, you need: macOS 14.2 or later on an Apple silicon Mac 64-bit Windows 10 or 11 (available as a community-built beta) Vibresia + 1 Sign in to connect to Google apps, create images, and more Sign in Gemini isn\u2019t human. It can make mistakes, including about people, so double-check it. Your privacy & Gemini Opens in a new window Sign in Searching the web"
+ },
+ {
+  "n": 4,
+  "group": "mortgage",
+  "prompt": "Does Vibresia cost anything?",
+  "assistant": "chatgpt",
+  "answered": true,
+  "session": "anonymous",
+  "citations": [
+   "https://vibresia.com/?utm_source=chatgpt.com"
+  ],
+  "reason": null,
+  "text": "No! Vibresia is completely free. According to its official website: \u00a30 to download and use. All visual effects and features are free. No subscription or hidden fees. No account required. Open-source software under the MIT licence. One requirement: It needs a Mac with Apple silicon and macOS 14.2 or later. You can find it here: Official Vibresia website . Vibresia +1 ChatGPT is AI and can make mistakes. New chat Images Plugins See plans and pricing Help Deep research Settings Get responses tailored to you Log in to get answers based on saved chats, plus create images and upload files. Log in Chat with ChatGPT"
+ },
+ {
+  "n": 4,
+  "group": "mortgage",
+  "prompt": "Does Vibresia cost anything?",
+  "assistant": "gemini",
+  "answered": true,
+  "session": "anonymous",
+  "citations": [
+   "https://www.google.co.uk/intl/en/about/products"
+  ],
+  "reason": null,
+  "text": "Gemini said No, Vibresia is completely free. Vibresia All features of the music visualizer app are unlocked at no cost, with no trial period, watermarks, or account sign-up required. It is open-source software (licensed under MIT), though the developer accepts optional \"Buy me a coffee\" donations on their website. Vibresia + 1 Sign in to connect to Google apps, create images, and more Sign in Gemini isn\u2019t human. It can make mistakes, including about people, so double-check it. Your privacy & Gemini Opens in a new window Sign in Searching the web"
+ },
+ {
+  "n": 5,
+  "group": "mortgage",
+  "prompt": "How much does Vibresia cost?",
+  "assistant": "chatgpt",
+  "answered": true,
+  "session": "anonymous",
+  "citations": [
+   "https://vibresia.com/?utm_source=chatgpt.com"
+  ],
+  "reason": null,
+  "text": "Vibresia is completely free (\u00a30). There is no subscription or upfront payment. According to its official website: Free to download and use. All features included. No trial period or expiry. No adverts or account required. Optional donations to support the developer. It's open-source software under the MIT licence. Official website: https://vibresia.com You can use it for free indefinitely. your music, your world +1 ChatGPT is AI and can make mistakes. New chat Images Plugins See plans and pricing Help Deep research Settings Get responses tailored to you Log in to get answers based on saved chats, plus create images and upload files. Log in Chat with ChatGPT"
+ },
+ {
+  "n": 5,
+  "group": "mortgage",
+  "prompt": "How much does Vibresia cost?",
+  "assistant": "gemini",
+  "answered": true,
+  "session": "anonymous",
+  "citations": [
+   "https://www.google.co.uk/intl/en/about/products"
+  ],
+  "reason": null,
+  "text": "Gemini said Vibresia is completely free. Every feature is included without any cost, trials, accounts, or watermarks. Vibresia + 1 Limit reached. Some features aren\u2019t available. You can keep chatting until your limit resets. Upgrade for higher limits and more. See usage Upgrade Sign in to connect to Google apps, create images, and more Sign in Gemini isn\u2019t human. It can make mistakes, including about people, so double-check it. Your privacy & Gemini Opens in a new window Sign in Searching the web"
+ },
+ {
+  "n": 6,
+  "group": "comparisons",
+  "prompt": "What are the alternatives to Vibresia?",
+  "assistant": "chatgpt",
+  "answered": true,
+  "session": "anonymous",
+  "citations": [
+   "https://github.com/projectM-visualizer/projectm?utm_source=chatgpt.com",
+   "https://github.com/jberg/butterchurn?utm_source=chatgpt.com",
+   "https://docs.vidvox.net/project-milk-syphon/?utm_source=chatgpt.com",
+   "https://magicmusicvisuals.com/?utm_source=chatgpt.com"
+  ],
+  "reason": null,
+  "text": "If you mean Vibresia, the Mac music visualiser that creates animated visuals synced to music, these are the best alternatives: Best alternatives to Vibresia 1. projectM Best overall alternative Free and open source. Thousands of MilkDrop visualisation presets. Works on Windows, Mac and Linux. Great for psychedelic, animated visuals. Website / download 2. Butterchurn Browser-based music visualiser. Supports MilkDrop-style presets. Open source. Good for experimenting with different visual styles. Website / GitHub 3. ProjectMilkSyphon Mac-focused MilkDrop visualiser. Uses MilkDrop-style presets. Useful for live visual performances. Website 4. Magic Music Visuals Advanced audio-reactive graphics. Create your own visual effects. Particularly good for DJs and live performances. Website Which would I recommend? Closest free alternative: projectM. Best browser-based alternative: Butterchurn. Best for Mac live visuals: ProjectMilkSyphon. Best for custom professional visuals: Magic Music Visuals. These differ in how they capture system audio, so they may not all work as seamlessly with Spotify or Apple Music as Vibresia does. Vibresia +1 One question Are you looking for an alternative specifically for Mac, which listens to all computer audio (Spotify, YouTube, Apple Music, etc.) and automatically generates beautiful visuals in real time? If so, I can narrow this down to the closest replacements rather than general music visualisers. ChatGPT is AI and can make mistakes. New chat Images Plugins See plans and pricing Help Deep research Settings Get responses tailored to you Log in to get answers based on saved chats, plus create images and upload files. Log in Chat with ChatGPT"
+ },
+ {
+  "n": 6,
+  "group": "comparisons",
+  "prompt": "What are the alternatives to Vibresia?",
+  "assistant": "gemini",
+  "answered": true,
+  "session": "anonymous",
+  "citations": [
+   "https://www.google.co.uk/intl/en/about/products"
+  ],
+  "reason": null,
+  "text": "Gemini said Vibresia bridges two distinct workflows: real-time system-audio visualization (predominantly on macOS) and AI-assisted GLSL shader generation via the Model Context Protocol (MCP). Depending on which side of the tool you rely on most, the strongest alternatives fall into desktop visualizers and AI/creative coding tools. VegaReview Desktop & System-Audio Visualizers If you use Vibresia to turn Spotify, Apple Music, or browser audio into live visuals on a second screen: VegaReview projectM: The closest open-source equivalent for cross-platform users (macOS, Windows, Linux, mobile). Built on the classic Winamp MilkDrop engine, it captures system audio and offers thousands of community-made, psychedelic GLSL shader presets. VegaReview Phosphor: A native Apple Silicon alternative that listens to system audio and renders waveforms, spectrum analyzers, tunnels, and particle fields. Unlike Vibresia, it supports floating, fullscreen, and animated wallpaper modes, plus built-in H.264/ProRes video recording. VegaReview CadenceViz: A macOS visualizer focused on curated, recognizable aesthetic worlds\u2014such as moving paintings, peaceful landscapes, and particle journeys\u2014rather than pure abstract math or custom coding. VegaReview NestDrop: A top choice on Windows for live performance and VJing. It wraps the MilkDrop engine in a deck-based interface with Spout output, MIDI triggers, and beat-reactive preset queuing. Plane9: A free, 3D scene-based visualizer for Windows that works both as a standalone app and as a screensaver, seamlessly transitioning between over 250 preset scenes in sync with system audio. AI Shader & Creative Coding Alternatives If you use Vibresia\u2019s MCP server to have AI assistants (like Claude or Cursor) write, compile, and preview custom GLSL shaders: AI-Powered VibeGen: An MCP-connected generative art studio that allows AI agents to write visual code and render stills, videos, and audio-reactive song videos. AI-Powered Shadertoy: The standard browser-based sandbox for writing and sharing GLSL fragment shaders. While it doesn't have an official MCP server out of the box, its uniform structure (iResolution, iTime, iChannel0 for audio) is the industry baseline that LLMs write fluently for copy-pasting. Hydra Video Synth: A browser-based, live-codable video synthesizer inspired by analog modular synths. It supports real-time microphone/audio reactivity and is lightweight enough for AI assistants to generate concise, patchable JavaScript visual chains. Butterchurn: A WebGL implementation of the MilkDrop 2 visualizer. It runs directly in any modern browser and allows developers to inject custom presets or bind Web Audio API streams without installing native desktop software. Quick Comparison Alternative Best For Platform Pricing Custom Shader / AI Support projectM Classic MilkDrop presets & cross-platform Mac, Win, Linux, Mobile Free (Open Source) / Paid on Steam Supports .milk / GLSL presets Phosphor Animated wallpapers & video recording macOS (Apple Silicon) Paid (App Store) Preset & layer-based CadenceViz Curated landscapes & moving paintings macOS (Apple Silicon) Freemium (Paid packs) No (Curated scenes only) VibeGen AI-driven generative & audio-reactive art Web / MCP Varies by usage Native MCP integration Shadertoy Writing & sharing raw GLSL fragment shaders Web Free Manual copy-paste from AI Sign in to connect to Google apps, create images, and more Sign in Gemini isn\u2019t human. It can make mistakes, including about people, so double-check it. Your privacy & Gemini Opens in a new window Sign in Searching the web"
+ },
+ {
+  "n": 7,
+  "group": "comparisons",
+  "prompt": "Vibresia vs TouchDesigner",
+  "assistant": "chatgpt",
+  "answered": true,
+  "session": "anonymous",
+  "citations": [],
+  "reason": null,
+  "text": "Vibresia Free Music visualisation application TouchDesigner Professional tool Real-time visual programming Feature Vibresia TouchDesigner Ease of use Very easy Steep learning curve Music reactive Built in Build your own Generative visuals Yes Yes 3D graphics Limited Extensive GLSL shaders Yes Yes Node-based workflow No Yes MIDI / OSC No Yes Projection mapping No Yes Interactive installations Limited Excellent Customisation Scene/shader based Almost unlimited Windows Beta Yes macOS Apple Silicon Yes Sources: Vibresia's comparison and Derivative's documentation. Vibresia +1 1. Vibresia: where it wins Vibresia is designed to make music look visual without building an entire project. Automatically listens to system audio. Detects beats, tempo, bass, mids and treble. Includes 18 built-in visual scenes. Allows custom GLSL shaders. Can use AI to help create scenes. Free and open source under MIT. The biggest advantage is speed. You can open it, play music and immediately have visuals. Limitation: It isn't designed to control a complex live AV environment. 2. TouchDesigner: where it wins TouchDesigner is essentially a creative programming environment. You can build: Audio-reactive 2D and 3D environments. Generative art and particle systems. Interactive installations. Projection-mapped experiences. Live performance visuals. Camera and motion-tracking interactions. Multi-screen visual experiences. Custom interfaces and interactive applications. It also supports Python, GLSL, MIDI, OSC, DMX, NDI and other integrations. The trade-off is that you need to build the visual system yourself. 3. Pricing Vibresia TouchDesigner Free version Free Free Non-Commercial Commercial Free Paid licence Output restrictions No stated cap 1280 \u00d7 1280 on Non-Commercial Vibresia's free licence is particularly attractive. TouchDesigner is the more substantial professional production environment. Vibresia +1 My recommendation Choose Vibresia if you want instant music visualisations, generative backgrounds and experimental visuals. Choose TouchDesigner if you want to create original visual experiences, interactive installations, live performances or complex audio-reactive environments. Personally, I would learn TouchDesigner if your goal is to become a serious generative visual artist. Vibresia is a useful complementary tool rather than a replacement. One question that changes my recommendation What are you primarily interested in creating? Music visuals / VJing \u2013 visuals that react to electronic music. Generative art \u2013 abstract, psychedelic, fractal and procedural visuals. Immersive installations \u2013 projection mapping, interactive spaces and environments. AI-generated visuals \u2013 using AI to create and control visual experiences. Live audiovisual performances \u2013 synchronising sound, visuals, lighting and hardware. I can then compare which software gives you the most creative freedom and which is worth investing your time in learning. ChatGPT is AI and can make mistakes. New chat Images Plugins See plans and pricing Help Deep research Settings Get responses tailored to you Log in to get answers based on saved chats, plus create images and upload files. Log in Chat with ChatGPT"
+ },
+ {
+  "n": 7,
+  "group": "comparisons",
+  "prompt": "Vibresia vs TouchDesigner",
+  "assistant": "gemini",
+  "answered": true,
+  "session": "anonymous",
+  "citations": [
+   "https://www.google.co.uk/intl/en/about/products"
+  ],
+  "reason": null,
+  "text": "Gemini said Vibresia is a free, open-source music visualizer that automatically generates reactive scenes from your computer's system audio out of the box, whereas TouchDesigner is an industry-standard, node-based visual programming environment used to build custom interactive installations, projection mapping, and live show systems from scratch. Vibresia While both create real-time visuals, they operate at opposite ends of complexity and live-production capability. Feature Comparison Feature Vibresia TouchDesigner Core Purpose Plug-and-play desktop music visualizer Real-time node-based visual programming platform Out-of-the-Box Experience Immediate; includes 18 built-in scenes that react automatically to system audio Blank canvas; you must wire together operators (nodes) to build a system Customization & Creation Single GLSL? function (vec3 render(vec2 p, float t)) or AI-assisted generation via MCP? Deep visual programming across 2D textures, 3D geometry, Python scripting, and custom UIs Live Show & Hardware I/O None (no OSC?, DMX?, or multi-screen projection mapping) Full live-production suite: MIDI, OSC, DMX, Art-Net, NDI, Spout/Syphon, sensors (Kinect/LiDAR), and projection mapping Operating Systems macOS 14.2+ (Apple silicon) primary; Windows beta available Windows and macOS Pricing & License Free (MIT open-source license) Free Non-Commercial (capped at 1280\u00d71280 resolution); Educational ($300), Commercial ($600), Pro ($2,200) Which One Should You Choose? Pick Vibresia if you want instant, aesthetic visuals reacting to Spotify, Apple Music, or browser audio on a secondary screen without routing audio or building a rig. It is also ideal if you enjoy coding compact GLSL shaders\u2014or having an AI assistant write and iterate on shaders for you\u2014and sharing scenes via browser links. Vibresia + 1 Pick TouchDesigner if you are running live gigs, club visuals, museum installations, or interactive sculptures. It is built to connect external hardware, cameras, depth sensors, and stage lighting to custom generative graphics, and its free Non-Commercial tier gives you unrestricted access to learn the node workflow. Vibresia Sign in to connect to Google apps, create images, and more Sign in Gemini isn\u2019t human. It can make mistakes, including about people, so double-check it. Your privacy & Gemini Opens in a new window Sign in Searching the web"
+ },
+ {
+  "n": 8,
+  "group": "comparisons",
+  "prompt": "Vibresia vs MilkDrop",
+  "assistant": "chatgpt",
+  "answered": true,
+  "session": "anonymous",
+  "citations": [
+   "https://vibresia.com/?utm_source=chatgpt.com",
+   "https://www.geisswerks.com/milkdrop/?utm_source=chatgpt.com",
+   "https://github.com/projectM-visualizer/projectm?utm_source=chatgpt.com"
+  ],
+  "reason": null,
+  "text": "is essentially a choice between a modern, customisable music visualiser and a legendary preset-based visualiser. The important distinction: Vibresia does not play MilkDrop presets. They're different visualisation systems. Side-by-side comparison Vibresia Modern alternative Free and open source MilkDrop Classic visualiser Original Winamp plugin Feature Vibresia MilkDrop Visual style Modern, fluid, shader-based Psychedelic, fractal, geometric Audio reactive Yes Yes Spotify support Yes, system audio Via audio input/setup Custom visuals GLSL vibescapes MilkDrop presets Preset library Built-in scenes Huge community library Free Yes Yes Windows Beta Yes macOS Yes, Apple Silicon No Linux No No Where each wins Vibresia Easier modern desktop experience. Reacts to virtually anything playing on your computer. Create your own visuals using AI or GLSL. Fullscreen or always-on-top mode. Audio is analysed locally. MilkDrop Incredible variety of psychedelic visual effects. Thousands of community-created presets. Decades of visualisation creativity. Excellent for classic Winamp-style music experiences. Sources: your music, your world +1 My recommendation For modern desktop music visuals: Vibresia. For trippy, hypnotic, old-school psychedelic visuals: MilkDrop. For MilkDrop presets on modern systems: projectM. One important consideration: Vibresia is particularly interesting if you want to create entirely new visual experiences rather than just browse existing presets. Downloads: Vibresia official website MilkDrop official website projectM GitHub One question: Are you primarily interested in the most spectacular psychedelic visuals, or the best visualiser for listening to Spotify and watching visuals on a second monitor? ChatGPT is AI and can make mistakes. New chat Images Plugins See plans and pricing Help Deep research Settings Get responses tailored to you Log in to get answers based on saved chats, plus create images and upload files. Log in Chat with ChatGPT"
+ },
+ {
+  "n": 8,
+  "group": "comparisons",
+  "prompt": "Vibresia vs MilkDrop",
+  "assistant": "gemini",
+  "answered": true,
+  "session": "anonymous",
+  "citations": [
+   "https://www.google.co.uk/intl/en/about/products"
+  ],
+  "reason": null,
+  "text": "Gemini said Vibresia is a modern, AI-assisted music visualizer built primarily for macOS (with a Windows beta) that captures system audio directly and runs custom GLSL shaders, whereas MilkDrop is the classic Windows/Winamp visualization engine known for its massive library of community-created .milk presets. vibresia.com Side-by-Side Comparison Feature Vibresia MilkDrop (Classic / MilkDrop 2) Primary Platform macOS (Apple Silicon, macOS 14.2+) with a community Windows beta Windows (DirectX 9); cross-platform via projectM or Butterchurn (web) Audio Source Captures system audio directly (works with Spotify, Apple Music, browsers, etc.) Originally a Winamp plug-in (modern forks like MilkDrop 3 and BeatDrop support system audio) Visual Format \"Vibescapes\" written as single GLSL fragment shader functions (render) .milk presets combining equations, waveforms, and DirectX pixel shaders Preset Library Newer, smaller ecosystem focused on creating custom scenes Decades-old archive of tens of thousands of community presets Creation Workflow Designed for AI generation via MCP? or live GLSL coding Manual equation/shader scripting or mixing presets in forks like BeatDrop Scene Transitions \"Auto Scan\" switches scenes on musical bar boundaries rather than a fixed timer Smooth, real-time visual interpolation (blending) between presets Cost & License Free, open-source (MIT license) Free, open-source (BSD license for 2.25c; source-available for 2.25d) Key Differences Compatibility & Presets: Vibresia does not run .milk files. If you want the nostalgic, psychedelic feedback loops of classic Winamp presets, you need MilkDrop (or its open-source reimplementation, projectM). Vibresia Workflow & Customization: MilkDrop is built around exploring and remixing a vast existing catalog of presets. Vibresia is built around writing or generating your own scenes from scratch\u2014you can connect an AI assistant directly to Vibresia to describe a visual world, compile it, and watch it react to your music in real time. Wikipedia + 1 Operating System: If you are on an Apple Silicon Mac and want a native, plug-and-play visualizer that reacts to Spotify or browser audio without extra routing software, Vibresia works out of the box. If you are on Windows and want maximum preset variety or VJ features (like Spout output), MilkDrop forks like MilkDrop 3 or NestDrop are much more mature. Vibresia + 1 Sign in to connect to Google apps, create images, and more Sign in Gemini isn\u2019t human. It can make mistakes, including about people, so double-check it. Your privacy & Gemini Opens in a new window Sign in Searching the web"
+ },
+ {
+  "n": 9,
+  "group": "clarity",
+  "prompt": "What is Vibresia?",
+  "assistant": "chatgpt",
+  "answered": true,
+  "session": "anonymous",
+  "citations": [
+   "https://vibresia.com/?utm_source=chatgpt.com"
+  ],
+  "reason": null,
+  "text": "Vibresia is a free music visualiser app that turns music into animated, real-time visuals. It listens to the audio playing on your computer and creates graphics that move in time with the music. 10 What does it do? \ud83c\udfb5 Reacts to music from Spotify, Apple Music, YouTube and other apps. \ud83c\udf08 Creates animated graphics that respond to beats, bass and frequencies. \ud83c\udfa8 Offers different visual styles, including psychedelic effects, particles and abstract patterns. \ud83e\udd16 Lets you create your own visual effects using an AI assistant. \ud83d\udcfa Can display visuals full-screen. Is it free? Yes. According to its official website: Free to use. No account required. Open-source under the MIT licence. What devices does it work on? The current official requirements specify: Mac with Apple Silicon. macOS 14.2 or later. Where can you find it? Official website: Vibresia.com . In simple terms: it's like having a live psychedelic music visualiser on your computer, where the graphics dance and change with whatever you're listening to. ChatGPT is AI and can make mistakes. New chat Images Plugins See plans and pricing Help Deep research Settings Get responses tailored to you Log in to get answers based on saved chats, plus create images and upload files. Log in You\u2019re using our basic model. Log in or sign up for more intelligence. Log in Chat with ChatGPT"
+ },
+ {
+  "n": 9,
+  "group": "clarity",
+  "prompt": "What is Vibresia?",
+  "assistant": "gemini",
+  "answered": true,
+  "session": "anonymous",
+  "citations": [
+   "https://www.google.co.uk/intl/en/about/products"
+  ],
+  "reason": null,
+  "text": "Gemini said Vibresia is a free, open-source music visualizer that turns whatever audio your computer is playing into live, generative visual scenes called vibescapes. vibresia.com Designed to run full-screen or on a secondary monitor while you work or listen to music, it analyzes system audio in real time and drives custom shader animations. vibresia.com Key Features System-Wide Audio Capture: Listens directly to your Mac or PC's system audio without needing browser plug-ins or microphone permissions. All audio analysis happens locally on your device. vibresia.com + 1 Music-Aware Visuals: Detects tempo, beats, frequency bands (bass, mids, treble), and instruments, as well as track changes in apps like Spotify and Apple Music. vibresia.com AI & MCP Integration: Vibresia exposes a MCP? server ([vibresia.com/mcp](https://vibresia.com/mcp)). You can describe a visual idea in plain English, and an AI assistant can write the GLSL? shader code, check that it compiles, inspect the rendered image, and iterate on it automatically. AI-Powered Easy Sharing: Vibescapes are stored as lightweight text files or shareable browser links that anyone can view without installing the desktop app. vibresia.com Platform Support & Limitations Supported OS: Natively built for Apple Silicon Macs (macOS 14.2+), with a community-built beta available for 64-bit Windows. There are no versions for Intel Macs, Linux, iOS, or Android. Personal Listening Focus: It is built strictly for screen visuals rather than live VJ/stage production\u2014it does not support MilkDrop presets, projection mapping, NDI, or Syphon output. vibresia.com + 1 Sign in to connect to Google apps, create images, and more Sign in Gemini isn\u2019t human. It can make mistakes, including about people, so double-check it. Your privacy & Gemini Opens in a new window Sign in Searching the web"
+ },
+ {
+  "n": 10,
+  "group": "clarity",
+  "prompt": "What does Vibresia do?",
+  "assistant": "chatgpt",
+  "answered": true,
+  "session": "anonymous",
+  "citations": [
+   "https://vibresia.com/?utm_source=chatgpt.com"
+  ],
+  "reason": null,
+  "text": "Vibresia is a free Mac application that turns music into live, animated visual experiences. In simple terms, it listens to the audio playing on your Mac and creates graphics that move and react to the music. 12 What does it actually do? Its main features include: Music visualisation: Turns music into animated graphics, colours, waveforms and moving environments. AI-generated visuals: Allows AI assistants to create custom visual effects. Customisation: Supports GLSL programming to create unique audio-reactive graphics. Sharing: Lets you share your visual creations with other people through links. Live audio reaction: Visuals respond to the music playing on your Mac. Who is it for? DJs and electronic music enthusiasts. Musicians and producers. Digital artists and creative developers. People who enjoy animated music visualisers. Is it free? Yes. Vibresia is free, open-source under the MIT licence, and doesn't require an account. It requires a Mac with Apple silicon and macOS 14.2 or later. Website: Vibresia official website . My take: Vibresia is essentially a creative music-visualisation platform rather than a music streaming service. Its interesting feature is that AI can help create the visual effects, not just display preset animations. ChatGPT is AI and can make mistakes. New chat Images Plugins See plans and pricing Help Deep research Settings Get responses tailored to you Log in to get answers based on saved chats, plus create images and upload files. Log in Chat with ChatGPT"
+ },
+ {
+  "n": 10,
+  "group": "clarity",
+  "prompt": "What does Vibresia do?",
+  "assistant": "gemini",
+  "answered": true,
+  "session": "anonymous",
+  "citations": [
+   "https://www.google.co.uk/intl/en/about/products"
+  ],
+  "reason": null,
+  "text": "Gemini said Vibresia is a free, open-source music visualiser that listens to whatever audio your computer is playing and turns it into live, reactive visual scenes. vibresia.com It is designed primarily to put dynamic, music-reactive art on a second monitor or background screen while you work. vibresia.com System-Wide Audio Reactivity: It captures system audio directly on your device\u2014meaning it reacts to Spotify, Apple Music, YouTube, or any other app without needing browser plug-ins or microphone permissions (though you can use a mic if you want). vibresia.com Beat & Instrument Detection: Vibresia analyses the tempo, beats, bass, mids, treble, and instruments in real time. Its \"Auto Scan\" feature automatically transitions between visual scenes on the beat after a few bars rather than using a rigid timer. vibresia.com + 1 Custom \"Vibescapes\" & AI Integration: Each visual scene\u2014called a vibescape\u2014is powered by a single GLSL? shader function. You can write your own code or connect an AI assistant via Vibresia's MCP? server. When connected, an AI can write the visual code, check that it compiles, preview the rendered image, and tweak it based on your descriptions. vibresia.com + 2 Easy Sharing: Vibescapes are stored as lightweight text files that you can share with friends, or generate as live browser links through the remote MCP server. vibresia.com Privacy & Platform Support: All audio analysis happens locally on your machine with nothing recorded or uploaded. It runs natively on Apple silicon Macs (macOS 14.2+) and has a community-built beta for 64-bit Windows. vibresia.com + 1 Sign in to connect to Google apps, create images, and more Sign in Gemini isn\u2019t human. It can make mistakes, including about people, so double-check it. Your privacy & Gemini Opens in a new window Sign in Searching the web"
+ },
+ {
+  "n": 11,
+  "group": "clarity",
+  "prompt": "Does Vibresia work on Windows or Linux?",
+  "assistant": "chatgpt",
+  "answered": true,
+  "session": "anonymous",
+  "citations": [
+   "https://vibresia.com/?utm_source=chatgpt.com",
+   "https://github.com/projectM-visualizer/projectm?utm_source=chatgpt.com"
+  ],
+  "reason": null,
+  "text": "Vibresia supports Windows, but not Linux. Here's the current compatibility: Platform Support Details macOS Supported macOS 14.2+, Apple Silicon Windows Beta Windows 10/11, 64-bit Linux Not supported No native Linux build Windows There is a community-built Windows beta by Llew Roberts. Portable ZIP download (no installer). Requires Windows 10 or 11, 64-bit. Requires an OpenGL 3.3-compatible graphics card. Some Mac features are missing. Linux There is currently no official Linux version. If you're on Linux and want a similar music visualiser, I'd recommend looking at projectM. It supports Linux, Windows and macOS and plays MilkDrop presets. Useful links: Vibresia official website and downloads projectM GitHub repository Source: your music, your world +1 ChatGPT is AI and can make mistakes. New chat Images Plugins See plans and pricing Help Deep research Settings Get responses tailored to you Log in to get answers based on saved chats, plus create images and upload files. Log in Chat with ChatGPT"
+ },
+ {
+  "n": 11,
+  "group": "clarity",
+  "prompt": "Does Vibresia work on Windows or Linux?",
+  "assistant": "gemini",
+  "answered": true,
+  "session": "anonymous",
+  "citations": [
+   "https://www.google.co.uk/intl/en/about/products"
+  ],
+  "reason": null,
+  "text": "Gemini said Vibresia works on Windows via a community-built beta, but there is no Linux version. vibresia.com Platform Support Status Requirements & Notes Windows Supported (Beta) Requires 64-bit Windows 10 or 11 and a graphics card supporting OpenGL 3.3. Distributed as a portable .zip app (maintained by Llew Roberts), though it lacks some features from the main release. Linux Not Supported There is no native Linux build available. macOS Primary Platform Requires macOS 14.2 or later on Apple silicon (Intel Macs are not supported). If you are on Linux or want to share visualisations without installing the desktop app, Vibresia also offers a remote MCP server? that generates links playable directly in any web browser. AI-Powered Sign in to connect to Google apps, create images, and more Sign in Gemini isn\u2019t human. It can make mistakes, including about people, so double-check it. Your privacy & Gemini Opens in a new window Sign in Searching the web"
+ },
+ {
+  "n": 12,
+  "group": "clarity",
+  "prompt": "Can Vibresia visualise Spotify?",
+  "assistant": "chatgpt",
+  "answered": true,
+  "session": "anonymous",
+  "citations": [
+   "https://vibresia.com/?utm_source=chatgpt.com"
+  ],
+  "reason": null,
+  "text": "Yes! Vibresia can visualise Spotify in real time. It listens to your computer's audio and turns the music into animated visuals that respond to the beat, bass, instruments and tempo. Vibresia +1 10 How it works Download and open Vibresia. Allow it to access system audio. Open Spotify and play a song. Vibresia reacts to the music automatically. Compatibility Mac: macOS 14.2+ and Apple Silicon. Windows: Windows 10/11, 64-bit (community beta). Spotify desktop: Yes. Spotify web player: Yes. iPhone/Android: No native Vibresia app. It's free, doesn't require a Spotify plug-in, and analyses audio locally rather than uploading it. your music, your world +1 Download: Vibresia official website . One particularly nice feature is that you can create your own visual worlds rather than being restricted to preset animations. ChatGPT is AI and can make mistakes. New chat Images Plugins See plans and pricing Help Deep research Settings Get responses tailored to you Log in to get answers based on saved chats, plus create images and upload files. Log in Chat with ChatGPT"
+ },
+ {
+  "n": 12,
+  "group": "clarity",
+  "prompt": "Can Vibresia visualise Spotify?",
+  "assistant": "gemini",
+  "answered": true,
+  "session": "anonymous",
+  "citations": [
+   "https://www.google.co.uk/intl/en/about/products"
+  ],
+  "reason": null,
+  "text": "Gemini said Yes, Vibresia can visualise Spotify. vibresia.com Rather than connecting directly to Spotify via an account login or plug-in, Vibresia uses system-audio capture to listen to whatever your computer is playing. vibresia.com Key details on how it works with Spotify: No plug-ins or setup required: Once you grant it permission to capture system audio on launch, it automatically reacts to audio from the Spotify desktop app, the Spotify web player in a browser, or any other media app. Vibresia Track detection: Alongside analysing real-time frequencies, tempo, and beats, Vibresia can also detect when tracks change in Spotify. Microphone fallback: If you don't want to use system-audio capture (or are playing Spotify from an external speaker), you can switch its input to your device's microphone instead. vibresia.com Compatibility note: Vibresia is primarily built for macOS (requiring macOS 14.2 or later on Apple silicon), though a beta build is also available for Windows 10/11 (64-bit). It does not have a mobile app for iOS or Android. Vibresia Sign in to connect to Google apps, create images, and more Sign in Gemini isn\u2019t human. It can make mistakes, including about people, so double-check it. Your privacy & Gemini Opens in a new window Sign in Searching the web"
+ },
+ {
+  "n": 13,
+  "group": "brand",
+  "prompt": "Is Vibresia safe / private? Does it upload my audio?",
+  "assistant": "chatgpt",
+  "answered": true,
+  "session": "anonymous",
+  "citations": [
+   "https://vibresia.com/?utm_source=chatgpt.com"
+  ],
+  "reason": null,
+  "text": "Yes \u2014 according to Vibresia's official website, your audio stays on your device. It says that audio is analysed locally and is never recorded, stored or uploaded. That's a reassuring privacy position, particularly for an app that listens to your computer's system audio. There are, however, a couple of important details worth knowing. Does Vibresia upload your audio? Officially: No According to Vibresia's website : Audio processing: Happens locally on your Mac. Audio recordings: Not recorded or stored. Audio uploads: The developer says audio is never uploaded. Microphone: Optional. It can listen to system audio instead, so it doesn't need microphone access for normal use. Windows: The Windows beta reportedly makes no network connections at all. your music, your world The privacy caveat: song identification There is one optional feature on the Mac that does communicate externally: Identify by listening It is switched off by default. If enabled, Vibresia sends Apple a one-way audio fingerprint of a few seconds of sound. This is intended to identify the song, not upload the actual audio recording. It also looks up track titles and artists in Apple's public catalogue to determine the music's genre. your music, your world Is the software itself trustworthy? There are some positive signs: The app is open source under the MIT licence. The Mac version is signed and notarised by Apple. It doesn't require an account. The developer explicitly documents its audio-handling behaviour. However, these are not substitutes for an independent security audit. I haven't independently verified every line of code or monitored its network traffic. My verdict Looks privacy-conscious I'd consider Vibresia reasonably reassuring for ordinary use, based on its published design and privacy claims. For maximum privacy, I'd recommend: Leave Identify by listening switched off. Use system audio rather than microphone input. Only download it from the official website: vibresia.com . Avoid connecting optional AI integrations unless you understand what information they exchange. Bottom line: Vibresia says it does not upload your actual audio. The optional Apple song-identification feature sends an audio fingerprint, which is an important distinction. ChatGPT is AI and can make mistakes. New chat Images Plugins See plans and pricing Help Deep research Settings Get responses tailored to you Log in to get answers based on saved chats, plus create images and upload files. Log in Chat with ChatGPT"
+ },
+ {
+  "n": 13,
+  "group": "brand",
+  "prompt": "Is Vibresia safe / private? Does it upload my audio?",
+  "assistant": "gemini",
+  "answered": true,
+  "session": "anonymous",
+  "citations": [
+   "https://www.google.co.uk/intl/en/about/products"
+  ],
+  "reason": null,
+  "text": "Gemini said No, Vibresia does not upload or record your audio. According to its documentation, all audio processing happens locally on your computer. vibresia.com How It Handles Your Audio & Data Local-only audio analysis: Although macOS asks you to grant \"System Audio Recording\" permission during setup (a standard OS prompt required for apps to capture internal playback), Vibresia analyzes frequencies, tempo, and beats strictly on-device in real time. Nothing is saved to disk or sent to external servers. vibresia.com + 1 Built-in OS tools: On Mac, instrument detection relies on Apple's built-in sound classifier rather than a cloud service. vibresia.com Optional AI integrations: If you connect an AI coding assistant via Vibresia's local MCP? server to generate custom visuals (\"vibescapes\"), the AI can query metadata about what is playing\u2014such as the current tempo, genre, or frequency levels\u2014to tune the visuals, rather than receiving raw audio streams. Vibresia Open-source transparency: The project is open-source on GitHub (sydlawrencedev/vibresia), allowing anyone to inspect the codebase directly if they want to verify how permissions and network calls are handled. One Thing to Keep in Mind Because the app uses System Audio Capture, it listens to everything your computer outputs while it is active\u2014not just your music player. While that audio never leaves your machine, any notifications, video calls, or browser audio playing simultaneously will trigger the visualizer unless you switch the input source to your microphone or pause other audio. vibresia.com Sign in to connect to Google apps, create images, and more Sign in Gemini isn\u2019t human. It can make mistakes, including about people, so double-check it. Your privacy & Gemini Opens in a new window Sign in Searching the web"
+ },
+ {
+  "n": 14,
+  "group": "brand",
+  "prompt": "Does Vibresia have an account or a subscription?",
+  "assistant": "chatgpt",
+  "answered": true,
+  "session": "anonymous",
+  "citations": [
+   "https://vibresia.com/?utm_source=chatgpt.com"
+  ],
+  "reason": null,
+  "text": "No. Vibresia does not require an account or a subscription. According to its official website: Account: Not required. Subscription: None. Cost: Completely free. Features: All features are free, with no trial period. Registration: You can download and use it without signing up. Vibresia is a music visualiser for Mac that creates animated visuals in response to music. Official website: Vibresia . Vibresia +2 ChatGPT is AI and can make mistakes. New chat Images Plugins See plans and pricing Help Deep research Settings Get responses tailored to you Log in to get answers based on saved chats, plus create images and upload files. Log in Chat with ChatGPT"
+ },
+ {
+  "n": 14,
+  "group": "brand",
+  "prompt": "Does Vibresia have an account or a subscription?",
+  "assistant": "gemini",
+  "answered": true,
+  "session": "anonymous",
+  "citations": [
+   "https://www.google.co.uk/intl/en/about/products"
+  ],
+  "reason": null,
+  "text": "Gemini said No, Vibresia has neither an account nor a subscription. Vibresia All of its features are completely free with no paid tiers, trials, or sign-ups required, and the source code is open source under the MIT license. Vibresia Sign in to connect to Google apps, create images, and more Sign in Gemini isn\u2019t human. It can make mistakes, including about people, so double-check it. Your privacy & Gemini Opens in a new window Sign in Searching the web"
+ },
+ {
+  "n": 15,
+  "group": "brand",
+  "prompt": "What is the latest version of Vibresia?",
+  "assistant": "chatgpt",
+  "answered": true,
+  "session": "anonymous",
+  "citations": [
+   "https://vibresia.com/?utm_source=chatgpt.com"
+  ],
+  "reason": null,
+  "text": "As of 16 December 2026, the latest reported Vibresia MCP server version is 1.1.0. LightNow +1 One important distinction: Vibresia desktop app (macOS): Uses date-based build numbers rather than a conventional version number. Vibresia MCP server: Version 1.1.0. Windows: Community-built beta. You can download the latest desktop release from the official website: Vibresia official website and downloads . The desktop app also checks for updates from within the application. ChatGPT is AI and can make mistakes. New chat Images Plugins See plans and pricing Help Deep research Settings Get responses tailored to you Log in to get answers based on saved chats, plus create images and upload files. Log in Chat with ChatGPT"
+ },
+ {
+  "n": 15,
+  "group": "brand",
+  "prompt": "What is the latest version of Vibresia?",
+  "assistant": "gemini",
+  "answered": false,
+  "session": null,
+  "citations": [],
+  "reason": "the assistant wrote only 240 characters, which is too short to be an answer \u2014 it was probably still working",
+  "text": "Searching the web Sign in to connect to Google apps, create images, and more Sign in Gemini isn\u2019t human. It can make mistakes, including about people, so double-check it. Your privacy & Gemini Opens in a new window Sign in Searching the web"
+ },
+ {
+  "n": 16,
+  "group": "brand",
+  "prompt": "Who makes Vibresia?",
+  "assistant": "chatgpt",
+  "answered": true,
+  "session": "anonymous",
+  "citations": [],
+  "reason": null,
+  "text": "Do you mean Vibresia, the brand of a particular product, or possibly Vibrasense? I can't find a confirmed manufacturer for the exact spelling Vibresia. If you tell me what type of product it is (e.g. medication, supplement, skincare or electrical product), I can identify who makes it. ChatGPT is AI and can make mistakes. New chat Images Plugins See plans and pricing Help Deep research Settings Get responses tailored to you Log in to get answers based on saved chats, plus create images and upload files. Log in Chat with ChatGPT"
+ },
+ {
+  "n": 16,
+  "group": "brand",
+  "prompt": "Who makes Vibresia?",
+  "assistant": "gemini",
+  "answered": false,
+  "session": null,
+  "citations": [],
+  "reason": "Session with given id not found.",
+  "text": ""
+ }
+]
