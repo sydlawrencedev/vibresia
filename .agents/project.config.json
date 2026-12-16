@@ -1,5 +1,29 @@
 {
   "product_name": "Vibresia",
+  "product_tagline": "A free macOS app for visual worlds that move with your music.",
+  "product_url": "https://vibresia.com",
+  "market": "Global",
+  "locale": "en",
+  "currency": "$",
+  "currency_code": "USD",
+  "date_format": "YYYY-MM-DD",
+  "audience_name": "Music lovers",
+  "audience_description": "They love music and they are working from their macs",
+  "brand_profile": "none",
+  "team_name": "Vibresia",
+  "design": {
+    "ink": "#1a1a1a",
+    "surface": "#FFFFFF",
+    "accent_positive": "#14b8a6",
+    "accent_authority": "#0891b2",
+    "accent_warning": "#f59e0b",
+    "accent_negative": "#f43f5e"
+  },
+  "agents": {
+    "included": [],
+    "excluded": [],
+    "mode_overrides": {}
+  },
   "site_url": "https://vibresia.com",
   "repo_path": ".",
   "ops_dir": "ops",
