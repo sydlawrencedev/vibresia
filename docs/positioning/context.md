@@ -19,9 +19,8 @@ and do not claim it until then.
 
 ## 2. Who it is for, and the job
 
-The primary goal is **more downloads of the app**. This is inferred from the funnel
-(`docs/conversion-model.md`: the conversion is a download). The founder has not stated a
-goal in the installer, so it is recorded as an assumption to confirm.
+The primary goal is **more downloads of the app**, confirmed by the founder on 16 December 2026
+(the conversion is a download: `docs/conversion-model.md`).
 
 The segment, narrowest first:
 
@@ -92,7 +91,7 @@ shipped copy. Plain statements, no superlatives. See `content/product-truth.md`.
 
 ## Open decisions for the founder
 
-1. Confirm the goal (more downloads) and the 90-day outcome proposed in
-   `docs/measurement/baseline.md`.
+1. Confirm the Search Console 90-day outcome proposed in
+   `docs/measurement/baseline.md` (the goal itself is confirmed).
 2. Nothing comparing Vibresia's capabilities with a named free visualiser goes on a page
    until the competitor record is checked in that run.

@@ -5,6 +5,10 @@ for which queries, and why. Newest first. It's how a ranking change gets
 explained later (docs/seo.md, Phase 6). Log the deploy date when a change goes
 live, not the commit date.
 
+## 2026-12-16 (not deployed yet): vMix output counts corrected
+
+vMix's own pages now say up to eight NDI outputs (`https://www.vmix.com/ndi/`) and list eight external and eight virtual outputs in the edition table (`https://www.vmix.com/purchase/`); our records said four, from 2 November. Updated `content/data/competitors.json` (verified 2026-12-16) and regenerated the six pages that use it: `propresenter-vs-vmix`, `vmix-vs-atem`, `vmix-vs-obs`, `vmix-vs-resolume`, `vmix-vs-tricaster`, `vmix-vs-wirecast`. The old claim that the extra outputs come "only with the 4K, Pro and Max editions" was dropped for the output table, because the flattened page does not show which edition has which count; the NDI sentence keeps it, because vMix says so in words. Not a ranking change: a correction of a competitor fact. Found by `scripts/check-sources.mjs`.
+
 ## 2026-12-16 (not deployed yet): home page title and a plain H1
 
 Changed on `/`: the title, `og:title` and `twitter:title` from "Vibresia — your music, your world" to "Vibresia: free music visualiser for Mac and Windows" (53 characters). The brand line "Your music. Your world." is now a styled `div` with the same look, and a new H1 under it says what the product does: "Free live visuals for whatever your Mac is playing". Why: the old title and H1 named no function (`docs/homepage/review-2026-12-16.md`). Home is the first page 540 people saw in the 28 days to 16 December, and 132 of 663 home-landing sessions clicked download. Measure `download_clicked` sessions per home-landing session, and search clicks and position for the home page, for 28 days from the deploy date. Baseline: 19.9% (132 of 663) and 34 clicks from 120 impressions. Log the deploy date here when it goes live.

@@ -2661,7 +2661,7 @@
     },
     "strengths": [
       "Mixes cameras, capture cards, NDI, OMT and SRT sources with transitions, overlays and titles, and records and streams the same production at the same time",
-      "Sends program output to other machines over NDI, with up to four independently configurable NDI outputs in the 4K, Pro and Max editions",
+      "Sends program output to other machines over NDI, with up to eight independently configurable NDI outputs in the 4K, Pro and Max editions",
       "Handles remote guests with vMix Call for up to eight callers, and slow-motion instant replay for up to eight cameras",
       "Offers a fully functional 60-day trial of the Pro edition, including 4K, MultiCorder and full Instant Replay",
       "Can be scripted, driven from a web controller, or controlled from MIDI devices and PTZ cameras from the 4K edition upwards"
@@ -2784,10 +2784,10 @@
       },
       "ndi": {
         "status": "yes",
-        "text": "vMix receives NDI sources from the network and sends its output over NDI, with up to four independently configurable NDI outputs in the 4K, Pro and Max editions.",
+        "text": "vMix receives NDI sources from the network and sends its output over NDI, with up to eight independently configurable NDI outputs in the 4K, Pro and Max editions.",
         "sourceUrl": "https://www.vmix.com/ndi/",
-        "quote": "In vMix 4K, Pro and Max you also have the ability to send up to 4 NDI Outputs which can be individually configured",
-        "verifiedISO": "2026-11-02"
+        "quote": "In vMix 4K, Pro and Max you also have the ability to send up to 8 NDI Outputs which can be individually configured",
+        "verifiedISO": "2026-12-16"
       },
       "dmx": {
         "status": "unknown",
@@ -2818,10 +2818,10 @@
         "verifiedISO": "2026-11-02"
       },
       {
-        "text": "Recording is capped at two recorders, and four external outputs, two fullscreen outputs and four virtual outputs come only with the 4K, Pro and Max editions.",
+        "text": "Recording is capped at two recorders, and vMix's edition comparison table lists up to eight external outputs, two fullscreen outputs and eight virtual outputs.",
         "sourceUrl": "https://www.vmix.com/purchase/",
-        "quote": "Four External Outputs Two Fullscreen Outputs Four Virtual Outputs",
-        "verifiedISO": "2026-11-02"
+        "quote": "Eight External Outputs Two Fullscreen Outputs Eight Virtual Outputs",
+        "verifiedISO": "2026-12-16"
       },
       {
         "text": "Streaming is limited to five destinations at the same time, and the knowledge base recommends a restreaming service for more than that.",

@@ -63,7 +63,7 @@ all views, including crawlers, so it is a floor for the human rate.
 
 ## Guarantee target
 
-The agreed outcome is not set. Proposed for the founder to confirm: non-branded organic
+The founder confirmed the goal (more downloads) and a 200-session target on 16 December 2026 (`docs/gtm/plan.md`). The Search Console 90-day outcome is still proposed, for the founder to confirm: non-branded organic
 clicks to the comparison and blog pages over days 63 to 90 against 3 clicks in this
 baseline window. Nothing here changes it without the founder's OK.
 

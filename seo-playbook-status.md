@@ -250,7 +250,7 @@ Run against the playbook's gates with the project's own validators:
 |---|---|
 | 1a Product truth sheet (`content/product-truth.md`) | Exists, checked 2 November 2026. The contradiction search was not rerun |
 | 1b Competitor records | `node scripts/check-competitors.mjs`: 35 competitors, all sourced |
-| 1b Sources of quotes | `node scripts/check-sources.mjs`: 6 sources refused to be read and 13 could not be confirmed, so those quotes are unconfirmed. **Open: a person decides whether to re-source or cut them** |
+| 1b Sources of quotes | `node scripts/check-sources.mjs`: 6 sources refused to be read and 13 could not be confirmed, so those quotes are unconfirmed. **Partly fixed 2026-12-16: the vMix quotes were stale (vMix now says eight outputs) and are corrected. Still open: 3 Houdini quotes (page restructured), 3 TikTok quotes, 1 After Effects quote (Adobe returns 403 to a script), 1 Amazon Music source that redirects to another site, 2 Atem quotes (PDF timed out), and 6 pages that refuse a script (Blender, Tidal, SoundCloud)** |
 | 1c Demand plan | `content/url-plan.csv`, 52 URLs |
 | 2g Page specs | `content/page-specs/` does not exist. The playbook's page-spec gate (Phase 5) is not in place |
 | 4 Schema | `node scripts/check-schema.mjs`: every indexable page has the Organization and WebSite nodes, and the FAQs it shows |

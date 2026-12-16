@@ -12,9 +12,8 @@ One: more people download the app. The measure is people who click a download li
 check (`docs/conversion-model.md`).
 
 Baseline, 19 November to 16 December 2026: 161 clicks from 142 sessions, on 3,107 page views
-from 2,225 people. **Proposed target for the founder to confirm or change: 200 sessions with a
-download click in the 28 days to 30 June 2027** (about 40 per cent more). It is a proposal
-because there is no earlier clean window to say what is realistic.
+from 2,225 people. **Target, confirmed by the founder on 16 December 2026: 200 sessions with a
+download click in the 28 days to 30 June 2027** (about 40 per cent more). There is no earlier clean window to say whether it is realistic, so it is reviewed monthly.
 
 ## 2. Where the project actually is
 
@@ -64,7 +63,7 @@ Order, by dependency:
    clicks at position 20; fix titles and content before writing new pages.
 4. **Outreach to the sites that already send people.** synthtopia.com first.
 5. **A launch**, once 1 to 4 have moved the conversion rate, so the spike lands on a page that
-   converts.
+   converts. **Decided 16 December 2026: yes, a Show HN, in a window in February 2027**, after the January year-page refresh and 28 days of data on the home page change. The date is the founder's to approve (`docs/launches/draft-vibresia-assistant-scenes/plan.md`).
 
 Not doing this half-year, and why: paid media (no budget and no measured value per download),
 location or mass-generated pages (the playbook's own evidence says they do not work), a
@@ -72,7 +71,7 @@ Windows-specific campaign (the build is a community beta).
 
 ## 5. The budget
 
-No budget has been set. The plan is written for £0 of spend and the founder's time. If a
+**Budget, decided by the founder on 16 December 2026: £0, time only.** The plan is written for £0 of spend and the founder's time. If a
 budget is given: most to what is known to work (search pages that already have impressions, the
 home page), a minority to one named test, and a small amount to keep a launch option open.
 Value per download is not known, so no cash channel is justified yet.
@@ -99,8 +98,8 @@ Review: monthly, on the first Monday, answering what the time bought and what ch
 Not a forecast, not a list of tactics (those are the other playbooks), and not permanent: it is
 rewritten after the first quarter.
 
-## Open for the founder
+## Decided by the founder, 16 December 2026
 
-1. Confirm the objective and the 200-session target, or give another.
-2. State a budget, even zero, so the plan records it as a decision.
-3. Say whether a launch on Product Hunt or Hacker News is wanted this half.
+1. Objective and target: more downloads, 200 sessions with a download click by the 28 days to 30 June 2027.
+2. Budget: £0, time only.
+3. Launch: yes, a Show HN in February 2027, date to be approved. Product Hunt is not planned.
