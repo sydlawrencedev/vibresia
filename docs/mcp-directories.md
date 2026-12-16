@@ -126,5 +126,6 @@ Should not use the server:
 
 ## Agent Phonebook (directory.banksyai.com)
 
-Copied from the official MCP Registry on 2026-12-11 as an unclaimed listing (`vibresia-com-mcp-vibresia`). Claimed by
-publishing `/.well-known/agent-phonebook.json` (decided 2026-12-16, awaiting deploy and the POST in `docs/issues/2026-12-16.md`).
+Copied from the official MCP Registry on 2026-12-11 as an unclaimed listing. Claimed on 2026-12-16 by publishing
+`/.well-known/agent-phonebook.json` and posting the host to their API. Profile: https://directory.banksyai.com/a/vibresia-com-vibresia
+(domain-verified). To change it, edit the route in `worker/index.js`, deploy, and POST the host again.
