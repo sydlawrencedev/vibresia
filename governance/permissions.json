@@ -1,0 +1,54 @@
+{
+  "version": 1,
+  "project": {
+    "READ": {
+      "mode": "autonomous"
+    },
+    "DRAFT": {
+      "mode": "autonomous"
+    },
+    "MODIFY": {
+      "mode": "autonomous"
+    },
+    "PUBLISH": {
+      "mode": "approval"
+    },
+    "SPEND": {
+      "mode": "approval"
+    }
+  },
+  "actions": {
+    "file_modify": {
+      "mode": "approval"
+    },
+    "pr_create": {
+      "mode": "approval"
+    },
+    "website_publish": {
+      "mode": "approval"
+    },
+    "social_publish": {
+      "mode": "approval"
+    },
+    "external_comms": {
+      "mode": "approval"
+    },
+    "ad_spend": {
+      "mode": "approval"
+    },
+    "account_permission_change": {
+      "mode": "denied"
+    }
+  },
+  "spend_limits": {
+    "max_per_action": null,
+    "max_monthly": null
+  },
+  "agents": {},
+  "routines": {},
+  "paused": {
+    "project": false,
+    "agents": [],
+    "routines": []
+  }
+}

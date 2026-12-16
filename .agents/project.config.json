@@ -1,0 +1,41 @@
+{
+  "product_name": "Vibresia",
+  "site_url": "https://vibresia.com",
+  "repo_path": ".",
+  "ops_dir": "ops",
+  "english": "UK English",
+  "schedule_harness": "claude",
+  "timezone": "Europe/London",
+  "report_dirs": {
+    "audit_report": "docs/seo-audit",
+    "harvest_report": "docs/harvest",
+    "link_report": "docs/internal-linking",
+    "stats_dir": "docs/stats",
+    "links_dir": "docs/links",
+    "channels_dir": "docs/channels",
+    "conversion_dir": "docs/conversion",
+    "homepage_dir": "docs/homepage",
+    "delight_dir": "docs/delight",
+    "launch_dir": "docs/launches",
+    "waitlist_dir": "docs/waitlist",
+    "offers_dir": "docs/offers",
+    "gtm_dir": "docs/gtm",
+    "department_notes": "docs/department",
+    "market_scan_dir": "docs/market-scan",
+    "issue_report": "docs/issues",
+    "report_dir": "docs/error-reports",
+    "security_report": "docs/security-advisories",
+    "measurement_dir": "docs/measurement",
+    "proof_dir": "docs/proof",
+    "positioning_dir": "docs/positioning"
+  },
+  "product_facts": "docs/product-facts.md",
+  "conversion_events": [
+    "/download",
+    "/download/windows"
+  ],
+  "analytics_host": "https://us.i.posthog.com",
+  "allowed_hosts": [
+    "www.google.com"
+  ]
+}

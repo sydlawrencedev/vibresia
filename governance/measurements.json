@@ -1,0 +1,68 @@
+{
+  "schema": "luros.dashboard.measurements/1",
+  "categories": {
+    "activity": "What the team did",
+    "leading": "Leading indicators: where the work is aimed",
+    "outcome": "Commercial outcomes: what the business got"
+  },
+  "metrics": [
+    {
+      "label": "Routines completed",
+      "value": 0,
+      "unit": "runs",
+      "previous": null,
+      "source": "the run ledger",
+      "window": {
+        "from": "2026-11-16T08:39:13.112Z",
+        "to": "2026-12-16T08:39:13.112Z",
+        "days": 30
+      },
+      "category": "activity",
+      "claim": null
+    },
+    {
+      "label": "Deliverables produced",
+      "value": 0,
+      "unit": "files",
+      "previous": null,
+      "source": "the run ledger",
+      "window": {
+        "from": "2026-11-16T08:39:13.112Z",
+        "to": "2026-12-16T08:39:13.112Z",
+        "days": 30
+      },
+      "category": "activity",
+      "claim": null
+    },
+    {
+      "label": "Marketing assets published",
+      "value": 0,
+      "unit": "assets",
+      "previous": null,
+      "source": "the run ledger",
+      "window": {
+        "from": "2026-11-16T08:39:13.112Z",
+        "to": "2026-12-16T08:39:13.112Z",
+        "days": 30
+      },
+      "category": "activity",
+      "claim": null
+    },
+    {
+      "label": "Routines that did not finish",
+      "value": 3,
+      "unit": "runs",
+      "previous": null,
+      "source": "the run ledger",
+      "window": {
+        "from": "2026-11-16T08:39:13.112Z",
+        "to": "2026-12-16T08:39:13.112Z",
+        "days": 30
+      },
+      "category": "activity",
+      "claim": null
+    }
+  ],
+  "gaps": [],
+  "generated_at": "2026-12-16T08:39:13.112Z"
+}

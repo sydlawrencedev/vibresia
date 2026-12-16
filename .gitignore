@@ -67,3 +67,8 @@ __pycache__/
 .!*
 chatgpt-plugin/*.zip
 ops/seo/pulse/data/
+
+# Luros / SkillsVault: installer cache and per-machine client files
+.npm-cache/
+.codex/
+.skillsvault/written.json

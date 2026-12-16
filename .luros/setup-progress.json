@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "jobs": [
+    {
+      "capability": "luros-search",
+      "job_id": "routine:seo-audit",
+      "phase": "first-run",
+      "status": "blocked",
+      "output_path": null,
+      "run_time": "2026-12-16T08:37:52.984Z",
+      "blocker": "host_not_allowlisted: a command reached www.google.com, which is not an allowed host; host_not_allowlisted: a command reached www.google.com, which is not an allowed host; outside_allowed_roots: campaigns/download-vibresia/brief.md was changed and is outside the routine's declared outputs"
+    }
+  ]
+}

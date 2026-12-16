@@ -1,0 +1,818 @@
+/*
+ * The governance HUD.
+ *
+ * **Built from Juice's design, not drawn by hand.** The brief was the issue's
+ * mission-control HUD requirements; Juice generation gen_8HINVXQr8lJfnL6Sfhn8FLTZ
+ * is the source, and this is its stylesheet with two mechanical changes so it
+ * can live inside the window and the dashboard:
+ *
+ *   - every selector is scoped under `.hud`, and Juice's `.panel` is
+ *     `.hud-panel`, because the app already has a `.panel`;
+ *   - the fixed 1152x648 window is fluid (`.hud-window` below the
+ *     generated rules), because the app's column is not 1152 pixels wide.
+ *
+ * The tokens, type, borders, ticks, brackets and states are Juice's, and they
+ * are the Luros mission-control HUD tokens from the issue. Display type is
+ * Space Grotesk (`fonts/SpaceGrotesk-Variable.woff2`).
+ *
+ * `scripts/governance-hud.css` is a copy of this file for the local dashboard,
+ * and `tests/governance.test.mjs` fails when the two differ.
+ */
+@font-face {
+  font-family: 'Space Grotesk';
+  src: url('fonts/SpaceGrotesk-Variable.woff2') format('woff2');
+  font-weight: 300 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+.hud {
+
+    --ground: #140f17;
+    --surface: #1b1420;
+    --panel-bg: rgba(27, 20, 32, 0.9);
+    --surface-2: #231a2a;
+    --deepest: #120d16;
+
+    --ink: #f4ecf2;
+    --muted: #a698ae;
+    --dim: #6f6278;
+
+    --pink: #ff5faf;
+    --pink-border: rgba(255, 95, 175, 0.36);
+    --emerald: #4be3a0;
+    --amber: #f5b841;
+    --amber-border: rgba(245, 184, 65, 0.55);
+    --violet: #c58bff;
+    --cyan: #5ed4f3;
+
+    --border: rgba(244, 236, 242, 0.12);
+    --border-strong: rgba(244, 236, 242, 0.2);
+    --rule: #241b29;
+    --grid-line: rgba(244, 236, 242, 0.03);
+
+    --font-display: 'Space Grotesk', system-ui, sans-serif;
+    --font-mono: 'SF Mono', ui-monospace, Menlo, Monaco, Consolas, monospace;
+  }
+
+.hud, .hud * {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    border-radius: 0;
+  }
+
+.hud {
+    background-color: var(--ground);
+    background-image:
+      linear-gradient(to right, var(--grid-line) 1px, transparent 1px),
+      linear-gradient(to bottom, var(--grid-line) 1px, transparent 1px);
+    background-size: 24px 24px;
+    color: var(--ink);
+    font-family: var(--font-mono);
+    font-size: 11px;
+    line-height: 1.4;
+    -webkit-font-smoothing: antialiased;
+  }
+
+/* 1152x648 Desktop Mission-Control HUD Window */
+
+.hud .hud-window {
+    position: relative;
+    width: 1152px;
+    height: 648px;
+    min-width: 1152px;
+    min-height: 648px;
+    background-color: var(--ground);
+    background-image:
+      linear-gradient(to right, var(--grid-line) 1px, transparent 1px),
+      linear-gradient(to bottom, var(--grid-line) 1px, transparent 1px);
+    background-size: 24px 24px;
+    border: 1px solid var(--border);
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+  }
+
+/* 14px Pink 2px L-shaped Corner Brackets */
+
+.hud .bracket {
+    position: absolute;
+    width: 14px;
+    height: 14px;
+    pointer-events: none;
+    z-index: 20;
+  }
+
+.hud .bracket-tl { top: -1px; left: -1px; border-top: 2px solid var(--pink); border-left: 2px solid var(--pink); }
+
+.hud .bracket-tr { top: -1px; right: -1px; border-top: 2px solid var(--pink); border-right: 2px solid var(--pink); }
+
+.hud .bracket-bl { bottom: -1px; left: -1px; border-bottom: 2px solid var(--pink); border-left: 2px solid var(--pink); }
+
+.hud .bracket-br { bottom: -1px; right: -1px; border-bottom: 2px solid var(--pink); border-right: 2px solid var(--pink); }
+
+/* Header Bar */
+
+.hud .hud-header {
+    height: 44px;
+    flex-shrink: 0;
+    background: var(--surface);
+    border-bottom: 1px solid var(--pink-border);
+    padding: 0 12px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+  }
+
+.hud .header-left {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+  }
+
+/* Empty 28px square slot for cat mark */
+
+.hud #cat-mark {
+    width: 28px;
+    height: 28px;
+    background: var(--deepest);
+    border: 1px solid var(--border);
+    flex-shrink: 0;
+  }
+
+.hud .wordmark {
+    font-family: var(--font-display);
+    font-weight: 700;
+    font-size: 16px;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    color: var(--ink);
+    line-height: 1;
+  }
+
+.hud .header-chips {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    margin-left: 6px;
+  }
+
+.hud .chip {
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+    height: 20px;
+    padding: 0 7px;
+    background: var(--deepest);
+    border: 1px solid var(--border);
+    font-size: 9.5px;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+    color: var(--muted);
+    white-space: nowrap;
+  }
+
+.hud .chip-dot {
+    width: 4px;
+    height: 4px;
+    background: var(--emerald);
+    flex-shrink: 0;
+  }
+
+.hud .chip.is-live {
+    color: var(--emerald);
+    border-color: rgba(75, 227, 160, 0.3);
+  }
+
+.hud .chip.is-paused {
+    color: var(--amber);
+    border-color: var(--amber-border);
+    background: rgba(245, 184, 65, 0.08);
+  }
+
+.hud .chip.is-paused .chip-dot {
+    background: var(--amber);
+  }
+
+.hud .chip.is-dim {
+    color: var(--dim);
+  }
+
+.hud .header-right {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+  }
+
+/* Buttons */
+
+.hud .btn {
+    font-family: var(--font-display);
+    font-weight: 700;
+    font-size: 10.5px;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    height: 26px;
+    padding: 0 10px;
+    border: 1px solid var(--border);
+    background: var(--surface-2);
+    color: var(--ink);
+    cursor: pointer;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 6px;
+    transition: background-color 120ms ease, border-color 120ms ease, color 120ms ease;
+    white-space: nowrap;
+  }
+
+.hud .btn:hover {
+    background: #2c2135;
+    border-color: var(--border-strong);
+  }
+
+.hud .btn:active {
+    background: var(--deepest);
+  }
+
+.hud .btn-pink {
+    background: var(--pink);
+    border-color: var(--pink);
+    color: var(--ground);
+  }
+
+.hud .btn-pink:hover {
+    background: #ff79bc;
+    border-color: #ff79bc;
+  }
+
+.hud .btn-emerald {
+    background: var(--emerald);
+    border-color: var(--emerald);
+    color: var(--ground);
+  }
+
+.hud .btn-emerald:hover {
+    background: #67eab0;
+    border-color: #67eab0;
+  }
+
+.hud .btn-amber {
+    background: rgba(245, 184, 65, 0.14);
+    border-color: var(--amber-border);
+    color: var(--amber);
+  }
+
+.hud .btn-amber:hover {
+    background: rgba(245, 184, 65, 0.24);
+  }
+
+.hud .btn-ghost {
+    background: var(--deepest);
+    border-color: var(--border);
+    color: var(--muted);
+  }
+
+.hud .btn-ghost:hover {
+    color: var(--ink);
+    border-color: var(--border-strong);
+  }
+
+.hud .btn-sm {
+    height: 22px;
+    padding: 0 8px;
+    font-size: 9.5px;
+    font-family: var(--font-mono);
+    font-weight: 600;
+    letter-spacing: 0.04em;
+  }
+
+.hud .btn-danger-text {
+    color: var(--pink);
+    border-color: rgba(255, 95, 175, 0.28);
+    background: rgba(255, 95, 175, 0.06);
+  }
+
+.hud .btn-danger-text:hover {
+    background: rgba(255, 95, 175, 0.16);
+    border-color: var(--pink);
+  }
+
+/* Main Workspace Grid */
+
+.hud .hud-body {
+    flex: 1;
+    min-height: 0;
+    padding: 10px;
+    display: grid;
+    grid-template-columns: 368px 1fr;
+    gap: 10px;
+  }
+
+.hud .right-column {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    min-height: 0;
+  }
+
+/* Panel Chrome */
+
+.hud .hud-panel {
+    position: relative;
+    background: var(--panel-bg);
+    border: 1px solid var(--border);
+    display: flex;
+    flex-direction: column;
+    min-height: 0;
+  }
+
+/* 24x2px Pink Tick at Top-Left */
+
+.hud .hud-panel::before {
+    content: "";
+    position: absolute;
+    top: -1px;
+    left: -1px;
+    width: 24px;
+    height: 2px;
+    background: var(--pink);
+    z-index: 5;
+  }
+
+.hud .panel-amber {
+    border-color: var(--amber-border);
+  }
+
+/* 24px Panel Header Strip */
+
+.hud .panel-header {
+    height: 24px;
+    flex-shrink: 0;
+    background: var(--surface);
+    border-bottom: 1px solid var(--border);
+    padding: 0 10px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+  }
+
+.hud .panel-title-wrap {
+    display: flex;
+    align-items: center;
+    gap: 7px;
+    min-width: 0;
+  }
+
+.hud .panel-pip {
+    width: 5px;
+    height: 5px;
+    background: var(--pink);
+    flex-shrink: 0;
+  }
+
+.hud .panel-title {
+    font-family: var(--font-display);
+    font-weight: 700;
+    font-size: 11px;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    color: var(--ink);
+    white-space: nowrap;
+  }
+
+.hud .panel-title .sep {
+    color: var(--dim);
+    margin: 0 2px;
+  }
+
+.hud .panel-meta {
+    font-family: var(--font-mono);
+    font-size: 9.5px;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+    white-space: nowrap;
+  }
+
+.hud .meta-amber { color: var(--amber); }
+
+.hud .meta-emerald { color: var(--emerald); }
+
+.hud .meta-cyan { color: var(--cyan); }
+
+.hud .meta-pink { color: var(--pink); }
+
+/* PANEL 1: STAGED FOR APPROVAL */
+
+.hud .approval-list {
+    flex: 1;
+    overflow-y: auto;
+    padding: 10px;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+  }
+
+.hud .approval-card {
+    background: var(--surface-2);
+    border: 1px solid var(--border);
+    border-left: 2px solid var(--amber);
+    padding: 10px;
+    display: flex;
+    flex-direction: column;
+    gap: 7px;
+    transition: border-color 150ms ease, opacity 150ms ease;
+  }
+
+.hud .approval-card-top {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 6px;
+  }
+
+.hud .approval-meta-line {
+    font-size: 10px;
+    color: var(--muted);
+    display: flex;
+    align-items: center;
+    gap: 5px;
+  }
+
+.hud .approval-meta-line strong {
+    color: var(--ink);
+    font-weight: 600;
+  }
+
+.hud .gate-chips {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 4px;
+  }
+
+.hud .gate-chip {
+    font-size: 9px;
+    font-weight: 600;
+    letter-spacing: 0.04em;
+    padding: 2px 5px;
+    border: 1px solid var(--amber-border);
+    color: var(--amber);
+    background: rgba(245, 184, 65, 0.08);
+    text-transform: uppercase;
+  }
+
+.hud .gate-chip.is-violet {
+    border-color: rgba(197, 139, 255, 0.45);
+    color: var(--violet);
+    background: rgba(197, 139, 255, 0.08);
+  }
+
+.hud .gate-chip.is-pink {
+    border-color: rgba(255, 95, 175, 0.45);
+    color: var(--pink);
+    background: rgba(255, 95, 175, 0.08);
+  }
+
+.hud .approval-target {
+    font-size: 10.5px;
+    color: var(--ink);
+    background: var(--deepest);
+    border: 1px solid var(--rule);
+    padding: 5px 7px;
+    word-break: break-all;
+  }
+
+.hud .approval-target-label {
+    color: var(--dim);
+    margin-right: 6px;
+    font-size: 9.5px;
+  }
+
+.hud .approval-actions {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 6px;
+    margin-top: 2px;
+  }
+
+.hud .empty-queue {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 24px 16px;
+    border: 1px dashed var(--border);
+    color: var(--dim);
+    gap: 6px;
+  }
+
+.hud .empty-queue strong {
+    font-family: var(--font-display);
+    font-size: 11px;
+    letter-spacing: 0.06em;
+    color: var(--emerald);
+    text-transform: uppercase;
+  }
+
+/* PANEL 2: AUTONOMY // PER ROUTINE */
+
+.hud .panel-autonomy {
+    flex: 1;
+    min-height: 0;
+  }
+
+.hud .table-wrap {
+    flex: 1;
+    overflow: auto;
+    padding: 8px 10px 6px;
+  }
+
+.hud .autonomy-table {
+    width: 100%;
+    border-collapse: collapse;
+    table-layout: fixed;
+  }
+
+.hud .autonomy-table th {
+    font-size: 9.5px;
+    font-weight: 600;
+    letter-spacing: 0.05em;
+    text-transform: uppercase;
+    color: var(--dim);
+    text-align: left;
+    padding: 5px 4px 7px;
+    border-bottom: 1px solid var(--border);
+  }
+
+.hud .autonomy-table td {
+    padding: 6px 4px;
+    border-bottom: 1px solid var(--rule);
+    vertical-align: middle;
+  }
+
+.hud .autonomy-table tr.is-paused-row td {
+    opacity: 0.65;
+  }
+
+.hud .autonomy-table tr.is-revoked-row td {
+    opacity: 0.42;
+  }
+
+.hud .routine-name {
+    font-size: 11px;
+    color: var(--ink);
+    font-weight: 600;
+    display: block;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+
+.hud .routine-state {
+    font-size: 9px;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    margin-top: 2px;
+    display: inline-block;
+  }
+
+.hud .state-live { color: var(--emerald); }
+
+.hud .state-paused { color: var(--amber); }
+
+.hud .state-revoked { color: var(--pink); }
+
+.hud .agent-tag {
+    font-size: 10px;
+    color: var(--violet);
+    background: rgba(197, 139, 255, 0.08);
+    border: 1px solid rgba(197, 139, 255, 0.25);
+    padding: 2px 5px;
+    display: inline-block;
+  }
+
+/* Permission Mode Selectors */
+
+.hud .perm-select {
+    width: 100%;
+    height: 22px;
+    background: var(--deepest);
+    border: 1px solid var(--border);
+    font-family: var(--font-mono);
+    font-size: 9.5px;
+    font-weight: 600;
+    letter-spacing: 0.04em;
+    padding: 0 4px;
+    cursor: pointer;
+    outline: none;
+    appearance: none;
+    -webkit-appearance: none;
+    text-align: center;
+  }
+
+.hud .perm-select[data-mode="AUTO"] {
+    color: var(--emerald);
+    border-color: rgba(75, 227, 160, 0.35);
+    background: rgba(75, 227, 160, 0.07);
+  }
+
+.hud .perm-select[data-mode="ASK"] {
+    color: var(--amber);
+    border-color: rgba(245, 184, 65, 0.35);
+    background: rgba(245, 184, 65, 0.07);
+  }
+
+.hud .perm-select[data-mode="DENY"] {
+    color: var(--dim);
+    border-color: var(--border);
+    background: var(--deepest);
+  }
+
+.hud .perm-select:disabled {
+    cursor: not-allowed;
+    opacity: 0.5;
+  }
+
+.hud .row-controls {
+    display: flex;
+    align-items: center;
+    gap: 4px;
+    justify-content: flex-end;
+  }
+
+/* Spend Cap Bar inside Panel 2 */
+
+.hud .spend-cap-bar {
+    flex-shrink: 0;
+    background: var(--surface-2);
+    border-top: 1px solid var(--border);
+    padding: 8px 10px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+  }
+
+.hud .spend-form {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+  }
+
+.hud .spend-field {
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+  }
+
+.hud .spend-field label {
+    font-size: 8.5px;
+    letter-spacing: 0.05em;
+    text-transform: uppercase;
+    color: var(--dim);
+  }
+
+.hud .spend-input, .hud .spend-currency {
+    height: 24px;
+    background: var(--deepest);
+    border: 1px solid var(--border);
+    color: var(--ink);
+    font-family: var(--font-mono);
+    font-size: 10.5px;
+    padding: 0 6px;
+    outline: none;
+  }
+
+.hud .spend-input {
+    width: 96px;
+  }
+
+.hud .spend-input::placeholder {
+    color: var(--dim);
+    font-size: 9.5px;
+  }
+
+.hud .spend-input:focus, .hud .spend-currency:focus {
+    border-color: var(--pink);
+  }
+
+.hud .spend-currency {
+    width: 62px;
+    cursor: pointer;
+  }
+
+.hud .spend-note-wrap {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+    gap: 2px;
+    text-align: right;
+  }
+
+.hud .spend-status {
+    font-size: 9.5px;
+    color: var(--amber);
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+  }
+
+.hud .spend-rule-note {
+    font-size: 9.5px;
+    color: var(--muted);
+  }
+
+/* PANEL 3: AUDIT LOG // GOVERNANCE */
+
+.hud .panel-audit {
+    height: 178px;
+    flex-shrink: 0;
+  }
+
+.hud .audit-stream {
+    flex: 1;
+    overflow-y: auto;
+    padding: 8px 10px;
+    background: var(--deepest);
+    font-family: var(--font-mono);
+    font-size: 10.5px;
+    line-height: 1.55;
+  }
+
+.hud .audit-line {
+    display: flex;
+    align-items: baseline;
+    gap: 6px;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+
+.hud .audit-ts { color: var(--dim); }
+
+.hud .audit-sep { color: var(--dim); }
+
+.hud .audit-src { color: var(--cyan); }
+
+.hud .audit-ev-ok { color: var(--emerald); }
+
+.hud .audit-ev-warn { color: var(--amber); }
+
+.hud .audit-ev-pink { color: var(--pink); }
+
+.hud .audit-detail { color: var(--muted); overflow: hidden; text-overflow: ellipsis; }
+
+/* Subtle custom scrollbars */
+
+.hud ::-webkit-scrollbar {
+    width: 6px;
+    height: 6px;
+  }
+
+.hud ::-webkit-scrollbar-track {
+    background: var(--deepest);
+  }
+
+.hud ::-webkit-scrollbar-thumb {
+    background: #33263d;
+  }
+
+.hud ::-webkit-scrollbar-thumb:hover {
+    background: var(--dim);
+  }
+
+@media (prefers-reduced-motion: reduce) {
+    .hud, .hud *, .hud *::before, .hud *::after {
+      transition-duration: 0.01ms !important;
+      animation-duration: 0.01ms !important;
+    }
+  }
+
+/* **Fluid, not 1152x648.** The generated window is a fixed size; here it is
+ * as wide as its tab and as tall as its content. */
+.hud .hud-window {
+  width: 100%;
+  height: auto;
+  min-width: 0;
+  min-height: 0;
+}
+.hud .hud-body { padding: 10px; display: grid; gap: 10px; grid-template-columns: 1fr; }
+.hud .hud-body.two-up { grid-template-columns: 368px 1fr; }
+.hud .panel-autonomy { min-height: 0; }
+.hud .panel-audit { height: auto; min-height: 178px; }
+.hud .audit-stream { max-height: 360px; min-height: 140px; }
+.hud .approval-list { max-height: none; }
+.hud .table-wrap { overflow-x: auto; }
+.hud .autonomy-table { min-width: 720px; }
+.hud :focus-visible { outline: 2px solid var(--pink); outline-offset: 2px; }
+.hud [hidden] { display: none !important; }
+.hud #cat-mark, .hud .cat-mark { display: flex; align-items: center; justify-content: center; }
+.hud .cat-mark img { width: 20px; height: 20px; display: block; }
+.hud .hud-note { color: var(--muted); font-size: 10px; padding: 6px 10px; }
+.hud .row-form { display: inline; }
+.hud .approval-actions form { display: contents; }
+.hud .spend-form { margin: 0; }

@@ -1,0 +1,11 @@
+{
+  "sources": {
+    "analytics_host": "https://us.i.posthog.com",
+    "analytics_project": "673583",
+    "search_console": "sc-domain:vibresia.com",
+    "view_event": "$pageview",
+    "conversion_events": ["download_requested", "download_clicked"],
+    "conversion_paths": ["/download", "/download/windows"]
+  },
+  "notes": "download_requested is captured by the Worker and is the closest event to a download starting. download_clicked is the site-side click. Both count as a conversion; install_command_copied is a secondary signal. The conversion paths /download and /download/windows come from the installer answers."
+}

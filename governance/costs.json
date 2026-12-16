@@ -1,0 +1,15 @@
+{
+  "schema": "luros.dashboard.costs/1",
+  "period": "2026-12",
+  "total": null,
+  "partial_total": null,
+  "currency": "USD",
+  "by_agent": [],
+  "runs": 3,
+  "priced_runs": 0,
+  "unpriced_runs": 3,
+  "tokens": null,
+  "tokens_known_runs": 0,
+  "note": "3 of 3 runs this month could not be priced, because the client reported no token counts or the model has no price. They are not counted as free.",
+  "generated_at": "2026-12-16T08:39:13.112Z"
+}

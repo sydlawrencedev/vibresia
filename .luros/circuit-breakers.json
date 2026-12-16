@@ -1,0 +1,43 @@
+{
+  "schema": "luros.circuit-breakers/1",
+  "reservations": [
+    {
+      "run_id": "e383051c-1245-459b-bab1-6c5bb68b4e38",
+      "module": "search",
+      "routine": "seo-audit",
+      "strategy_id": null,
+      "capacity_mode": null,
+      "started_at": "2026-12-16T08:36:31.551Z",
+      "execution_started_at": null,
+      "expires_at": "2026-12-16T09:16:31.551Z",
+      "status": "blocked",
+      "finished_at": "2026-12-16T08:36:34.117Z",
+      "finished_order": 1
+    },
+    {
+      "run_id": "38f32fb7-5c60-4cd0-ac3c-9d5436dbcf02",
+      "module": "search",
+      "routine": "seo-audit",
+      "strategy_id": null,
+      "capacity_mode": null,
+      "started_at": "2026-12-16T08:37:52.984Z",
+      "execution_started_at": "2026-12-16T08:37:54.972Z",
+      "expires_at": "2026-12-16T09:17:54.972Z",
+      "status": "failed",
+      "finished_at": "2026-12-16T08:39:13.110Z",
+      "finished_order": 2
+    },
+    {
+      "run_id": "ae828919-6df9-41ea-83bf-e3df9ff89c7a",
+      "module": "search",
+      "routine": "internal-linking",
+      "strategy_id": null,
+      "capacity_mode": null,
+      "started_at": "2026-12-16T08:39:13.229Z",
+      "execution_started_at": "2026-12-16T08:39:15.387Z",
+      "expires_at": "2026-12-16T09:19:15.387Z",
+      "status": "running"
+    }
+  ],
+  "stopped": {}
+}
