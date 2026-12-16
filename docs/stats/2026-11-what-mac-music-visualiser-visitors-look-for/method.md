@@ -2,7 +2,7 @@
 
 **Run date:** 2026-11-12
 **Routine:** `routines/original-statistics.md` (v1.0.0)
-**Status:** DRAFT. Not published. Awaiting the owner's written sign-off (privacy gate rule 6). Privacy gate rule 4 is closed: the privacy policy now has a section, "Aggregate figures we publish". The licence is CC BY 4.0, chosen by the owner on 2026-11-12.
+**Status:** PUBLISHED 2026-11-12. The owner confirmed the draft as published on 2026-12-16 (after publication). Original status line: DRAFT, awaiting the owner's written sign-off (privacy gate rule 6). Privacy gate rule 4 is closed: the privacy policy now has a section, "Aggregate figures we publish". The licence is CC BY 4.0, chosen by the owner on 2026-11-12.
 **Target URL (once approved):** `https://vibresia.com/stats/data/what-mac-music-visualiser-visitors-look-for`
 
 ## The buyer question

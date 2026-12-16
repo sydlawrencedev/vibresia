@@ -16,13 +16,16 @@ the page rather than republishing under a new path.
 
 | Metric | URL | Published | Last refreshed | Cohort |
 |---|---|---|---|---|
-| _(none yet)_ | | | | |
+| What people look for when they look for a Mac music visualiser | https://vibresia.com/stats/data/what-mac-music-visualiser-visitors-look-for | 2026-11-12 | 2026-11-12 | 660 people |
 
 ## In progress
 
 | Metric | Question it answers | Status |
 |---|---|---|
-| What people look for when they look for a Mac music visualiser | What do people actually reach for when they are looking for a music visualiser for a Mac? | Drafted 2026-11-12, waiting on the owner's written sign-off. Not published. |
+
+## Sign-off
+
+The first publication went live on 2026-11-12 while its method file still said "awaiting the owner's written sign-off". The owner confirmed it, as drafted, on 2026-12-16 (in the Luros setup session). The sign-off therefore came after publication, and that is recorded here rather than hidden. Later runs on the same metric need none unless the method changes.
 
 ## Plans
 

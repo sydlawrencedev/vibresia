@@ -5,6 +5,10 @@ for which queries, and why. Newest first. It's how a ranking change gets
 explained later (docs/seo.md, Phase 6). Log the deploy date when a change goes
 live, not the commit date.
 
+## 2026-12-16 (not deployed yet): home page title and a plain H1
+
+Changed on `/`: the title, `og:title` and `twitter:title` from "Vibresia — your music, your world" to "Vibresia: free music visualiser for Mac and Windows" (53 characters). The brand line "Your music. Your world." is now a styled `div` with the same look, and a new H1 under it says what the product does: "Free live visuals for whatever your Mac is playing". Why: the old title and H1 named no function (`docs/homepage/review-2026-12-16.md`). Home is the first page 540 people saw in the 28 days to 16 December, and 132 of 663 home-landing sessions clicked download. Measure `download_clicked` sessions per home-landing session, and search clicks and position for the home page, for 28 days from the deploy date. Baseline: 19.9% (132 of 663) and 34 clicks from 120 impressions. Log the deploy date here when it goes live.
+
 ## 2026-12-03 (deployed 2026-12-03): how to make a music visualizer
 
 New guide at `/blog/how-to-make-a-music-visualizer` for "how to make a music visualizer". It answers that query as how to build a vibescape: View All, then + Custom Vibescape, the `vec3 render(vec2 p, float t)` function, Test before save, and the local MCP server. It does not give steps for CapCut, Resolve, Blender, After Effects or Premiere. The explainer links to it. Deployed 2026-12-03 as Worker version eebc7304-bcbb-4167-8496-dd8a824a8058.

@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Vibresia — your music, your world</title>
+<title>Vibresia: free music visualiser for Mac and Windows</title>
 <meta name="description" content="Vibresia turns whatever your Mac or PC is playing into live visual worlds. Watch them, or write your own and share it. Free to use, and yours to share.">
 <link rel="canonical" href="https://vibresia.com/">
 <meta name="robots" content="index, follow, max-image-preview:large">
@@ -11,14 +11,14 @@
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Vibresia">
 <meta property="og:url" content="https://vibresia.com/">
-<meta property="og:title" content="Vibresia — your music, your world">
+<meta property="og:title" content="Vibresia: free music visualiser for Mac and Windows">
 <meta property="og:description" content="Create, explore and share your own visual experiences. Every track has a world waiting to be discovered. Free to use, and yours to share.">
 <meta property="og:image" content="https://vibresia.com/media/share.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="Vibresia turning a song into neon spectrum bars">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Vibresia — your music, your world">
+<meta name="twitter:title" content="Vibresia: free music visualiser for Mac and Windows">
 <meta name="twitter:description" content="Create, explore and share your own visual experiences. Every track has a world waiting to be discovered. Free to use, and yours to share.">
 <meta name="twitter:image" content="https://vibresia.com/media/share.jpg">
 <!-- PostHog project key: public by design, write-only (the same key the Mac
@@ -227,8 +227,9 @@
 
 
   .hero { padding: 56px 0 28px; text-align: center; }
-  .hero h1 { font-size: clamp(38px, 6vw, 68px); line-height: 1.05; margin: 0 0 18px; letter-spacing: -0.02em; }
-  .hero h1 span { background: linear-gradient(90deg, var(--magenta), var(--cyan)); -webkit-background-clip: text; background-clip: text; color: transparent; }
+  .hero .tagline { font-size: clamp(38px, 6vw, 68px); font-weight: 700; line-height: 1.05; margin: 0 0 18px; letter-spacing: -0.02em; }
+  .hero .tagline span { background: linear-gradient(90deg, var(--magenta), var(--cyan)); -webkit-background-clip: text; background-clip: text; color: transparent; }
+  .hero h1.what { font-size: clamp(19px, 2.6vw, 26px); font-weight: 600; line-height: 1.25; margin: 0 auto 14px; max-width: 700px; letter-spacing: 0; }
   .hero p.lede { max-width: 700px; margin: 0 auto 30px; color: var(--muted); font-size: 19px; }
   .eyebrow { font: 700 12px/1 "JetBrains Mono", ui-monospace, monospace; letter-spacing: 3.4px; text-transform: uppercase; color: var(--magenta); margin: 0 0 16px; }
   .proclaim { font: 600 14px/1.5 "JetBrains Mono", ui-monospace, monospace; letter-spacing: 2.6px; text-transform: uppercase; color: var(--gold); margin: -6px 0 16px; }
@@ -402,7 +403,8 @@
   <main>
   <div class="hero">
     <p class="eyebrow">Meet Vibresia</p>
-    <h1>Your music. <span>Your world.</span></h1>
+    <div class="tagline">Your music. <span>Your world.</span></div>
+    <h1 class="what">Free live visuals for whatever your Mac is playing</h1>
     <p class="lede">Put something beautiful on the screen you are not working on. Vibresia listens to whatever your Mac or PC is playing and draws it live, then you can write a world of your own.</p>
     <p class="proclaim">Free to use, and yours to share.</p>
     <div class="ctas">
