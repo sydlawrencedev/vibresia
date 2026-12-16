@@ -256,6 +256,7 @@ Run against the playbook's gates with the project's own validators:
 | 4 Schema | `node scripts/check-schema.mjs`: every indexable page has the Organization and WebSite nodes, and the FAQs it shows |
 | 4 Internal links | `node scripts/check-links.mjs`: every sitemap page is linked, none broken, `llms.txt` covers all (79 pages reached) |
 | 4 Crawl, status, robots | `docs/seo-audit/seo-audit-2026-12-16.md`: 58 sitemap URLs, all 200, no crawl findings, robots allows all |
+| 6 Run ledger | `node scripts/analytics.mjs record` now writes the kit's ledger as well as the project's own, so a routine run by the T3 task reaches the HUD. **Fixed 2026-12-16**: until then the HUD showed only the three blocked attempts of the kit's unattended runner, which this project does not use |
 | 6 Changelog | `SEO_CHANGELOG.md`, newest entry 2026-12-03. January 2027 year refresh is due |
 
 The playbook is at its review gate, not finished: the missing page specs are open, and the ten sources a script cannot read still need a person to look at them.
