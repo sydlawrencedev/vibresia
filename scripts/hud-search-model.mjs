@@ -29,7 +29,18 @@ import { readState } from './state-file.mjs';
 /** The shape the page is written against. */
 export const HUD_SEARCH_SCHEMA = 'luros.hud.search/7';
 
-/** The routines that belong to the search module (config/modules.json). */
+/**
+ * The routines that belong to the search module (config/modules.json).
+ *
+ * **This project's own list, and it is one name longer than the kit's.**
+ * The kit's manifest gives every module the fact-routing routine in its
+ * included layer — the routine that finds every page still stating an old,
+ * retired or overdue claim and changes it to what the sources say now. It
+ * runs in this project, so a run of it is a run of this project's search
+ * work, and the HUD should show it. The kit's own copy of this file lists
+ * only the search module's own six jobs; this one adds the included
+ * routine, and the run ledger holds the records to prove it.
+ */
 export const SEARCH_ROUTINES = Object.freeze([
   'seo-audit',
   'gsc-keyword-harvesting',
@@ -37,6 +48,7 @@ export const SEARCH_ROUTINES = Object.freeze([
   'ai-visibility-check',
   'link-building',
   'original-statistics',
+  'fact-routing',
 ]);
 
 /**
@@ -51,6 +63,7 @@ export const SEARCH_ROUTINE_OWNERS = Object.freeze({
   'ai-visibility-check': 'growth',
   'link-building': 'growth',
   'original-statistics': 'content-brand',
+  'fact-routing': 'content-brand',
 });
 
 /** How many weeks the search chart covers. */
