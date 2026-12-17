@@ -16,3 +16,8 @@
 {"kind":"routine","name":"fact-routing","status":"completed","started":"2026-12-16T12:15:00Z","ended":"2026-12-16T12:48:19Z","recordedAt":"2026-12-16T12:58:10.775Z"}
 {"kind":"routine","name":"seo-audit","status":"completed","started":"2026-12-16T13:02:00Z","ended":"2026-12-16T13:22:00Z","recordedAt":"2026-12-16T13:19:53.047Z"}
 {"kind":"routine","name":"seo-audit","status":"completed","started":"2026-12-16T08:46:00Z","ended":"2026-12-16T08:52:00Z","recordedAt":"2026-12-16T13:19:58.437Z"}
+{"kind":"routine","name":"gsc-keyword-harvesting","status":"completed","started":"2026-12-17T04:00:40Z","ended":"2026-12-17T04:03:24Z","recordedAt":"2026-12-17T04:03:31.477Z"}
+{"kind":"routine","name":"posthog-error-check","status":"completed","started":"2026-12-17T04:00:40Z","ended":"2026-12-17T04:03:24Z","recordedAt":"2026-12-17T04:03:31.507Z"}
+{"kind":"routine","name":"ongoing-market-scanner","status":"completed","started":"2026-12-17T04:00:40Z","ended":"2026-12-17T04:03:24Z","recordedAt":"2026-12-17T04:03:31.548Z"}
+{"kind":"routine","name":"conversion-rate-optimisation","status":"completed","started":"2026-12-17T04:00:40Z","ended":"2026-12-17T04:03:24Z","recordedAt":"2026-12-17T04:03:31.577Z"}
+{"kind":"routine","name":"organic-conversion-review","status":"completed","started":"2026-12-17T04:00:40Z","ended":"2026-12-17T04:03:24Z","recordedAt":"2026-12-17T04:03:31.605Z"}

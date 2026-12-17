@@ -9,6 +9,41 @@ addresses, no personal data.
 
 ---
 
+## 2026-12-17: weekly CRO check
+
+### Data health
+
+Read at 2026-12-17 about 04:10 UTC. Windows are pinned: 7 days from 2026-12-10 00:00:00 to 2026-12-17 00:00:00, and 28 days from 2026-11-19 00:00:00 to 2026-12-17 00:00:00. Filter: `properties.$lib = 'vibresia-web'`. Visit event: `$pageview` on `properties.path`. Conversion for a rate: `download_clicked`, because `download_requested` uses one distinct id (`downloads`) and counts every fetch of the public download URL.
+
+7 days: 628 pageviews from 512 people, 36 download clicks from 29 people, 1 install-command copy, 611 worker `download_requested` events. 28 days: 3,217 pageviews from 2,313 people, 168 download clicks from 144 people, 10 install-command copies, 1,909 worker events.
+
+The worker count is not a person rate. Clicks are the rate used below. No download target is set in `agents/growth/NOTES.md`, so this run is compared with the 11 November baseline (236 worker downloads, 30 browser clicks, over 28 days to that date) only as a level, not as a pass or fail against a goal. Browser clicks are higher than that baseline. Worker events are higher too, and still include non-download fetches.
+
+### Page types, 7 days, browser clicks over visits
+
+| Type | Visits | Clicks | People who clicked | Rate |
+|---|---|---|---|---|
+| Home `/` | 107 | 32 | 28 | 29.9% |
+| Blog `/blog/*` | 53 | 1 | 1 | 1.9% |
+| Gallery `/vibescapes` | 90 | 1 | 1 | 1.1% |
+| Share `/share/*` and `/s/*` | 177 | 2 | 1 | 1.1% |
+| Comparison `/comparison*` | 170 | 0 | 0 | 0% |
+| Other | 31 | 0 | 0 | 0% |
+
+Bottom of the set: comparison (0 of 170) and other (0 of 31). Share is next, at 2 of 177. A copy change across the comparison template is a template-level change, so it is proposed here and not shipped. One week of zero clicks on 170 visits is not enough to rewrite every comparison page, and the 1 December title cooldown still runs to 29 December.
+
+No page was edited. SHIP=none.
+
+## Organic acquisition
+
+Search Console, 17 November to 15 December: 72 clicks, 2,606 impressions, CTR 2.76%, average position 13.24. Latest complete date 2026-12-15. Page dimension: 73 pages.
+
+28-day pageview referrers that look like search: google.com 126, duckduckgo.com 22, bing.com 10, yandex.com 4, brave.com 3. Those are visits, not conversions. No page type has 10 conversions that can be tied to an organic referrer, and no single page has 5. The queue is empty. Insufficient signal.
+
+Search numbers and analytics numbers are not divided into one rate.
+
+---
+
 ## 2026-11-22: weekly CRO check
 
 ### Data health
