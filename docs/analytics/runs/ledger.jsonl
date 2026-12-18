@@ -21,3 +21,6 @@
 {"kind":"routine","name":"ongoing-market-scanner","status":"completed","started":"2026-12-17T04:00:40Z","ended":"2026-12-17T04:03:24Z","recordedAt":"2026-12-17T04:03:31.548Z"}
 {"kind":"routine","name":"conversion-rate-optimisation","status":"completed","started":"2026-12-17T04:00:40Z","ended":"2026-12-17T04:03:24Z","recordedAt":"2026-12-17T04:03:31.577Z"}
 {"kind":"routine","name":"organic-conversion-review","status":"completed","started":"2026-12-17T04:00:40Z","ended":"2026-12-17T04:03:24Z","recordedAt":"2026-12-17T04:03:31.605Z"}
+{"kind":"routine","name":"gsc-keyword-harvesting","status":"completed","started":"2026-12-18T04:00:00Z","ended":"2026-12-18T06:45:23Z","recordedAt":"2026-12-18T06:45:23.487Z"}
+{"kind":"routine","name":"posthog-error-check","status":"failed","started":"2026-12-18T04:00:00Z","ended":"2026-12-18T06:45:23Z","recordedAt":"2026-12-18T06:45:23.519Z"}
+{"kind":"routine","name":"ongoing-market-scanner","status":"failed","started":"2026-12-18T04:00:00Z","ended":"2026-12-18T06:45:35Z","recordedAt":"2026-12-18T06:45:35.648Z"}
