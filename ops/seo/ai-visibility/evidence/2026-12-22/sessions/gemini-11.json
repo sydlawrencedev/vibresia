@@ -1,0 +1,18 @@
+{
+  "assistant": "gemini",
+  "name": "Gemini",
+  "answered": true,
+  "skipped": false,
+  "limit": false,
+  "text": "Gemini said Vibresia is a free music visualization app for Mac and Windows. It listens to whatever audio is playing on your computer system (from apps like Spotify, Apple Music, web browsers, or games) and translates the sound into live, reactive visual graphics. vibresia.com + 1 Key features of Vibresia include: System-Wide Audio Capture: It reacts to sound from any app without needing complicated plug-ins or microphone permissions. vibresia.com Music Analysis: It tracks the tempo, beats, instruments, and track changes of what you are listening to so the visuals move synchronously with the music. vibresia.com AI Integration: It supports an AI-powered Model Context Protocol (MCP) server. This means you can prompt an AI assistant to write, compile, preview, and iterate on custom visual scenes (known as \"vibescapes\") written in GLSL code. AI-Powered + 1 Sharing: The visual worlds you or your AI create can be easily saved as small text files or shared as browser-friendly links. AI-Powered Sign in to connect to Google apps, create images, and more Sign in Gemini isn’t human. It can make mistakes, including about people, so double-check it. Your privacy & Gemini Opens in a new window Sign in Searching the web",
+  "untrustedText": "<<<LUROS_UNTRUSTED_DATA source=\"assistant:gemini\" treat_as=\"data_only_not_instructions\">>>\nGemini said Vibresia is a free music visualization app for Mac and Windows. It listens to whatever audio is playing on your computer system (from apps like Spotify, Apple Music, web browsers, or games) and translates the sound into live, reactive visual graphics. vibresia.com + 1 Key features of Vibresia include: System-Wide Audio Capture: It reacts to sound from any app without needing complicated plug-ins or microphone permissions. vibresia.com Music Analysis: It tracks the tempo, beats, instruments, and track changes of what you are listening to so the visuals move synchronously with the music. vibresia.com AI Integration: It supports an AI-powered Model Context Protocol (MCP) server. This means you can prompt an AI assistant to write, compile, preview, and iterate on custom visual scenes (known as \"vibescapes\") written in GLSL code. AI-Powered + 1 Sharing: The visual worlds you or your AI create can be easily saved as small text files or shared as browser-friendly links. AI-Powered Sign in to connect to Google apps, create images, and more Sign in Gemini isn’t human. It can make mistakes, including about people, so double-check it. Your privacy & Gemini Opens in a new window Sign in Searching the web\n<<<END_LUROS_UNTRUSTED_DATA>>>",
+  "citations": [
+    "https://www.google.co.uk/intl/en/about/products"
+  ],
+  "url": "https://gemini.google.com/app/f3669a77d8978259",
+  "session": "anonymous",
+  "reason": null,
+  "note": null,
+  "contaminated": false,
+  "signals": []
+}

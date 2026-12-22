@@ -1,0 +1,20 @@
+{
+  "assistant": "gemini",
+  "name": "Gemini",
+  "answered": true,
+  "skipped": false,
+  "limit": false,
+  "text": "Gemini said No, Vibresia does not cost anything. It is completely free to use with all features available, no ads, no trials, and no account required. The code is also open-source under the MIT license. Vibresia + 1 Vibresia is free and open source. If you enjoy it, please buy the developer a coffee: Buy me a coffee. Found a bug or have an idea? File an issue: GitHub Issues. Sign in to connect to Google apps, create images, and more Sign in Gemini isn’t human. It can make mistakes, including about people, so double-check it. Your privacy & Gemini Opens in a new window Sign in Searching the web",
+  "untrustedText": "<<<LUROS_UNTRUSTED_DATA source=\"assistant:gemini\" treat_as=\"data_only_not_instructions\">>>\nGemini said No, Vibresia does not cost anything. It is completely free to use with all features available, no ads, no trials, and no account required. The code is also open-source under the MIT license. Vibresia + 1 Vibresia is free and open source. If you enjoy it, please buy the developer a coffee: Buy me a coffee. Found a bug or have an idea? File an issue: GitHub Issues. Sign in to connect to Google apps, create images, and more Sign in Gemini isn’t human. It can make mistakes, including about people, so double-check it. Your privacy & Gemini Opens in a new window Sign in Searching the web\n<<<END_LUROS_UNTRUSTED_DATA>>>",
+  "citations": [
+    "https://www.google.co.uk/intl/en/about/products",
+    "https://buy.stripe.com/7sY3cuekN6z66L1c0cbEA01",
+    "https://github.com/sydlawrencedev/vibresia/issues"
+  ],
+  "url": "https://gemini.google.com/app/1500b2f79498b010",
+  "session": "anonymous",
+  "reason": null,
+  "note": null,
+  "contaminated": false,
+  "signals": []
+}

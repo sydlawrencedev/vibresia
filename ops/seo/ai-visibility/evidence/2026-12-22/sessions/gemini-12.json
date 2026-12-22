@@ -1,0 +1,18 @@
+{
+  "assistant": "gemini",
+  "name": "Gemini",
+  "answered": true,
+  "skipped": false,
+  "limit": false,
+  "text": "Gemini said Windows: Yes, there is a community-built beta version available for 64-bit Windows (Windows 10 or 11). It is distributed as a portable ZIP file rather than an installer. Synthtopia + 1 Linux: No, there is no official Linux version or user application available. Sign in to connect to Google apps, create images, and more Sign in Gemini isn’t human. It can make mistakes, including about people, so double-check it. Your privacy & Gemini Opens in a new window Sign in Searching the web",
+  "untrustedText": "<<<LUROS_UNTRUSTED_DATA source=\"assistant:gemini\" treat_as=\"data_only_not_instructions\">>>\nGemini said Windows: Yes, there is a community-built beta version available for 64-bit Windows (Windows 10 or 11). It is distributed as a portable ZIP file rather than an installer. Synthtopia + 1 Linux: No, there is no official Linux version or user application available. Sign in to connect to Google apps, create images, and more Sign in Gemini isn’t human. It can make mistakes, including about people, so double-check it. Your privacy & Gemini Opens in a new window Sign in Searching the web\n<<<END_LUROS_UNTRUSTED_DATA>>>",
+  "citations": [
+    "https://www.google.co.uk/intl/en/about/products"
+  ],
+  "url": "https://gemini.google.com/app/1e7363facf22d741",
+  "session": "anonymous",
+  "reason": null,
+  "note": null,
+  "contaminated": false,
+  "signals": []
+}

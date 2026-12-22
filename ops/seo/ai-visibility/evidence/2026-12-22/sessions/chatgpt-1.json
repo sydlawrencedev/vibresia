@@ -1,0 +1,16 @@
+{
+  "assistant": "chatgpt",
+  "name": "ChatGPT",
+  "answered": false,
+  "skipped": false,
+  "limit": false,
+  "text": "? 😊 ChatGPT is AI and can make mistakes. New chat Images Plugins See plans and pricing Help Deep research Settings Get responses tailored to you Log in to get answers based on saved chats, plus create images and upload files. Log in Chat with ChatGPT",
+  "untrustedText": "<<<LUROS_UNTRUSTED_DATA source=\"assistant:chatgpt\" treat_as=\"data_only_not_instructions\">>>\n? 😊 ChatGPT is AI and can make mistakes. New chat Images Plugins See plans and pricing Help Deep research Settings Get responses tailored to you Log in to get answers based on saved chats, plus create images and upload files. Log in Chat with ChatGPT\n<<<END_LUROS_UNTRUSTED_DATA>>>",
+  "citations": [],
+  "url": "https://chatgpt.com/uc/6b29f793-c800-83ea-8c9c-d66f77a1f20b",
+  "session": null,
+  "reason": "the assistant wrote only 251 characters, which is too short to be an answer — it was probably still working",
+  "note": null,
+  "contaminated": false,
+  "signals": []
+}

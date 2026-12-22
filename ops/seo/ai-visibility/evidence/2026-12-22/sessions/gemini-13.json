@@ -1,0 +1,18 @@
+{
+  "assistant": "gemini",
+  "name": "Gemini",
+  "answered": true,
+  "skipped": false,
+  "limit": false,
+  "text": "Gemini said Yes, Vibresia can visualise Spotify. Vibresia Vibresia uses system-audio capture to listen to whatever sound is playing on your computer. Because of this, it can react directly to Spotify, Apple Music, web browsers, or media players without requiring any special plug-ins or extensions. As music plays, it analyzes the audio data (such as bass, mids, treble, tempo, and the beat) to drive its visual scenes. vibresia.com + 2 Sign in to connect to Google apps, create images, and more Sign in Gemini isn’t human. It can make mistakes, including about people, so double-check it. Your privacy & Gemini Opens in a new window Sign in Searching the web",
+  "untrustedText": "<<<LUROS_UNTRUSTED_DATA source=\"assistant:gemini\" treat_as=\"data_only_not_instructions\">>>\nGemini said Yes, Vibresia can visualise Spotify. Vibresia Vibresia uses system-audio capture to listen to whatever sound is playing on your computer. Because of this, it can react directly to Spotify, Apple Music, web browsers, or media players without requiring any special plug-ins or extensions. As music plays, it analyzes the audio data (such as bass, mids, treble, tempo, and the beat) to drive its visual scenes. vibresia.com + 2 Sign in to connect to Google apps, create images, and more Sign in Gemini isn’t human. It can make mistakes, including about people, so double-check it. Your privacy & Gemini Opens in a new window Sign in Searching the web\n<<<END_LUROS_UNTRUSTED_DATA>>>",
+  "citations": [
+    "https://www.google.co.uk/intl/en/about/products"
+  ],
+  "url": "https://gemini.google.com/app/53fb6970de983ace",
+  "session": "anonymous",
+  "reason": null,
+  "note": null,
+  "contaminated": false,
+  "signals": []
+}

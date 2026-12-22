@@ -1,0 +1,41 @@
+{
+  "checked": 4,
+  "assistants": [
+    {
+      "assistant": "chatgpt",
+      "name": "ChatGPT",
+      "answered": true,
+      "skipped": false,
+      "reason": null,
+      "needsSession": false,
+      "citations": 6
+    },
+    {
+      "assistant": "gemini",
+      "name": "Gemini",
+      "answered": true,
+      "skipped": false,
+      "reason": null,
+      "needsSession": false,
+      "citations": 1
+    },
+    {
+      "assistant": "perplexity",
+      "name": "Perplexity",
+      "answered": false,
+      "skipped": false,
+      "reason": "the answer is behind a sign-up — sign in with --sign-in",
+      "needsSession": true,
+      "citations": 0
+    },
+    {
+      "assistant": "claude",
+      "name": "Claude",
+      "answered": false,
+      "skipped": false,
+      "reason": "the page did not say the chat is incognito, so it was not asked: an answer written with the account's memory is not a buyer's answer",
+      "needsSession": true,
+      "citations": 0
+    }
+  ]
+}

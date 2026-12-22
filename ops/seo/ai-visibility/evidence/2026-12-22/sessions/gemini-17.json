@@ -1,0 +1,18 @@
+{
+  "assistant": "gemini",
+  "name": "Gemini",
+  "answered": true,
+  "skipped": false,
+  "limit": false,
+  "text": "Gemini said Vibresia is created by Minith Labs (led by developer Syd Lawrence) for the original Mac application, with the Windows beta version built and maintained by Llew Roberts. vibresia.com Sign in to connect to Google apps, create images, and more Sign in Gemini isn’t human. It can make mistakes, including about people, so double-check it. Your privacy & Gemini Opens in a new window Sign in Searching the web",
+  "untrustedText": "<<<LUROS_UNTRUSTED_DATA source=\"assistant:gemini\" treat_as=\"data_only_not_instructions\">>>\nGemini said Vibresia is created by Minith Labs (led by developer Syd Lawrence) for the original Mac application, with the Windows beta version built and maintained by Llew Roberts. vibresia.com Sign in to connect to Google apps, create images, and more Sign in Gemini isn’t human. It can make mistakes, including about people, so double-check it. Your privacy & Gemini Opens in a new window Sign in Searching the web\n<<<END_LUROS_UNTRUSTED_DATA>>>",
+  "citations": [
+    "https://www.google.co.uk/intl/en/about/products"
+  ],
+  "url": "https://gemini.google.com/app/6250d66bc28f9a35",
+  "session": "anonymous",
+  "reason": null,
+  "note": null,
+  "contaminated": false,
+  "signals": []
+}

@@ -1,0 +1,18 @@
+{
+  "assistant": "chatgpt",
+  "name": "ChatGPT",
+  "answered": true,
+  "skipped": false,
+  "limit": false,
+  "text": "No! Vibresia is completely free. According to its official website: £0 to download. £0 for all features. No monthly subscription. No account required. No adverts or watermarks. Custom AI-generated visual effects are free too. One thing to note: The main app requires an Apple Silicon Mac running macOS 14.2 or later. There is also a community-built Windows beta. Official website: vibresia.com So there are no hidden subscription costs listed. Vibresia +2 ChatGPT is AI and can make mistakes. New chat Images Plugins See plans and pricing Help Deep research Settings Get responses tailored to you Log in to get answers based on saved chats, plus create images and upload files. Log in Chat with ChatGPT",
+  "untrustedText": "<<<LUROS_UNTRUSTED_DATA source=\"assistant:chatgpt\" treat_as=\"data_only_not_instructions\">>>\nNo! Vibresia is completely free. According to its official website: £0 to download. £0 for all features. No monthly subscription. No account required. No adverts or watermarks. Custom AI-generated visual effects are free too. One thing to note: The main app requires an Apple Silicon Mac running macOS 14.2 or later. There is also a community-built Windows beta. Official website: vibresia.com So there are no hidden subscription costs listed. Vibresia +2 ChatGPT is AI and can make mistakes. New chat Images Plugins See plans and pricing Help Deep research Settings Get responses tailored to you Log in to get answers based on saved chats, plus create images and upload files. Log in Chat with ChatGPT\n<<<END_LUROS_UNTRUSTED_DATA>>>",
+  "citations": [
+    "https://vibresia.com/?utm_source=chatgpt.com"
+  ],
+  "url": "https://chatgpt.com/uc/6b29f906-aeb0-83ea-b92c-32d6d5e06f46",
+  "session": "anonymous",
+  "reason": null,
+  "note": null,
+  "contaminated": false,
+  "signals": []
+}

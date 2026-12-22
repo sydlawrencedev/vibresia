@@ -1,0 +1,18 @@
+{
+  "assistant": "chatgpt",
+  "name": "ChatGPT",
+  "answered": true,
+  "skipped": false,
+  "limit": false,
+  "text": "Vibresia is completely free (£0). According to its official website, it includes: All features at no cost. No monthly or annual subscription. No trial period or paid upgrade. No account required. No watermark. It's a music visualiser for Mac that creates animated visuals in time with whatever music you're playing. Compatibility: macOS 14.2 or later on Apple Silicon Macs. You can download it here: Official Vibresia website. Vibresia +1 ChatGPT is AI and can make mistakes. New chat Images Plugins See plans and pricing Help Deep research Settings Get responses tailored to you Log in to get answers based on saved chats, plus create images and upload files. Log in Chat with ChatGPT",
+  "untrustedText": "<<<LUROS_UNTRUSTED_DATA source=\"assistant:chatgpt\" treat_as=\"data_only_not_instructions\">>>\nVibresia is completely free (£0). According to its official website, it includes: All features at no cost. No monthly or annual subscription. No trial period or paid upgrade. No account required. No watermark. It's a music visualiser for Mac that creates animated visuals in time with whatever music you're playing. Compatibility: macOS 14.2 or later on Apple Silicon Macs. You can download it here: Official Vibresia website. Vibresia +1 ChatGPT is AI and can make mistakes. New chat Images Plugins See plans and pricing Help Deep research Settings Get responses tailored to you Log in to get answers based on saved chats, plus create images and upload files. Log in Chat with ChatGPT\n<<<END_LUROS_UNTRUSTED_DATA>>>",
+  "citations": [
+    "https://vibresia.com/?utm_source=chatgpt.com"
+  ],
+  "url": "https://chatgpt.com/uc/6b29f925-07c0-83ea-a5dc-f22026a00d6d",
+  "session": "anonymous",
+  "reason": null,
+  "note": null,
+  "contaminated": false,
+  "signals": []
+}

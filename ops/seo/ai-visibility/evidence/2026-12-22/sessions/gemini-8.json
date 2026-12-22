@@ -1,0 +1,16 @@
+{
+  "assistant": "gemini",
+  "name": "Gemini",
+  "answered": false,
+  "skipped": false,
+  "limit": false,
+  "text": "Gemini said I seem to be encountering an error. Can I try something else for you? Sign in to connect to Google apps, create images, and more Sign in Gemini isn’t human. It can make mistakes, including about people, so double-check it. Your privacy & Gemini Opens in a new window Sign in",
+  "untrustedText": "<<<LUROS_UNTRUSTED_DATA source=\"assistant:gemini\" treat_as=\"data_only_not_instructions\">>>\nGemini said I seem to be encountering an error. Can I try something else for you? Sign in to connect to Google apps, create images, and more Sign in Gemini isn’t human. It can make mistakes, including about people, so double-check it. Your privacy & Gemini Opens in a new window Sign in\n<<<END_LUROS_UNTRUSTED_DATA>>>",
+  "citations": [],
+  "url": "https://gemini.google.com/app/7693f0d9c464cae2",
+  "session": null,
+  "reason": "the assistant wrote only 286 characters, which is too short to be an answer — it was probably still working",
+  "note": null,
+  "contaminated": false,
+  "signals": []
+}

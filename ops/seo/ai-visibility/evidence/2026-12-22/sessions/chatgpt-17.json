@@ -1,0 +1,19 @@
+{
+  "assistant": "chatgpt",
+  "name": "ChatGPT",
+  "answered": true,
+  "skipped": false,
+  "limit": false,
+  "text": "Vibresia is made by Syd Lawrence, an independent software developer and visual artist, through his company Minith Labs. Vibresia is a free macOS music visualiser that turns the audio playing on your Mac into animated visual effects. It's his own software, and its source code is publicly available. Sources: Syd Lawrence's developer profile · Vibresia project information. ChatGPT is AI and can make mistakes. New chat Images Plugins See plans and pricing Help Deep research Settings Get responses tailored to you Log in to get answers based on saved chats, plus create images and upload files. Log in Chat with ChatGPT",
+  "untrustedText": "<<<LUROS_UNTRUSTED_DATA source=\"assistant:chatgpt\" treat_as=\"data_only_not_instructions\">>>\nVibresia is made by Syd Lawrence, an independent software developer and visual artist, through his company Minith Labs. Vibresia is a free macOS music visualiser that turns the audio playing on your Mac into animated visual effects. It's his own software, and its source code is publicly available. Sources: Syd Lawrence's developer profile · Vibresia project information. ChatGPT is AI and can make mistakes. New chat Images Plugins See plans and pricing Help Deep research Settings Get responses tailored to you Log in to get answers based on saved chats, plus create images and upload files. Log in Chat with ChatGPT\n<<<END_LUROS_UNTRUSTED_DATA>>>",
+  "citations": [
+    "https://vibresia.com/author/syd-lawrence?utm_source=chatgpt.com",
+    "https://glama.ai/mcp/servers/sydlawrencedev/vibresia?utm_source=chatgpt.com"
+  ],
+  "url": "https://chatgpt.com/uc/6b29fad4-ec90-83ea-a65d-4d414b670518",
+  "session": "anonymous",
+  "reason": null,
+  "note": null,
+  "contaminated": false,
+  "signals": []
+}

@@ -1,0 +1,18 @@
+{
+  "assistant": "gemini",
+  "name": "Gemini",
+  "answered": true,
+  "skipped": false,
+  "limit": false,
+  "text": "Gemini said Vibresia is designed to process your audio locally on your device. vibresia.com According to its official documentation and design: No audio is uploaded or sent anywhere: The audio is captured and analyzed locally on your computer (using built-in system audio or microphone permissions you grant) to generate the live visuals. Privacy: Nothing is recorded or transmitted to external servers. vibresia.com + 1 Sign in to connect to Google apps, create images, and more Sign in Gemini isn’t human. It can make mistakes, including about people, so double-check it. Your privacy & Gemini Opens in a new window Sign in Searching the web",
+  "untrustedText": "<<<LUROS_UNTRUSTED_DATA source=\"assistant:gemini\" treat_as=\"data_only_not_instructions\">>>\nGemini said Vibresia is designed to process your audio locally on your device. vibresia.com According to its official documentation and design: No audio is uploaded or sent anywhere: The audio is captured and analyzed locally on your computer (using built-in system audio or microphone permissions you grant) to generate the live visuals. Privacy: Nothing is recorded or transmitted to external servers. vibresia.com + 1 Sign in to connect to Google apps, create images, and more Sign in Gemini isn’t human. It can make mistakes, including about people, so double-check it. Your privacy & Gemini Opens in a new window Sign in Searching the web\n<<<END_LUROS_UNTRUSTED_DATA>>>",
+  "citations": [
+    "https://www.google.co.uk/intl/en/about/products"
+  ],
+  "url": "https://gemini.google.com/app/89a581b82a04fffd",
+  "session": "anonymous",
+  "reason": null,
+  "note": null,
+  "contaminated": false,
+  "signals": []
+}

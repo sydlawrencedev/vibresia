@@ -1,0 +1,18 @@
+{
+  "assistant": "chatgpt",
+  "name": "ChatGPT",
+  "answered": true,
+  "skipped": false,
+  "limit": false,
+  "text": "Yes! Vibresia can visualise Spotify in real time. 🎶 It listens to your computer's system audio rather than needing a Spotify plugin, so it works with: Spotify desktop app. Spotify Web Player. Apple Music. YouTube and other audio sources. What can it visualise? 17 Bass and kick drums. Beats and tempo. Mids and treble. Full-spectrum audio reactions. Custom visual effects called vibescapes. What do you need? Platform Compatibility Mac (Apple Silicon) macOS 14.2+ Windows Windows 10/11 beta iPhone / Android Not supported How to get started Visit Vibresia's official website. Download and install it. Allow system audio capture. Open Spotify and play music. Vibresia will visualise the music live. Bonus: It's free, and the audio is analysed locally rather than uploaded. Source: Vibresia +1 If you're after psychedelic, reactive visuals that pulse and move with your Spotify music, Vibresia is definitely worth trying. ChatGPT is AI and can make mistakes. New chat Images Plugins See plans and pricing Help Deep research Settings Get responses tailored to you Log in to get answers based on saved chats, plus create images and upload files. Log in Chat with ChatGPT",
+  "untrustedText": "<<<LUROS_UNTRUSTED_DATA source=\"assistant:chatgpt\" treat_as=\"data_only_not_instructions\">>>\nYes! Vibresia can visualise Spotify in real time. 🎶 It listens to your computer's system audio rather than needing a Spotify plugin, so it works with: Spotify desktop app. Spotify Web Player. Apple Music. YouTube and other audio sources. What can it visualise? 17 Bass and kick drums. Beats and tempo. Mids and treble. Full-spectrum audio reactions. Custom visual effects called vibescapes. What do you need? Platform Compatibility Mac (Apple Silicon) macOS 14.2+ Windows Windows 10/11 beta iPhone / Android Not supported How to get started Visit Vibresia's official website. Download and install it. Allow system audio capture. Open Spotify and play music. Vibresia will visualise the music live. Bonus: It's free, and the audio is analysed locally rather than uploaded. Source: Vibresia +1 If you're after psychedelic, reactive visuals that pulse and move with your Spotify music, Vibresia is definitely worth trying. ChatGPT is AI and can make mistakes. New chat Images Plugins See plans and pricing Help Deep research Settings Get responses tailored to you Log in to get answers based on saved chats, plus create images and upload files. Log in Chat with ChatGPT\n<<<END_LUROS_UNTRUSTED_DATA>>>",
+  "citations": [
+    "https://vibresia.com/?utm_source=chatgpt.com"
+  ],
+  "url": "https://chatgpt.com/uc/6b29fa55-716c-83ea-b6e5-558bc9e4bd35",
+  "session": "anonymous",
+  "reason": null,
+  "note": null,
+  "contaminated": false,
+  "signals": []
+}

@@ -1,0 +1,19 @@
+{
+  "assistant": "chatgpt",
+  "name": "ChatGPT",
+  "answered": true,
+  "skipped": false,
+  "limit": false,
+  "text": "As of 22 December 2026, the latest publicly listed Vibresia MCP server version is 1.1.0. However, the Vibresia Mac application uses a separate date-based build version, so 1.1.0 is not necessarily the latest desktop app version. Official website: Vibresia Latest downloads: Download Vibresia Source code and releases: GitHub releases The app's website fetches its changelog directly from GitHub, so that is the best place to confirm the newest desktop build. Vibresia +2 ChatGPT is AI and can make mistakes. New chat Images Plugins See plans and pricing Help Deep research Settings Get responses tailored to you Log in to get answers based on saved chats, plus create images and upload files. Log in Chat with ChatGPT",
+  "untrustedText": "<<<LUROS_UNTRUSTED_DATA source=\"assistant:chatgpt\" treat_as=\"data_only_not_instructions\">>>\nAs of 22 December 2026, the latest publicly listed Vibresia MCP server version is 1.1.0. However, the Vibresia Mac application uses a separate date-based build version, so 1.1.0 is not necessarily the latest desktop app version. Official website: Vibresia Latest downloads: Download Vibresia Source code and releases: GitHub releases The app's website fetches its changelog directly from GitHub, so that is the best place to confirm the newest desktop build. Vibresia +2 ChatGPT is AI and can make mistakes. New chat Images Plugins See plans and pricing Help Deep research Settings Get responses tailored to you Log in to get answers based on saved chats, plus create images and upload files. Log in Chat with ChatGPT\n<<<END_LUROS_UNTRUSTED_DATA>>>",
+  "citations": [
+    "https://vibresia.com/?utm_source=chatgpt.com",
+    "https://github.com/sydlawrencedev/vibresia/releases?utm_source=chatgpt.com"
+  ],
+  "url": "https://chatgpt.com/uc/6b29fab7-9ff0-83ea-9cad-2c6d28680fb7",
+  "session": "anonymous",
+  "reason": null,
+  "note": null,
+  "contaminated": false,
+  "signals": []
+}

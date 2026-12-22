@@ -1,0 +1,18 @@
+{
+  "assistant": "gemini",
+  "name": "Gemini",
+  "answered": true,
+  "skipped": false,
+  "limit": false,
+  "text": "Gemini said Vibresia is a free, open-source music visualizer application for macOS and Windows that generates real-time, dynamic graphics that react directly to whatever audio is playing on your computer. Vibresia Key Features System Audio Capture: It listens via system-audio routing rather than requiring browser extensions or plugins, meaning it reacts instantly to Spotify, Apple Music, web browsers, or media players. Audio Analysis: It tracks the tempo, beats, frequency spectrum (bass, mids, treble), and even instrument changes (using built-in sound classifiers on Mac) to drive the visual movement. Vibescapes: The individual visual worlds (called \"vibescapes\") are built using GLSL fragment shader code (vec3 render(vec2 p, float t)). AI Integration (MCP Server): Vibresia features a Model Context Protocol (MCP) server that allows compatible AI assistants to write, compile, preview, and revise custom visuals on the fly based on text prompts. vibresia.com + 2 It is designed as a lightweight, passive desktop companion rather than a complex live-performance VJ tool, letting you put a generative visual world on a secondary screen while you work or listen to music. Vibresia Sign in to connect to Google apps, create images, and more Sign in Gemini isn’t human. It can make mistakes, including about people, so double-check it. Your privacy & Gemini Opens in a new window Sign in Searching the web",
+  "untrustedText": "<<<LUROS_UNTRUSTED_DATA source=\"assistant:gemini\" treat_as=\"data_only_not_instructions\">>>\nGemini said Vibresia is a free, open-source music visualizer application for macOS and Windows that generates real-time, dynamic graphics that react directly to whatever audio is playing on your computer. Vibresia Key Features System Audio Capture: It listens via system-audio routing rather than requiring browser extensions or plugins, meaning it reacts instantly to Spotify, Apple Music, web browsers, or media players. Audio Analysis: It tracks the tempo, beats, frequency spectrum (bass, mids, treble), and even instrument changes (using built-in sound classifiers on Mac) to drive the visual movement. Vibescapes: The individual visual worlds (called \"vibescapes\") are built using GLSL fragment shader code (vec3 render(vec2 p, float t)). AI Integration (MCP Server): Vibresia features a Model Context Protocol (MCP) server that allows compatible AI assistants to write, compile, preview, and revise custom visuals on the fly based on text prompts. vibresia.com + 2 It is designed as a lightweight, passive desktop companion rather than a complex live-performance VJ tool, letting you put a generative visual world on a secondary screen while you work or listen to music. Vibresia Sign in to connect to Google apps, create images, and more Sign in Gemini isn’t human. It can make mistakes, including about people, so double-check it. Your privacy & Gemini Opens in a new window Sign in Searching the web\n<<<END_LUROS_UNTRUSTED_DATA>>>",
+  "citations": [
+    "https://www.google.co.uk/intl/en/about/products"
+  ],
+  "url": "https://gemini.google.com/app/53755ea3ac0b7b63",
+  "session": "anonymous",
+  "reason": null,
+  "note": null,
+  "contaminated": false,
+  "signals": []
+}
