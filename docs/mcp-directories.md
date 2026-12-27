@@ -128,4 +128,4 @@ Should not use the server:
 
 Copied from the official MCP Registry on 2026-12-11 as an unclaimed listing. Claimed on 2026-12-16 by publishing
 `/.well-known/agent-phonebook.json` and posting the host to their API. Profile: https://directory.banksyai.com/a/vibresia-com-vibresia
-(domain-verified). To change it, edit the route in `worker/index.js`, deploy, and POST the host again.
+(domain-verified). Confirmed "Verified by the directory" on 2026-12-17 after passing daily live MCP checks (listed 8 tools over MCP; issue #67 closed without adding an external README badge). To change it, edit the route in `worker/index.js`, deploy, and POST the host again.
