@@ -14,7 +14,7 @@ export default (h) => spoke(h, {
     own: {
         h2: "Lyrics are Deezer's visual",
         html: `<p>Deezer's own help pages put lyrics forward as what you see while a song plays, in the desktop app and on deezer.com, and Deezer opened desktop lyrics to Free users in 2020. Lyrics follow the words; a visualiser follows the sound, and the two work well side by side.</p>
-    <p>Deezer's Mac app needs macOS 12 or later, and Vibresia needs ${h.rec("vibresia").requirements}, so on an Apple silicon Mac you can run both: Deezer showing the lyrics in one window, Vibresia full screen on another display.</p>`,
+    <p>Deezer's Mac app needs macOS 12 or later, and Vibresia needs ${h.rec("vibresia").requirements}, so on a Mac running macOS 14.2 or later you can run both: Deezer showing the lyrics in one window, Vibresia full screen on another display.</p>`,
     },
     faq: [
         { q: "Does Deezer have a visualizer?", a: "Not one Deezer's support pages mention. It shows lyrics in the Mac app and on deezer.com. A Mac app that hears system audio, such as Vibresia, gives you visuals that follow Deezer." },

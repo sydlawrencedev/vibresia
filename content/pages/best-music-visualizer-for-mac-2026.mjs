@@ -77,7 +77,7 @@ export default (h) => ({
         },
         {
             h2: "Which Macs they run on",
-            html: `<p>Check this before anything else if your Mac is a few years old. Vibresia needs Apple silicon and macOS 14.2 or later, so it won't run on an Intel Mac. Phosphor needs Apple silicon and macOS 14.4. Nyquist needs macOS 15. MuVis needs macOS 14. Apple's visualiser is already on every Mac, in the Music app.</p>`,
+            html: `<p>Check this before anything else if your Mac is a few years old. Vibresia needs macOS 14.2 or later and ships as a universal build for Apple silicon and Intel Macs. Phosphor needs Apple silicon and macOS 14.4. Nyquist needs macOS 15. MuVis needs macOS 14. Apple's visualiser is already on every Mac, in the Music app.</p>`,
         },
         {
             h2: "How we put this together",
@@ -99,7 +99,7 @@ export default (h) => ({
         },
         {
             q: "Will these work on an Intel Mac?",
-            a: "Vibresia and Phosphor need Apple silicon, so no. Check the other apps' requirements on their own pages before you download.",
+            a: "Vibresia ships as a universal build for Apple silicon and Intel Macs running macOS 14.2 or later. Phosphor needs Apple silicon. Check the other apps' requirements on their own pages before you download.",
         },
     ],
     related: [

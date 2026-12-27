@@ -71,7 +71,7 @@ export default (h) => ({
         },
         {
             q: "Does Vibresia run on Windows?",
-            a: "No. Vibresia needs macOS 14.2 or later on Apple silicon.",
+            a: "There is a community-built Windows beta for 64-bit Windows 10 and 11 that plays the same vibescapes, though it does not yet have every Mac feature. The full Mac app needs macOS 14.2 or later (Apple silicon or Intel).",
         },
     ],
     related: [

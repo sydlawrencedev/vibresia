@@ -417,7 +417,7 @@ async function callTool(params, env, request) {
                 "",
                 "    curl -fsSL https://vibresia.com/install.sh | bash",
                 "",
-                "It needs macOS 14.2 or later on Apple silicon.",
+                "It needs macOS 14.2 or later (Apple silicon or Intel).",
                 "",
                 "Once it is open, click “Share System Audio” and allow system audio recording when macOS asks. The audio is analysed on the Mac and never recorded or uploaded.",
             ].join("\n"));

@@ -61,11 +61,29 @@ if [ -z "$SHARE_TOKEN" ]; then
 fi
 
 if [ "$CONFIG" = "release" ]; then
-    # Preserve DWARF in the optimized binary so dsymutil can emit the symbols
+    # Build arm64 and x86_64 separately and combine with lipo rather than
+    # passing both --arch flags in one invocation: multi-arch `swift build`
+    # delegates to Xcode's xcbuild, which is not installed on Command Line
+    # Tools-only machines.
+    # Preserve DWARF in the optimized binaries so dsymutil can emit the symbols
     # PostHog Error Tracking needs to symbolicate production crashes.
-    swift build -c release -Xswiftc -g
-    BIN_PATH=".build/release/$APP_NAME"
-    WATCHER_PATH=".build/release/VibresiaWatcher"
+    swift build -c release -Xswiftc -g --arch arm64
+    swift build -c release -Xswiftc -g --arch x86_64
+
+    ARM_BIN_DIR="$(swift build -c release -Xswiftc -g --arch arm64 --show-bin-path)"
+    X86_BIN_DIR="$(swift build -c release -Xswiftc -g --arch x86_64 --show-bin-path)"
+    UNI_BIN_DIR=".build/universal/release"
+    mkdir -p "$UNI_BIN_DIR"
+
+    BIN_PATH="$UNI_BIN_DIR/$APP_NAME"
+    lipo -create "$ARM_BIN_DIR/$APP_NAME" "$X86_BIN_DIR/$APP_NAME" -output "$BIN_PATH"
+
+    WATCHER_PATH="$UNI_BIN_DIR/VibresiaWatcher"
+    if [ -f "$ARM_BIN_DIR/VibresiaWatcher" ] && [ -f "$X86_BIN_DIR/VibresiaWatcher" ]; then
+        lipo -create "$ARM_BIN_DIR/VibresiaWatcher" "$X86_BIN_DIR/VibresiaWatcher" -output "$WATCHER_PATH"
+    else
+        rm -f "$WATCHER_PATH"
+    fi
 else
     swift build
     BIN_PATH=".build/debug/$APP_NAME"
@@ -325,6 +343,23 @@ fi
 if ! codesign --verify --deep --strict "$APP_BUNDLE" 2>/dev/null; then
     echo "ERROR: signature does not verify — the app would not open." >&2
     exit 1
+fi
+if [ "$CONFIG" = "release" ]; then
+    # Release bundles must be universal (Apple silicon + Intel). Verify both
+    # the main binary and the helper so a release can never quietly regress to
+    # single-arch.
+    for bin in "$APP_BUNDLE/Contents/MacOS/$PLIST_EXEC" "$APP_BUNDLE/Contents/Helpers/VibresiaWatcher"; do
+        [ -x "$bin" ] || continue
+        archs="$(lipo -archs "$bin" 2>/dev/null || true)"
+        case " $archs " in
+            *" arm64 "*) ;;
+            *) echo "ERROR: $bin is missing arm64 slice (found: ${archs:-none})." >&2; exit 1 ;;
+        esac
+        case " $archs " in
+            *" x86_64 "*) ;;
+            *) echo "ERROR: $bin is missing x86_64 slice (found: ${archs:-none})." >&2; exit 1 ;;
+        esac
+    done
 fi
 
 if [ "$CONFIG" = "release" ]; then

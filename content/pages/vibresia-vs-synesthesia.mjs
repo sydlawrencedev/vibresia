@@ -52,7 +52,7 @@ export default (h) => ({
         {
             h2: "Where Synesthesia is the better choice",
             html: `<p>If you're playing a set, use Synesthesia. It has MIDI and OSC controls you can map for performance, works alongside other VJ software over Syphon, Spout and NDI, and outputs to projectors and livestreams. Vibresia has no OSC, no Syphon, Spout or NDI output, and no controls built for a set.</p>
-    <p>Synesthesia also runs on Windows, and its homepage lists 80 built-in scenes with an in-app marketplace for more. Vibresia's Mac app needs ${h.rec("vibresia").requirements} and has 18 built-in scenes, and its community-built Windows beta by Llew Roberts plays the same vibescapes but does not yet have every Mac feature, so if you have an Intel Mac or a PC, Synesthesia is still the better tool, with a bigger scene library, a marketplace and the live controls for a set.</p>`,
+    <p>Synesthesia also runs on Windows, and its homepage lists 80 built-in scenes with an in-app marketplace for more. Vibresia's Mac app needs ${h.rec("vibresia").requirements} and has 18 built-in scenes, and its community-built Windows beta by Llew Roberts plays the same vibescapes but does not yet have every Mac feature, so if you are on Windows or want a bigger scene library, a marketplace and the live controls for a set, Synesthesia is still the better tool.</p>`,
         },
     ],
     faq: [

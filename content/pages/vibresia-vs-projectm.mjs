@@ -33,7 +33,7 @@ export default (h) => ({
         { label: "Making your own", value: (h, s) => us(s) ? "One GLSL function, or describe it to an AI assistant" : "Write MilkDrop-style presets" },
     ],
     verdict: {
-        pickUs: "you're on a Mac with Apple silicon and want something that installs and plays in a minute, reacts to every app's audio, and lets you make new scenes as code or by describing them to an AI assistant.",
+        pickUs: "you're on a Mac running macOS 14.2 or later and want something that installs and plays in a minute, reacts to every app's audio, and lets you make new scenes as code or by describing them to an AI assistant.",
         pickThem: "you want MilkDrop's look and its community presets, you're on Windows or Linux, or you want an open-source library to build your own visualiser on. projectM plays .milk presets; Vibresia doesn't, on the Mac app or the Windows beta.",
     },
     sections: [

@@ -1,7 +1,7 @@
 // Vibresia's platform-aware download button.
 //
 // The site is static and serves one page to everybody, but the app comes in
-// two packages: the original for Apple silicon Macs, and a community-built
+// two packages: the original universal Mac app, and a community-built
 // beta for 64-bit Windows. A visitor who came here to install the thing
 // wants the package their machine can run, and a button that says "Download
 // for Mac" on a Windows PC is a dead end.

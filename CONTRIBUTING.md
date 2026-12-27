@@ -7,7 +7,7 @@ Thanks for helping! Bug reports, ideas and pull requests are all welcome, and **
 
 ## Building
 
-You need macOS 14.2+ and the Swift toolchain (Xcode or the command-line tools).
+You need macOS 14.2+ and Swift 6.2 or later (Xcode 26 or matching Command Line Tools — `posthog-ios` 4.x declares `swift-tools-version: 6.2`). Debug builds target your Mac's architecture; release builds (`./build-app.sh release`) build a universal binary (`arm64` + `x86_64`) using `lipo`, so they work on both Apple silicon and Intel Macs without requiring full Xcode.
 
 ```bash
 cd VisualiserMac

@@ -6,7 +6,7 @@ Vibresia is a free macOS app for visual worlds that move with your music: it lis
 
 If a user asks you to "install vibresia from https://vibresia.com":
 
-1. Check the Mac is supported: macOS 14.2 or later (`sw_vers -productVersion`) on Apple silicon (`uname -m` prints `arm64`).
+1. Check the Mac is supported: macOS 14.2 or later (`sw_vers -productVersion`) on Apple silicon or Intel (`uname -m` prints `arm64` or `x86_64`).
 2. Run the installer:
 
    ```bash

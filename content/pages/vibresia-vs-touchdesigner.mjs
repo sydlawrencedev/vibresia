@@ -52,7 +52,7 @@ export default (h) => ({
         {
             h2: "Where TouchDesigner is the better choice",
             html: `<p>Vibresia isn't a node-based replacement, and it doesn't try to be. TouchDesigner is made for artists and developers building interactive installations, live visuals and generative work, and if that's your project, it's the tool. Vibresia has no MIDI, OSC, Syphon, Spout or NDI output, no projection mapping and no node editor. Its only job is music in and picture out.</p>
-    <p>TouchDesigner also runs on Windows, and on Intel Macs from 2020 onwards. Vibresia needs ${h.rec("vibresia").requirements}.</p>`,
+    <p>TouchDesigner also runs on Windows, and on older macOS releases back to macOS 13. Vibresia's Mac app needs ${h.rec("vibresia").requirements}.</p>`,
         },
     ],
     faq: [
@@ -70,7 +70,7 @@ export default (h) => ({
         },
         {
             q: "Does Vibresia run on an Intel Mac?",
-            a: "No. It needs macOS 14.2 or later on Apple silicon.",
+            a: "Yes. Vibresia ships as a universal build for Apple silicon and Intel Macs running macOS 14.2 or later.",
         },
     ],
     related: [

@@ -69,7 +69,7 @@ export default (h) => ({
         },
         {
             q: "Does Vibresia run in a browser?",
-            a: "Shared scenes play in any browser. To visualise your own music, you need the app itself: the Mac app on macOS 14.2 or later with Apple silicon, or the community-built Windows beta on 64-bit Windows 10 and 11.",
+            a: "Shared scenes play in any browser. To visualise your own music, you need the app itself: the Mac app on macOS 14.2 or later (Apple silicon or Intel), or the community-built Windows beta on 64-bit Windows 10 and 11.",
         },
     ],
     related: [

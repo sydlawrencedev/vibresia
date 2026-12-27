@@ -84,7 +84,7 @@ def render(slug: str, title: str, desc: str) -> str:
     # are the same three for every vibescape, about this one by name.
     faq = [
         (f"What is {title}?", f"{title} is a vibescape: a live visual in Vibresia that moves with whatever your Mac is playing. {desc}"),
-        (f"How do I play {title}?", f"Install Vibresia on a Mac with Apple silicon and macOS 14.2 or later, then press Open in Vibresia on this page, and the app switches to {title}."),
+        (f"How do I play {title}?", f"Install Vibresia on a Mac running macOS 14.2 or later (Apple silicon or Intel), then press Open in Vibresia on this page, and the app switches to {title}."),
         ("Is Vibresia free?", "Yes. Every vibescape and every feature is free, with no account, and the code is open source under the MIT licence."),
     ]
     schema = json.loads((ROOT / "content/data/schema.json").read_text())

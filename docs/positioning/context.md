@@ -36,7 +36,7 @@ The segment, narrowest first:
    Hypothesis. `chatgpt.com` and `github.com` are first referrers for 8 people in the
    baseline window.
 
-Not for: Linux, mobile or Intel Macs; professional VJs who need outputs, mapping,
+Not for: Linux or mobile; professional VJs who need outputs, mapping,
 timelines or MIDI/OSC control; anyone who wants visuals inside a streaming app's window.
 The Windows beta is community-built and lacks some Mac features.
 
@@ -45,7 +45,7 @@ The Windows beta is community-built and lacks some Mac features.
 | The alternative | Who chooses it | Why | What Vibresia does differently |
 |---|---|---|---|
 | VJ and node tools (TouchDesigner, Resolume, VDMX, MadMapper, Millumin, Notch) | Performers and installers | Depth, outputs, mapping | Free, no project file, plays from any app. Not a performance tool, and does not claim to be |
-| Free classic visualisers (MilkDrop, ProjectM, NestDrop, Synesthesia) | People who know them | Free and familiar | Vibresia is Mac-native on Apple silicon, captures system audio and has an assistant route. Whether the others lack any of these is unchecked |
+| Free classic visualisers (MilkDrop, ProjectM, NestDrop, Synesthesia) | People who know them | Free and familiar | Vibresia is Mac-native (Apple silicon and Intel), captures system audio and has an assistant route. Whether the others lack any of these is unchecked |
 | Other free system-audio visualisers (LUME, announced 10 December 2026) | People who find a new launch | New and free | Open source, 18 built-in scenes, assistant route. No comparison page yet |
 | Streaming apps' own visuals, or none | Most listeners | Already there | Works with whatever plays; not tied to one service |
 | Nothing, yet | People who have not thought about it | No felt pain | A reach problem, not a comparison problem: `/blog` and `/vibescapes` are how they arrive |
@@ -74,7 +74,7 @@ numbers are not claimed on pages until a proof card holds the method.
 ## 6. What it does not claim
 
 - It is not a DJ, VJ or live-performance tool.
-- It does not run on Linux, iOS, Android or Intel Macs, and has no web app.
+- It does not run on Linux, iOS or Android, and has no web app.
 - It does not use Shazam matching in the shipped build.
 - It is not on the App Store.
 - The Windows build is a community beta and does not claim feature parity.

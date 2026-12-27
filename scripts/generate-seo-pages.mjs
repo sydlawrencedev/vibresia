@@ -105,7 +105,7 @@ export const VIBRESIA = {
     name: "Vibresia",
     homepage: `${ORIGIN}/`,
     platforms: ["macos", "windows"],
-    requirements: "macOS 14.2 or later, Apple silicon",
+    requirements: "macOS 14.2 or later (Apple silicon or Intel)",
     bestFor: "Mac users who want visuals for whatever the Mac is playing, free, and people who'd like to write or describe their own.",
     strengths: [
         "Listens to system audio, so it works with Spotify, Apple Music, a browser or a film, with no plug-in",
@@ -113,7 +113,7 @@ export const VIBRESIA = {
         "Free and open source (MIT), with no account, no trial and no ads",
     ],
     limits: [
-        "The Mac app needs Apple silicon with macOS 14.2 or later, and the Windows build is a beta that does not yet have every Mac feature",
+        "The Mac app needs macOS 14.2 or later (Apple silicon or Intel), and the Windows build is a beta that does not yet have every Mac feature",
         "Doesn't play MilkDrop presets, and has no VJ outputs such as Syphon, Spout or NDI",
     ],
     pricing: {
@@ -568,7 +568,7 @@ function cta(page, position, label) {
     // One primary action. The source on the link is how the server-side
     // download count knows which page and which spot sent it.
     const src = `seo-${page.slug}-${position}`;
-    return `<p class="cta"><a class="button" data-install data-track="download_clicked" data-placement="seo-${position}" data-template="${page.template}" data-slug="${page.slug}" href="/download?src=${src}">${escapeHtml(label)}</a><span>Free, no account, macOS 14.2+ on Apple silicon.</span></p>`;
+    return `<p class="cta"><a class="button" data-install data-track="download_clicked" data-placement="seo-${position}" data-template="${page.template}" data-slug="${page.slug}" href="/download?src=${src}">${escapeHtml(label)}</a><span>Free, no account, macOS 14.2+ (Apple silicon or Intel).</span></p>`;
 }
 
 function entryHtml(h, entry, n) {
@@ -1027,7 +1027,7 @@ const HUB_FAQ = [
     },
     {
         q: "Is Vibresia free?",
-        a: "Yes. Every feature is free, with no account and no trial, and the code is open source under the MIT licence. It needs macOS 14.2 or later on Apple silicon.",
+        a: "Yes. Every feature is free, with no account and no trial, and the code is open source under the MIT licence. It needs macOS 14.2 or later (Apple silicon or Intel).",
     },
 ];
 

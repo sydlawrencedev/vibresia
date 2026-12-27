@@ -13,7 +13,7 @@ visuals for whatever your Mac is playing.**
 ## 2. What it is worth
 
 - **What it costs them.** Nothing in money (free, no trial, no ads, no account). In time: a
-  download and one permission prompt, and the app needs macOS 14.2 or later on Apple silicon.
+  download and one permission prompt, and the app needs macOS 14.2 or later (Apple silicon or Intel).
   Source: `content/product-truth.md`, `site/install.md`.
 - **What it is worth to them.** The alternative is a paid tool, or nothing. TouchDesigner Pro is
   US$2,200 according to `docs/competitors.md`, which is a different job (a node-based
@@ -28,7 +28,7 @@ whatever is playing.
 
 | It goes up because | It goes down because |
 |---|---|
-| Nothing to install into a music app and nothing to build | Mac only, Apple silicon, macOS 14.2 or later |
+| Nothing to install into a music app and nothing to build | Mac (Apple silicon or Intel, macOS 14.2 or later) |
 | Free, open source, no account | The Windows version is a community beta without every Mac feature |
 | Works with Spotify, Apple Music, a browser or a film | Not a VJ tool: no outputs, timeline or mapping |
 
@@ -42,7 +42,7 @@ features.
 | Does it work with my music app? | It listens to system audio from any app (`content/product-truth.md`) |
 | Is it safe to install? | Signed with a Developer ID certificate and notarised by Apple (`site/install.md`). Open source under MIT |
 | What does it send about me? | Audio is analysed on the Mac and never uploaded. Anonymous usage statistics are on by default and can be switched off in the About panel (`content/product-truth.md`) |
-| Is it for me? | If you are on Intel, Linux or mobile, no. The page should say so early |
+| Is it for me? | If you are on Linux or mobile, no. The page should say so early |
 
 ## 5. Bonuses
 
@@ -64,7 +64,7 @@ None. Nothing is scarce and nothing expires, so no urgency is written. A countdo
 ## 8. Where the offer meets the rest
 
 The home page, `/download`, the install page, the README and every comparison page must say the
-same three things: it is free, it is Mac (macOS 14.2 and later, Apple silicon), and audio stays
+same three things: it is free, it is Mac (macOS 14.2 and later, Apple silicon or Intel), and audio stays
 on the Mac. The conversion routines check the pages against this document and against
 `content/product-truth.md`.
 

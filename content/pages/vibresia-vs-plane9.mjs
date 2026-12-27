@@ -29,7 +29,7 @@ export default (h) => ({
         { label: "Licence", value: (h, s) => us(s) ? `Open source (${h.rec(s).licence.name})` : "Free download" },
     ],
     verdict: {
-        pickUs: "you're on a Mac with Apple silicon and want free visuals for Spotify, Apple Music, a browser or a film, and you'd like to write new scenes as code or by describing them to an AI assistant.",
+        pickUs: "you're on a Mac running macOS 14.2 or later and want free visuals for Spotify, Apple Music, a browser or a film, and you'd like to write new scenes as code or by describing them to an AI assistant.",
         pickThem: "you're on Windows and want a free 3D visualiser or screensaver with hundreds of scenes, or you want to watch in an Oculus Rift or HTC Vive. Vibresia has no VR mode, and its Windows build is a beta by Llew Roberts that plays the same vibescapes.",
     },
     sections: [
@@ -46,7 +46,7 @@ export default (h) => ({
         },
         {
             h2: "Where Plane9 is the better choice",
-            html: `<p>On a Windows PC, use Plane9: Vibresia's Windows build is a beta that plays the same vibescapes, and its Mac app needs ${h.rec("vibresia").requirements}, so it won't run on an Intel Mac either. Plane9 also works as a screensaver and in Oculus Rift and HTC Vive headsets, and Vibresia does neither.</p>
+            html: `<p>On a Windows PC, use Plane9: Vibresia's Windows build is a beta that plays the same vibescapes without every Mac feature yet, and its Mac app needs ${h.rec("vibresia").requirements}. Plane9 also works as a screensaver and in Oculus Rift and HTC Vive headsets, and Vibresia does neither.</p>
     <p>If you're looking at other visualisers for the Mac too, <a href="/blog/best-music-visualizer-for-mac-2026">the best music visualizers for Mac</a> lists seven of them, with prices.</p>`,
         },
     ],
@@ -65,7 +65,7 @@ export default (h) => ({
         },
         {
             q: "Does Vibresia work on an Intel Mac?",
-            a: "No. It needs macOS 14.2 or later on Apple silicon.",
+            a: "Yes. Vibresia ships as a universal build for Apple silicon and Intel Macs running macOS 14.2 or later.",
         },
     ],
     related: [

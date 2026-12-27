@@ -11,9 +11,11 @@ COFFEE="https://buy.stripe.com/7sY3cuekN6z66L1c0cbEA01"
 if [ "$(uname -s)" != "Darwin" ]; then
     echo "Vibresia is a macOS app." >&2; exit 1
 fi
-if [ "$(uname -m)" != "arm64" ]; then
-    echo "Vibresia currently needs an Apple silicon Mac." >&2; exit 1
-fi
+arch="$(uname -m)"
+case "$arch" in
+    arm64|x86_64) ;;
+    *) echo "Vibresia runs on Apple silicon and Intel Macs (unsupported architecture: $arch)." >&2; exit 1 ;;
+esac
 ver="$(sw_vers -productVersion)"
 major="${ver%%.*}"; rest="${ver#*.}"; minor="${rest%%*.}"
 if [ "$major" -lt 14 ] || { [ "$major" -eq 14 ] && [ "${minor:-0}" -lt 2 ]; }; then
@@ -30,6 +32,17 @@ echo "Downloading Vibresia…"
 # success, which is worse than stopping and saying so.
 curl -fsSL "$URL" -o "$tmp/Vibresia.zip"
 ditto -x -k "$tmp/Vibresia.zip" "$tmp"
+if command -v lipo >/dev/null 2>&1; then
+    bin_archs="$(lipo -archs "$tmp/Vibresia.app/Contents/MacOS/Vibresia" 2>/dev/null || true)"
+    case " $bin_archs " in
+        *" $arch "*) ;;
+        *)
+            echo "The latest published release does not include a $arch binary yet (found: ${bin_archs:-unknown})." >&2
+            echo "Wait for the next universal release, or build from source: https://github.com/$REPO/blob/main/CONTRIBUTING.md" >&2
+            exit 1
+            ;;
+    esac
+fi
 
 # Where the app goes. The bundle id hasn't changed, so this replaces the
 # old AudioVane in place rather than sitting beside it.

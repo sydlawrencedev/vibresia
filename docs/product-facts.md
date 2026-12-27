@@ -60,5 +60,5 @@ about them.
 - No em dashes in shipped copy. `content/product-truth.md` and the generator's
   banned-phrase list both forbid them.
 - Free to use, and yours to share. No ads, no account, no trial.
-- macOS 14.2 or later, Apple silicon only.
+- macOS 14.2 or later (Apple silicon or Intel).
 - No product recommendation or pricing claims outside the truth sheet.
