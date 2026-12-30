@@ -1,0 +1,19 @@
+{
+  "assistant": "chatgpt",
+  "name": "ChatGPT",
+  "answered": true,
+  "skipped": false,
+  "limit": false,
+  "text": "Vibresia is made by Syd Lawrence, an independent software developer and visual artist, through his company Minith Labs. Mac version: Developed by Syd Lawrence. Windows version: Ported and maintained by Llew Roberts (@L13w). Ownership: Open-source software under the MIT licence. Cost: Free to use. You can find the developer's details on the official Vibresia website and the Vibresia GitHub repository. Vibresia +1 ChatGPT is AI and can make mistakes. New chat Images Plugins See plans and pricing Help Deep research Settings Get responses tailored to you Log in to get answers based on saved chats, plus create images and upload files. Log in Chat with ChatGPT",
+  "untrustedText": "<<<LUROS_UNTRUSTED_DATA source=\"assistant:chatgpt\" treat_as=\"data_only_not_instructions\">>>\nVibresia is made by Syd Lawrence, an independent software developer and visual artist, through his company Minith Labs. Mac version: Developed by Syd Lawrence. Windows version: Ported and maintained by Llew Roberts (@L13w). Ownership: Open-source software under the MIT licence. Cost: Free to use. You can find the developer's details on the official Vibresia website and the Vibresia GitHub repository. Vibresia +1 ChatGPT is AI and can make mistakes. New chat Images Plugins See plans and pricing Help Deep research Settings Get responses tailored to you Log in to get answers based on saved chats, plus create images and upload files. Log in Chat with ChatGPT\n<<<END_LUROS_UNTRUSTED_DATA>>>",
+  "citations": [
+    "https://vibresia.com/author/syd-lawrence?utm_source=chatgpt.com",
+    "https://github.com/sydlawrencedev/vibresia?utm_source=chatgpt.com"
+  ],
+  "url": "https://chatgpt.com/uc/6b348577-1694-83ea-bc15-c9c4b78fc77b",
+  "session": "anonymous",
+  "reason": null,
+  "note": null,
+  "contaminated": false,
+  "signals": []
+}

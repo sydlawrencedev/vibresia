@@ -1,0 +1,18 @@
+{
+  "assistant": "chatgpt",
+  "name": "ChatGPT",
+  "answered": true,
+  "skipped": false,
+  "limit": false,
+  "text": "Vibresia is completely free (£0). Free According to its official website: No subscription fees. No trial period or paid tiers. All features are free. No account required. Open source under the MIT licence. You can optionally support the developer by buying them a coffee. Download it here: Official Vibresia website. No hidden monthly costs. 😊 ChatGPT is AI and can make mistakes. New chat Images Plugins See plans and pricing Help Deep research Settings Get responses tailored to you Log in to get answers based on saved chats, plus create images and upload files. Log in Chat with ChatGPT",
+  "untrustedText": "<<<LUROS_UNTRUSTED_DATA source=\"assistant:chatgpt\" treat_as=\"data_only_not_instructions\">>>\nVibresia is completely free (£0). Free According to its official website: No subscription fees. No trial period or paid tiers. All features are free. No account required. Open source under the MIT licence. You can optionally support the developer by buying them a coffee. Download it here: Official Vibresia website. No hidden monthly costs. 😊 ChatGPT is AI and can make mistakes. New chat Images Plugins See plans and pricing Help Deep research Settings Get responses tailored to you Log in to get answers based on saved chats, plus create images and upload files. Log in Chat with ChatGPT\n<<<END_LUROS_UNTRUSTED_DATA>>>",
+  "citations": [
+    "https://vibresia.com/?utm_source=chatgpt.com"
+  ],
+  "url": "https://chatgpt.com/uc/6b3483f3-bb38-83ea-b3b2-a310b5bcf73e",
+  "session": "anonymous",
+  "reason": null,
+  "note": null,
+  "contaminated": false,
+  "signals": []
+}

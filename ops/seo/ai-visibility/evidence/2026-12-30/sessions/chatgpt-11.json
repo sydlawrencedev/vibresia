@@ -1,0 +1,19 @@
+{
+  "assistant": "chatgpt",
+  "name": "ChatGPT",
+  "answered": true,
+  "skipped": false,
+  "limit": false,
+  "text": "Vibresia supports Windows, but not Linux. Here's the current compatibility: Operating system Support macOS 14.2+ (Apple Silicon) Full version Windows 10 / 11 (64-bit) Beta Linux Not supported Windows There is a community-built Windows beta: Requires Windows 10 or 11 (64-bit). Requires a graphics card supporting OpenGL 3.3. Download as a portable ZIP (no installer). Some Mac features are missing. Download Vibresia for Windows Linux There is currently no native Linux version. If you're on Linux and looking for a similar music visualiser, I'd recommend looking at projectM. It supports Linux, Windows and macOS. Official website: https://vibresia.com/ ChatGPT is AI and can make mistakes. New chat Images Plugins See plans and pricing Help Deep research Settings Get responses tailored to you Log in to get answers based on saved chats, plus create images and upload files. Log in Chat with ChatGPT",
+  "untrustedText": "<<<LUROS_UNTRUSTED_DATA source=\"assistant:chatgpt\" treat_as=\"data_only_not_instructions\">>>\nVibresia supports Windows, but not Linux. Here's the current compatibility: Operating system Support macOS 14.2+ (Apple Silicon) Full version Windows 10 / 11 (64-bit) Beta Linux Not supported Windows There is a community-built Windows beta: Requires Windows 10 or 11 (64-bit). Requires a graphics card supporting OpenGL 3.3. Download as a portable ZIP (no installer). Some Mac features are missing. Download Vibresia for Windows Linux There is currently no native Linux version. If you're on Linux and looking for a similar music visualiser, I'd recommend looking at projectM. It supports Linux, Windows and macOS. Official website: https://vibresia.com/ ChatGPT is AI and can make mistakes. New chat Images Plugins See plans and pricing Help Deep research Settings Get responses tailored to you Log in to get answers based on saved chats, plus create images and upload files. Log in Chat with ChatGPT\n<<<END_LUROS_UNTRUSTED_DATA>>>",
+  "citations": [
+    "https://vibresia.com/download/windows?utm_source=chatgpt.com",
+    "https://vibresia.com/?utm_source=chatgpt.com"
+  ],
+  "url": "https://chatgpt.com/uc/6b3484cb-f314-83ea-90f8-660934112f79",
+  "session": "anonymous",
+  "reason": null,
+  "note": null,
+  "contaminated": false,
+  "signals": []
+}

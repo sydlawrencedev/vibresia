@@ -1,0 +1,18 @@
+{
+  "assistant": "gemini",
+  "name": "Gemini",
+  "answered": true,
+  "skipped": false,
+  "limit": false,
+  "text": "Gemini said Windows: Yes, Vibresia has a community-built Windows beta available for 64-bit Windows 10 and 11. It runs as a portable app (requiring a graphics card that supports OpenGL 3.3), though it does not yet include every feature found in the primary macOS version. Linux: No, there is currently no Linux version or support for Vibresia. vibresia.com + 1 Sign in to connect to Google apps, create images, and more Sign in Gemini isn’t human. It can make mistakes, including about people, so double-check it. Your privacy & Gemini Opens in a new window Sign in Searching the web",
+  "untrustedText": "<<<LUROS_UNTRUSTED_DATA source=\"assistant:gemini\" treat_as=\"data_only_not_instructions\">>>\nGemini said Windows: Yes, Vibresia has a community-built Windows beta available for 64-bit Windows 10 and 11. It runs as a portable app (requiring a graphics card that supports OpenGL 3.3), though it does not yet include every feature found in the primary macOS version. Linux: No, there is currently no Linux version or support for Vibresia. vibresia.com + 1 Sign in to connect to Google apps, create images, and more Sign in Gemini isn’t human. It can make mistakes, including about people, so double-check it. Your privacy & Gemini Opens in a new window Sign in Searching the web\n<<<END_LUROS_UNTRUSTED_DATA>>>",
+  "citations": [
+    "https://www.google.co.uk/intl/en/about/products"
+  ],
+  "url": "https://gemini.google.com/app/3921d5683f135da8",
+  "session": "anonymous",
+  "reason": null,
+  "note": null,
+  "contaminated": false,
+  "signals": []
+}

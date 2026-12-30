@@ -1,0 +1,18 @@
+{
+  "assistant": "gemini",
+  "name": "Gemini",
+  "answered": true,
+  "skipped": false,
+  "limit": false,
+  "text": "Gemini said Yes, Vibresia is designed with privacy in mind. vibresia.com Audio is not uploaded: Your audio data is analyzed locally on your device (in-memory) to drive the visualizer. It is never recorded, saved, or uploaded to any external server. vibresia.com + 1 No tracking/accounts: The app does not require an account or login to use. Audio capture: It uses system-audio capture (or an optional microphone input if you choose) strictly to react to the music in real time, without storing the audio stream. vibresia.com Sign in to connect to Google apps, create images, and more Sign in Gemini isn’t human. It can make mistakes, including about people, so double-check it. Your privacy & Gemini Opens in a new window Sign in Searching the web",
+  "untrustedText": "<<<LUROS_UNTRUSTED_DATA source=\"assistant:gemini\" treat_as=\"data_only_not_instructions\">>>\nGemini said Yes, Vibresia is designed with privacy in mind. vibresia.com Audio is not uploaded: Your audio data is analyzed locally on your device (in-memory) to drive the visualizer. It is never recorded, saved, or uploaded to any external server. vibresia.com + 1 No tracking/accounts: The app does not require an account or login to use. Audio capture: It uses system-audio capture (or an optional microphone input if you choose) strictly to react to the music in real time, without storing the audio stream. vibresia.com Sign in to connect to Google apps, create images, and more Sign in Gemini isn’t human. It can make mistakes, including about people, so double-check it. Your privacy & Gemini Opens in a new window Sign in Searching the web\n<<<END_LUROS_UNTRUSTED_DATA>>>",
+  "citations": [
+    "https://www.google.co.uk/intl/en/about/products"
+  ],
+  "url": "https://gemini.google.com/app/187a8e874e67fe28",
+  "session": "anonymous",
+  "reason": null,
+  "note": null,
+  "contaminated": false,
+  "signals": []
+}

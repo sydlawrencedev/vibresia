@@ -1,0 +1,18 @@
+{
+  "assistant": "chatgpt",
+  "name": "ChatGPT",
+  "answered": true,
+  "skipped": false,
+  "limit": false,
+  "text": "No. Vibresia does not require an account or subscription. According to its official website: Free to use: All features are free. No account: No registration or sign-up required. No subscription: No monthly or annual payments. No free trial expiry: It's free to keep using. No adverts: The app is ad-free. It's free software, and the source code is open source under the MIT licence. Vibresia +1 Official website: Vibresia – Download and information. So you can use Vibresia without creating an account or entering payment details. ChatGPT is AI and can make mistakes. New chat Images Plugins See plans and pricing Help Deep research Settings Get responses tailored to you Log in to get answers based on saved chats, plus create images and upload files. Log in Chat with ChatGPT",
+  "untrustedText": "<<<LUROS_UNTRUSTED_DATA source=\"assistant:chatgpt\" treat_as=\"data_only_not_instructions\">>>\nNo. Vibresia does not require an account or subscription. According to its official website: Free to use: All features are free. No account: No registration or sign-up required. No subscription: No monthly or annual payments. No free trial expiry: It's free to keep using. No adverts: The app is ad-free. It's free software, and the source code is open source under the MIT licence. Vibresia +1 Official website: Vibresia – Download and information. So you can use Vibresia without creating an account or entering payment details. ChatGPT is AI and can make mistakes. New chat Images Plugins See plans and pricing Help Deep research Settings Get responses tailored to you Log in to get answers based on saved chats, plus create images and upload files. Log in Chat with ChatGPT\n<<<END_LUROS_UNTRUSTED_DATA>>>",
+  "citations": [
+    "https://vibresia.com/?utm_source=chatgpt.com"
+  ],
+  "url": "https://chatgpt.com/uc/6b348538-99a4-83ea-bf93-89a821b098c3",
+  "session": "anonymous",
+  "reason": null,
+  "note": null,
+  "contaminated": false,
+  "signals": []
+}

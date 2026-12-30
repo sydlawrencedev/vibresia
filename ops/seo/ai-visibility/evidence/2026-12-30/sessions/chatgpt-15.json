@@ -1,0 +1,19 @@
+{
+  "assistant": "chatgpt",
+  "name": "ChatGPT",
+  "answered": true,
+  "skipped": false,
+  "limit": false,
+  "text": "As of 30 December 2026, the latest version information I could verify for Vibresia is: MCP server: Version 1.1.0 (latest listed release). Mac application: Uses date-based build numbers rather than conventional version numbering. Windows: Community-built beta version. The official website distributes the latest Mac build and provides automatic in-app updates. Official Vibresia website and downloads Vibresia version information Note: I couldn't independently confirm the latest Mac application's exact build number. ChatGPT is AI and can make mistakes. New chat Images Plugins See plans and pricing Help Deep research Settings Get responses tailored to you Log in to get answers based on saved chats, plus create images and upload files. Log in Chat with ChatGPT",
+  "untrustedText": "<<<LUROS_UNTRUSTED_DATA source=\"assistant:chatgpt\" treat_as=\"data_only_not_instructions\">>>\nAs of 30 December 2026, the latest version information I could verify for Vibresia is: MCP server: Version 1.1.0 (latest listed release). Mac application: Uses date-based build numbers rather than conventional version numbering. Windows: Community-built beta version. The official website distributes the latest Mac build and provides automatic in-app updates. Official Vibresia website and downloads Vibresia version information Note: I couldn't independently confirm the latest Mac application's exact build number. ChatGPT is AI and can make mistakes. New chat Images Plugins See plans and pricing Help Deep research Settings Get responses tailored to you Log in to get answers based on saved chats, plus create images and upload files. Log in Chat with ChatGPT\n<<<END_LUROS_UNTRUSTED_DATA>>>",
+  "citations": [
+    "https://vibresia.com/?utm_source=chatgpt.com",
+    "https://lightnow.ai/servers/com.vibresia/music-visualizer?utm_source=chatgpt.com"
+  ],
+  "url": "https://chatgpt.com/uc/6b348557-85a8-83ea-b5ca-a65be3266a88",
+  "session": "anonymous",
+  "reason": null,
+  "note": null,
+  "contaminated": false,
+  "signals": []
+}

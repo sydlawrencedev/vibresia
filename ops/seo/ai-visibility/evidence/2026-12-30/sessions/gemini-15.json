@@ -1,0 +1,19 @@
+{
+  "assistant": "gemini",
+  "name": "Gemini",
+  "answered": true,
+  "skipped": false,
+  "limit": false,
+  "text": "Gemini said Vibresia (the music visualizer app for macOS and Windows) uses a date-based versioning format (MAJOR.MINOR.PATCH), where the major version counts the years since 2026, the minor represents the month, and the patch reflects the day of the month along with the daily build number. GitHub Recent builds for the macOS version include versions around v0.11.302. Because updates are pushed continuously, you can check for and install the absolute newest version directly from within the app or view the latest releases on the Vibresia GitHub Repository. GitHub + 1 Sign in to connect to Google apps, create images, and more Sign in Gemini isn’t human. It can make mistakes, including about people, so double-check it. Your privacy & Gemini Opens in a new window Sign in Searching the web",
+  "untrustedText": "<<<LUROS_UNTRUSTED_DATA source=\"assistant:gemini\" treat_as=\"data_only_not_instructions\">>>\nGemini said Vibresia (the music visualizer app for macOS and Windows) uses a date-based versioning format (MAJOR.MINOR.PATCH), where the major version counts the years since 2026, the minor represents the month, and the patch reflects the day of the month along with the daily build number. GitHub Recent builds for the macOS version include versions around v0.11.302. Because updates are pushed continuously, you can check for and install the absolute newest version directly from within the app or view the latest releases on the Vibresia GitHub Repository. GitHub + 1 Sign in to connect to Google apps, create images, and more Sign in Gemini isn’t human. It can make mistakes, including about people, so double-check it. Your privacy & Gemini Opens in a new window Sign in Searching the web\n<<<END_LUROS_UNTRUSTED_DATA>>>",
+  "citations": [
+    "https://www.google.co.uk/intl/en/about/products",
+    "https://github.com/sydlawrencedev/vibresia"
+  ],
+  "url": "https://gemini.google.com/app/9aff2fc0479b141c",
+  "session": "anonymous",
+  "reason": null,
+  "note": null,
+  "contaminated": false,
+  "signals": []
+}
