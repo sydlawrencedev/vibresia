@@ -1,0 +1,23 @@
+- id: llew-001
+  fact: "Llew Roberts, GitHub handle @L13w, built Vibresia's Windows port. The port lives in VisualiserWindows/ inside the Vibresia repository, is MIT licensed like the original, and is published from this repository's own Windows workflow rather than from a personal machine."
+  category: relationship
+  timestamp: "2026-11-17"
+  source: "2026-11-17"
+  status: active
+  superseded_by: null
+  related_entities:
+    - projects/windows-download-site
+  last_accessed: "2026-11-17"
+  access_count: 1
+
+- id: llew-002
+  fact: "The site's copy credits Llew Roberts by name with the handle @L13w and a link to https://github.com/L13w, in the homepage's install section and in its shareware section. The credit is visible on the page, not only in the metadata."
+  category: milestone
+  timestamp: "2026-11-17"
+  source: "2026-11-17"
+  status: active
+  superseded_by: null
+  related_entities:
+    - projects/windows-download-site
+  last_accessed: "2026-11-17"
+  access_count: 1

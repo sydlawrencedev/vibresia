@@ -1,0 +1,28 @@
+{
+  "run_id": "2d2dc9c1-5684-4903-8dc8-6c92b8458a07",
+  "capability": "luros-search",
+  "job_id": "routine:fact-routing",
+  "started_at": "2026-12-26T03:37:05.861Z",
+  "status": "blocked",
+  "optimisation": {
+    "strategy_id": null,
+    "capacity_mode": null
+  },
+  "error": "SkillsVault could not read references/onboarding.json: The SkillsVault sign-in is missing or has expired (~/.skillsvault/oauth.json is missing and SKILLSVAULT_TOKEN is not set). For interactive use, run `npx -y @skillsvault-dev/cli login` once. For scheduled or unattended routines, create a skills-only access token at https://skillsvault.dev/app/organisation#tokens and set SKILLSVAULT_TOKEN in this environment.\n",
+  "completed_at": "2026-12-26T03:37:09.040Z",
+  "analytics": {
+    "recorded": true,
+    "telemetry": {
+      "sent": false,
+      "reason": "unconfigured"
+    },
+    "file": "docs/analytics/runs/2026-12.jsonl",
+    "asset_ids": [],
+    "gaps": 7,
+    "dashboard": [
+      "governance/measurements.json",
+      "governance/costs.json"
+    ],
+    "guarantees": 1
+  }
+}

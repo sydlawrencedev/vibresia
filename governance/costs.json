@@ -5,11 +5,11 @@
   "partial_total": null,
   "currency": "USD",
   "by_agent": [],
-  "runs": 3,
+  "runs": 30,
   "priced_runs": 0,
-  "unpriced_runs": 3,
+  "unpriced_runs": 30,
   "tokens": null,
-  "tokens_known_runs": 0,
-  "note": "3 of 3 runs this month could not be priced, because the client reported no token counts or the model has no price. They are not counted as free.",
-  "generated_at": "2026-12-16T08:39:13.112Z"
+  "tokens_known_runs": 16,
+  "note": "30 of 30 runs this month could not be priced, because the client reported no token counts or the model has no price. They are not counted as free.",
+  "generated_at": "2026-12-31T02:35:15.993Z"
 }

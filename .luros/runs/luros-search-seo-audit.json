@@ -1,15 +1,15 @@
 {
-  "run_id": "38f32fb7-5c60-4cd0-ac3c-9d5436dbcf02",
+  "run_id": "a92bc91e-dc3d-4916-95e0-81cbc769c90f",
   "capability": "luros-search",
   "job_id": "routine:seo-audit",
-  "started_at": "2026-12-16T08:37:52.984Z",
+  "started_at": "2026-12-28T03:29:05.379Z",
   "status": "blocked",
   "optimisation": {
     "strategy_id": null,
     "capacity_mode": null
   },
   "governance": {
-    "run_id": "38f32fb7-5c60-4cd0-ac3c-9d5436dbcf02",
+    "run_id": "a92bc91e-dc3d-4916-95e0-81cbc769c90f",
     "event": "run.allowed",
     "code": "allowed",
     "policy_hash": "e7808c361b5a29c74f1a9374a61d1fd4964f522c04c9cc8be2acfc2d6fd4be03",
@@ -38,12 +38,12 @@
   ],
   "client": "claude",
   "agent": null,
-  "exit_code": 0,
+  "exit_code": 1,
   "boundary": {
     "checked": true,
-    "ok": false,
-    "tool_calls_read": 14,
-    "files_changed": 2,
+    "ok": true,
+    "tool_calls_read": 0,
+    "files_changed": 0,
     "files_scanned": "complete",
     "output_roots": [
       "docs/seo-audit",
@@ -57,32 +57,10 @@
       "agents/content-brand/work",
       "agents/content-brand/memory",
       "agents/content-brand/NOTES.md"
-    ],
-    "violations": [
-      {
-        "rule": "host_not_allowlisted",
-        "tool": "Bash",
-        "detail": "a command reached www.google.com, which is not an allowed host"
-      },
-      {
-        "rule": "host_not_allowlisted",
-        "tool": "Bash",
-        "detail": "a command reached www.google.com, which is not an allowed host"
-      },
-      {
-        "rule": "outside_allowed_roots",
-        "tool": "filesystem",
-        "detail": "campaigns/download-vibresia/brief.md was changed and is outside the routine's declared outputs"
-      }
     ]
   },
-  "blockers": [
-    "host_not_allowlisted: a command reached www.google.com, which is not an allowed host",
-    "host_not_allowlisted: a command reached www.google.com, which is not an allowed host",
-    "outside_allowed_roots: campaigns/download-vibresia/brief.md was changed and is outside the routine's declared outputs"
-  ],
-  "error": "Runner boundary violated: host_not_allowlisted: a command reached www.google.com, which is not an allowed host; host_not_allowlisted: a command reached www.google.com, which is not an allowed host; outside_allowed_roots: campaigns/download-vibresia/brief.md was changed and is outside the routine's declared outputs",
-  "completed_at": "2026-12-16T08:39:13.110Z",
+  "error": "claude routine failed: Failed to authenticate: this login reached its time limit and cannot be renewed. Run `claude auth login` to sign in again, or use `claude setup-token` and set CLAUDE_CODE_OAUTH_TOKEN for unattended jobs",
+  "completed_at": "2026-12-28T03:29:14.624Z",
   "analytics": {
     "recorded": true,
     "telemetry": {

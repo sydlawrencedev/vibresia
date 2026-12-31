@@ -1,0 +1,274 @@
+{
+  "version": 1,
+  "description": "One task in the kit's cycle. The prose contract is agents/_shared/CYCLE.md; this is the machine-readable half of it.",
+  "properties": {
+    "id": {
+      "type": "string",
+      "required": true,
+      "description": "The task's stable identifier. A retry keeps the same id and adds an attempt."
+    },
+    "title": {
+      "type": "string",
+      "required": true,
+      "description": "One line naming the work."
+    },
+    "routine": {
+      "type": "string",
+      "required": true,
+      "description": "The routine that raised the task, by its manifest part name."
+    },
+    "owner": {
+      "type": "string",
+      "required": true,
+      "description": "The one agent that owns the task. A task with two owners has no owner."
+    },
+    "status": {
+      "type": "string",
+      "required": true,
+      "enum": [
+        "open",
+        "in_progress",
+        "blocked",
+        "in_review",
+        "done",
+        "failed",
+        "dropped"
+      ],
+      "description": "The task's state. An agent moves its own work to in_review, never to done; a different agent closes it."
+    },
+    "step": {
+      "type": "string",
+      "required": true,
+      "enum": [
+        "observe",
+        "decide",
+        "execute",
+        "verify",
+        "learn"
+      ],
+      "description": "Which step of the cycle the task is at."
+    },
+    "autonomy": {
+      "type": "string",
+      "required": true,
+      "enum": [
+        "observe",
+        "draft",
+        "act-with-review",
+        "act"
+      ],
+      "description": "How far the task may act alone. It comes from the routine's own autonomy field, and above observe it needs an approval."
+    },
+    "source": {
+      "type": "string",
+      "required": true,
+      "description": "Where the task came from: the routine, the report path, the feed, the issue."
+    },
+    "campaign": {
+      "type": "string",
+      "required": false,
+      "default": "",
+      "description": "The campaign this task belongs to, as the slug in campaigns/<slug>/. A project keeps its own task record in agents/<owner>/work/ and points at it from the campaign's tasks.jsonl, so this field groups a task rather than holding it."
+    },
+    "created": {
+      "type": "string",
+      "required": true,
+      "description": "When the task was raised, in ISO 8601."
+    },
+    "updated": {
+      "type": "string",
+      "required": true,
+      "description": "When the task last changed, in ISO 8601."
+    },
+    "evidence": {
+      "type": "array",
+      "required": false,
+      "default": [],
+      "items": "string",
+      "description": "What the finding was traced to. A finding with no evidence is not a finding."
+    },
+    "depends_on": {
+      "type": "array",
+      "required": false,
+      "default": [],
+      "items": "string",
+      "description": "The ids of the tasks this one waits for."
+    },
+    "action": {
+      "type": "object",
+      "required": false,
+      "description": "The action the task applies, and what happened to it.",
+      "additionalProperties": false,
+      "properties": {
+        "type": {
+          "type": "string",
+          "required": true,
+          "enum": [
+            "file-issue",
+            "merge",
+            "write-file",
+            "deploy",
+            "notify",
+            "record"
+          ]
+        },
+        "target": {
+          "type": "string",
+          "required": true,
+          "description": "What the action is applied to: the repository and title, the branch, the path, the host and version, the channel."
+        },
+        "idempotency_key": {
+          "type": "string",
+          "required": true,
+          "description": "sha256 of the task id, the action type and the target. It is written before the action is applied."
+        },
+        "state": {
+          "type": "string",
+          "required": true,
+          "enum": [
+            "pending",
+            "applied",
+            "failed",
+            "unknown"
+          ],
+          "description": "unknown means a previous attempt started the action and did not finish recording it. A retry must not apply it again."
+        },
+        "applied_at": {
+          "type": "string",
+          "required": false,
+          "default": ""
+        },
+        "applied_by": {
+          "type": "string",
+          "required": false,
+          "default": ""
+        },
+        "result": {
+          "type": "string",
+          "required": false,
+          "default": "",
+          "description": "What the action did, or why it did not happen."
+        }
+      }
+    },
+    "approval": {
+      "type": "object",
+      "required": false,
+      "description": "The approval request, and the decision on it. A request with no decision is still waiting.",
+      "additionalProperties": false,
+      "properties": {
+        "required": {
+          "type": "boolean",
+          "required": true
+        },
+        "requested_at": {
+          "type": "string",
+          "required": false,
+          "default": ""
+        },
+        "requested_by": {
+          "type": "string",
+          "required": false,
+          "default": ""
+        },
+        "decided_at": {
+          "type": "string",
+          "required": false,
+          "default": ""
+        },
+        "decided_by": {
+          "type": "string",
+          "required": false,
+          "default": ""
+        },
+        "decision": {
+          "type": "string",
+          "required": false,
+          "default": "",
+          "enum": [
+            "",
+            "approved",
+            "denied",
+            "expired"
+          ]
+        },
+        "note": {
+          "type": "string",
+          "required": false,
+          "default": ""
+        }
+      }
+    },
+    "attempts": {
+      "type": "array",
+      "required": false,
+      "default": [],
+      "description": "Every run that touched the task. A retry adds to this list and keeps the same id.",
+      "items": {
+        "type": "object",
+        "required": false,
+        "additionalProperties": false,
+        "properties": {
+          "at": {
+            "type": "string",
+            "required": true
+          },
+          "outcome": {
+            "type": "string",
+            "required": true,
+            "enum": [
+              "ok",
+              "failed",
+              "skipped"
+            ],
+            "description": "skipped means the action had already been applied, so it was not applied again."
+          },
+          "note": {
+            "type": "string",
+            "required": false,
+            "default": ""
+          }
+        }
+      }
+    },
+    "handoff": {
+      "type": "object",
+      "required": false,
+      "description": "Who passed the task on, to whom, and when. The owner changes only when the new owner accepts it.",
+      "additionalProperties": false,
+      "properties": {
+        "from": {
+          "type": "string",
+          "required": true
+        },
+        "to": {
+          "type": "string",
+          "required": true
+        },
+        "at": {
+          "type": "string",
+          "required": true
+        },
+        "note": {
+          "type": "string",
+          "required": false,
+          "default": "",
+          "description": "Where the handoff note lives, per agents/_shared/HANDOFF.md."
+        }
+      }
+    },
+    "result": {
+      "type": "string",
+      "required": false,
+      "default": "",
+      "description": "What came of the task, in a sentence. A parked finding names what it is waiting for and until when."
+    },
+    "retry_of": {
+      "type": "string",
+      "required": false,
+      "default": "",
+      "description": "The id of the task this one repeats. A retry keeps the original id, so this is set only when the work is deliberately repeated as a new task."
+    }
+  },
+  "additionalProperties": false
+}

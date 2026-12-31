@@ -8,13 +8,13 @@
   "metrics": [
     {
       "label": "Routines completed",
-      "value": 0,
+      "value": 4,
       "unit": "runs",
       "previous": null,
       "source": "the run ledger",
       "window": {
-        "from": "2026-11-16T08:39:13.112Z",
-        "to": "2026-12-16T08:39:13.112Z",
+        "from": "2026-12-01T02:35:15.993Z",
+        "to": "2026-12-31T02:35:15.993Z",
         "days": 30
       },
       "category": "activity",
@@ -22,13 +22,13 @@
     },
     {
       "label": "Deliverables produced",
-      "value": 0,
+      "value": 2,
       "unit": "files",
       "previous": null,
       "source": "the run ledger",
       "window": {
-        "from": "2026-11-16T08:39:13.112Z",
-        "to": "2026-12-16T08:39:13.112Z",
+        "from": "2026-12-01T02:35:15.993Z",
+        "to": "2026-12-31T02:35:15.993Z",
         "days": 30
       },
       "category": "activity",
@@ -41,8 +41,8 @@
       "previous": null,
       "source": "the run ledger",
       "window": {
-        "from": "2026-11-16T08:39:13.112Z",
-        "to": "2026-12-16T08:39:13.112Z",
+        "from": "2026-12-01T02:35:15.993Z",
+        "to": "2026-12-31T02:35:15.993Z",
         "days": 30
       },
       "category": "activity",
@@ -50,13 +50,13 @@
     },
     {
       "label": "Routines that did not finish",
-      "value": 3,
+      "value": 26,
       "unit": "runs",
       "previous": null,
       "source": "the run ledger",
       "window": {
-        "from": "2026-11-16T08:39:13.112Z",
-        "to": "2026-12-16T08:39:13.112Z",
+        "from": "2026-12-01T02:35:15.993Z",
+        "to": "2026-12-31T02:35:15.993Z",
         "days": 30
       },
       "category": "activity",
@@ -64,5 +64,5 @@
     }
   ],
   "gaps": [],
-  "generated_at": "2026-12-16T08:39:13.112Z"
+  "generated_at": "2026-12-31T02:35:15.993Z"
 }

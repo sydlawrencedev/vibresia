@@ -1,0 +1,37 @@
+# Search demand: atomic facts
+
+- id: search-demand-001
+  fact: "The bar for a '5 alternatives to X' post is 20 or more impressions a month for the brand X. As of the 12 November 2026 export (28 days to 10 November 2026) the site's totals are 13 clicks, 375 impressions, 31 distinct queries, and a maximum of 8 impressions on any single query. Every competitor brand is far below the bar, so no '5 alternatives' post is justified."
+  category: status
+  timestamp: "2026-11-12"
+  source: "2026-11-12"
+  status: active
+  superseded_by: null
+  related_entities:
+    - areas/search-demand
+  last_accessed: "2026-11-12"
+  access_count: 1
+
+- id: search-demand-002
+  fact: "The ctr field in the GSC export JSON is a percentage (0-100), not a fraction. This is the single most common unit mistake in this repo and it is stated in the JSON itself."
+  category: status
+  timestamp: "2026-11-12"
+  source: "2026-11-12"
+  status: active
+  superseded_by: null
+  related_entities:
+    - areas/search-demand
+  last_accessed: "2026-11-12"
+  access_count: 1
+
+- id: search-demand-003
+  fact: "The GSC export's ctrPct is a percentage, and the export is regenerated with each run, so the scan file must record the window it read rather than reusing the previous run's figures. The 12 November export moved from 11 clicks and 318 impressions on 11 November to 13 clicks and 375 impressions."
+  category: status
+  timestamp: "2026-11-12"
+  source: "2026-11-12"
+  status: active
+  superseded_by: null
+  related_entities:
+    - areas/search-demand
+  last_accessed: "2026-11-12"
+  access_count: 1

@@ -41,120 +41,120 @@
       "capability": "luros-search",
       "job_id": "routine:seo-audit",
       "phase": "audit",
-      "status": "complete",
+      "status": "blocked",
       "output_path": "docs/seo-audit/seo-audit-2026-12-16.md",
-      "run_time": "2026-12-16T09:00:00.000Z",
-      "blocker": null
+      "run_time": "2026-12-28T03:29:05.379Z",
+      "blocker": "claude routine failed: Failed to authenticate: this login reached its time limit and cannot be renewed. Run `claude auth login` to sign in again, or use `claude setup-token` and set CLAUDE_CODE_OAUTH_TOKEN for unattended jobs"
     },
     {
       "capability": "luros-search",
       "job_id": "routine:seo-audit",
       "phase": "first-run",
-      "status": "complete",
+      "status": "blocked",
       "output_path": "docs/seo-audit/seo-audit-2026-12-16.md",
-      "run_time": "2026-12-16T09:00:00.000Z",
-      "blocker": "Run in the setup session, not by the runner (the unattended Claude runner ended blocked 3 times: allowlist is node scripts/* only)"
+      "run_time": "2026-12-28T03:29:05.379Z",
+      "blocker": "claude routine failed: Failed to authenticate: this login reached its time limit and cannot be renewed. Run `claude auth login` to sign in again, or use `claude setup-token` and set CLAUDE_CODE_OAUTH_TOKEN for unattended jobs"
     },
     {
       "capability": "luros-search",
       "job_id": "routine:seo-audit",
       "phase": "schedule",
-      "status": "awaiting-review",
+      "status": "blocked",
       "output_path": null,
-      "run_time": "2026-12-16T09:00:00.000Z",
-      "blocker": "Daily T3 task 'Vibresia Daily Routines' (weekdays 04:00, enabled, next 2026-12-17T04:00:00Z) is the scheduler, chosen by the owner in place of launchd. Its prompt was updated on 2026-12-16 to read .luros/schedule.json and to run weekend-cron routines on the next weekday. Unverified until its first run after this change",
-      "scheduler_id": "scheduled-task:0d27f169-ccac-4bab-a60f-9001dff73c48",
-      "cadence": "weekly (29 3 * * 1)",
-      "timezone": "machine local (GMT)",
-      "next_run": "2026-12-17T04:00:00.000Z (next daily run; this routine's own cron decides if it is due)"
+      "run_time": "2026-12-28T03:29:05.379Z",
+      "blocker": "claude routine failed: Failed to authenticate: this login reached its time limit and cannot be renewed. Run `claude auth login` to sign in again, or use `claude setup-token` and set CLAUDE_CODE_OAUTH_TOKEN for unattended jobs",
+      "scheduler_id": "dev.luros.routine.users-sydlawrence-minithlabs-visualiser.seo-audit",
+      "cadence": "weekly",
+      "timezone": "Europe/London",
+      "next_run": "2026-12-21T03:29:00.000Z"
     },
     {
       "capability": "luros-search",
       "job_id": "routine:gsc-keyword-harvesting",
       "phase": "first-run",
-      "status": "complete",
+      "status": "blocked",
       "output_path": "docs/harvest/2026-12-16.md",
-      "run_time": "2026-12-16T09:00:00.000Z",
-      "blocker": "Reused: run by the T3 task on 2026-12-16"
+      "run_time": "2026-12-31T02:34:05.486Z",
+      "blocker": "Bash permission refused in this non-interactive runner, so gsc-export.js, gsc-warehouse.mjs and every helper could not run; PostHog connector refused its existing sign-in; the owner must sign in again in the claude.ai connector settings for the warehouse fallback; Helpers missing from the project and needing a shell to install: scripts/seo-budget.mjs, seo-inspection.mjs, seo-signals.mjs, work-queue.mjs, truth-graph.mjs"
     },
     {
       "capability": "luros-search",
       "job_id": "routine:gsc-keyword-harvesting",
       "phase": "schedule",
-      "status": "complete",
+      "status": "blocked",
       "output_path": null,
-      "run_time": "2026-12-16T09:00:00.000Z",
-      "blocker": "Verified: the T3 task ran this routine on 2026-12-16 at about 04:00 and recorded it in docs/analytics/runs/ledger.jsonl",
-      "scheduler_id": "scheduled-task:0d27f169-ccac-4bab-a60f-9001dff73c48",
-      "cadence": "daily (34 2 * * *)",
-      "timezone": "machine local (GMT)",
-      "next_run": "2026-12-17T04:00:00.000Z (next daily run; this routine's own cron decides if it is due)"
+      "run_time": "2026-12-31T02:34:05.486Z",
+      "blocker": "Bash permission refused in this non-interactive runner, so gsc-export.js, gsc-warehouse.mjs and every helper could not run; PostHog connector refused its existing sign-in; the owner must sign in again in the claude.ai connector settings for the warehouse fallback; Helpers missing from the project and needing a shell to install: scripts/seo-budget.mjs, seo-inspection.mjs, seo-signals.mjs, work-queue.mjs, truth-graph.mjs",
+      "scheduler_id": "dev.luros.routine.users-sydlawrence-minithlabs-visualiser.gsc-keyword-harvesting",
+      "cadence": "daily",
+      "timezone": "Europe/London",
+      "next_run": "2026-12-18T02:34:00.000Z"
     },
     {
       "capability": "luros-search",
       "job_id": "routine:internal-linking",
       "phase": "first-run",
-      "status": "complete",
+      "status": "blocked",
       "output_path": "docs/internal-linking/2026-12-16.md; docs/internal-linking/proposals.jsonl",
-      "run_time": "2026-12-16T09:00:00.000Z",
-      "blocker": "4 link proposals await a person (the routine only proposes)"
+      "run_time": "2026-12-28T03:05:00.537Z",
+      "blocker": "stuck_reservation"
     },
     {
       "capability": "luros-search",
       "job_id": "routine:internal-linking",
       "phase": "schedule",
-      "status": "awaiting-review",
+      "status": "blocked",
       "output_path": null,
-      "run_time": "2026-12-16T09:00:00.000Z",
-      "blocker": "Daily T3 task 'Vibresia Daily Routines' (weekdays 04:00, enabled, next 2026-12-17T04:00:00Z) is the scheduler, chosen by the owner in place of launchd. Its prompt was updated on 2026-12-16 to read .luros/schedule.json and to run weekend-cron routines on the next weekday. Unverified until its first run after this change",
-      "scheduler_id": "scheduled-task:0d27f169-ccac-4bab-a60f-9001dff73c48",
-      "cadence": "weekly (5 3 * * 1)",
-      "timezone": "machine local (GMT)",
-      "next_run": "2026-12-17T04:00:00.000Z (next daily run; this routine's own cron decides if it is due)"
+      "run_time": "2026-12-28T03:05:00.537Z",
+      "blocker": "stuck_reservation",
+      "scheduler_id": "dev.luros.routine.users-sydlawrence-minithlabs-visualiser.internal-linking",
+      "cadence": "weekly",
+      "timezone": "Europe/London",
+      "next_run": "2026-12-21T03:05:00.000Z"
     },
     {
       "capability": "luros-search",
       "job_id": "routine:ai-visibility-check",
       "phase": "first-run",
-      "status": "awaiting-review",
+      "status": "blocked",
       "output_path": "ops/seo/ai-visibility/2026-12-16.md",
-      "run_time": "2026-12-16T09:00:00.000Z",
-      "blocker": "Partial: ChatGPT and Gemini asked; Perplexity needs `node scripts/assistant-browser.mjs --sign-in` (a person signs in once) and the Claude check refused to ask. Gemini citations not readable by the helper"
+      "run_time": "2026-12-29T03:48:05.148Z",
+      "blocker": "SkillsVault could not read references/onboarding.json: The SkillsVault sign-in is missing or has expired (~/.skillsvault/oauth.json is missing and SKILLSVAULT_TOKEN is not set). For interactive use, run `npx -y @skillsvault-dev/cli login` once. For scheduled or unattended routines, create a skills-only access token at https://skillsvault.dev/app/organisation#tokens and set SKILLSVAULT_TOKEN in this environment.\n"
     },
     {
       "capability": "luros-search",
       "job_id": "routine:ai-visibility-check",
       "phase": "schedule",
-      "status": "awaiting-review",
+      "status": "blocked",
       "output_path": null,
-      "run_time": "2026-12-16T09:00:00.000Z",
-      "blocker": "Also needs the browser sign-in before an unattended run is complete. Daily T3 task 'Vibresia Daily Routines' (weekdays 04:00, enabled, next 2026-12-17T04:00:00Z) is the scheduler, chosen by the owner in place of launchd. Its prompt does not name .luros/schedule.json, so which routines it treats as due is unverified until its first run after this change",
-      "scheduler_id": "scheduled-task:0d27f169-ccac-4bab-a60f-9001dff73c48",
-      "cadence": "weekly (48 3 * * 2)",
-      "timezone": "machine local (GMT)",
-      "next_run": "2026-12-17T04:00:00.000Z (next daily run; this routine's own cron decides if it is due)"
+      "run_time": "2026-12-29T03:48:05.148Z",
+      "blocker": "SkillsVault could not read references/onboarding.json: The SkillsVault sign-in is missing or has expired (~/.skillsvault/oauth.json is missing and SKILLSVAULT_TOKEN is not set). For interactive use, run `npx -y @skillsvault-dev/cli login` once. For scheduled or unattended routines, create a skills-only access token at https://skillsvault.dev/app/organisation#tokens and set SKILLSVAULT_TOKEN in this environment.\n",
+      "scheduler_id": "dev.luros.routine.users-sydlawrence-minithlabs-visualiser.ai-visibility-check",
+      "cadence": "weekly",
+      "timezone": "Europe/London",
+      "next_run": "2026-12-22T03:48:00.000Z"
     },
     {
       "capability": "luros-search",
       "job_id": "routine:link-building",
       "phase": "first-run",
-      "status": "complete",
+      "status": "blocked",
       "output_path": "docs/links/outreach.md",
-      "run_time": "2026-12-16T09:00:00.000Z",
-      "blocker": "Nothing sent: a person sends"
+      "run_time": "2026-12-29T03:12:05.606Z",
+      "blocker": "SkillsVault could not read references/onboarding.json: The SkillsVault sign-in is missing or has expired (~/.skillsvault/oauth.json is missing and SKILLSVAULT_TOKEN is not set). For interactive use, run `npx -y @skillsvault-dev/cli login` once. For scheduled or unattended routines, create a skills-only access token at https://skillsvault.dev/app/organisation#tokens and set SKILLSVAULT_TOKEN in this environment.\n"
     },
     {
       "capability": "luros-search",
       "job_id": "routine:link-building",
       "phase": "schedule",
-      "status": "awaiting-review",
+      "status": "blocked",
       "output_path": null,
-      "run_time": "2026-12-16T09:00:00.000Z",
-      "blocker": "Daily T3 task 'Vibresia Daily Routines' (weekdays 04:00, enabled, next 2026-12-17T04:00:00Z) is the scheduler, chosen by the owner in place of launchd. Its prompt was updated on 2026-12-16 to read .luros/schedule.json and to run weekend-cron routines on the next weekday. Unverified until its first run after this change",
-      "scheduler_id": "scheduled-task:0d27f169-ccac-4bab-a60f-9001dff73c48",
-      "cadence": "weekly (12 3 * * 2)",
-      "timezone": "machine local (GMT)",
-      "next_run": "2026-12-17T04:00:00.000Z (next daily run; this routine's own cron decides if it is due)"
+      "run_time": "2026-12-29T03:12:05.606Z",
+      "blocker": "SkillsVault could not read references/onboarding.json: The SkillsVault sign-in is missing or has expired (~/.skillsvault/oauth.json is missing and SKILLSVAULT_TOKEN is not set). For interactive use, run `npx -y @skillsvault-dev/cli login` once. For scheduled or unattended routines, create a skills-only access token at https://skillsvault.dev/app/organisation#tokens and set SKILLSVAULT_TOKEN in this environment.\n",
+      "scheduler_id": "dev.luros.routine.users-sydlawrence-minithlabs-visualiser.link-building",
+      "cadence": "weekly",
+      "timezone": "Europe/London",
+      "next_run": "2026-12-22T03:12:00.000Z"
     },
     {
       "capability": "luros-search",
@@ -169,14 +169,14 @@
       "capability": "luros-search",
       "job_id": "routine:original-statistics",
       "phase": "schedule",
-      "status": "awaiting-review",
+      "status": "complete",
       "output_path": null,
       "run_time": "2026-12-16T09:00:00.000Z",
-      "blocker": "Daily T3 task 'Vibresia Daily Routines' (weekdays 04:00, enabled, next 2026-12-17T04:00:00Z) is the scheduler, chosen by the owner in place of launchd. Its prompt was updated on 2026-12-16 to read .luros/schedule.json and to run weekend-cron routines on the next weekday. Unverified until its first run after this change; monthly cron on the 1st misses a weekend 1st",
-      "scheduler_id": "scheduled-task:0d27f169-ccac-4bab-a60f-9001dff73c48",
-      "cadence": "monthly (52 3 1 * *)",
-      "timezone": "machine local (GMT)",
-      "next_run": "2026-12-17T04:00:00.000Z (next daily run; this routine's own cron decides if it is due)"
+      "blocker": null,
+      "scheduler_id": "dev.luros.routine.users-sydlawrence-minithlabs-visualiser.original-statistics",
+      "cadence": "monthly",
+      "timezone": "Europe/London",
+      "next_run": "2027-01-01T03:52:00.000Z"
     },
     {
       "capability": "luros-search",
@@ -191,36 +191,42 @@
       "capability": "luros-search",
       "job_id": "routine:channel-map",
       "phase": "schedule",
-      "status": "awaiting-review",
+      "status": "complete",
       "output_path": null,
       "run_time": "2026-12-16T09:00:00.000Z",
-      "blocker": "Daily T3 task 'Vibresia Daily Routines' (weekdays 04:00, enabled, next 2026-12-17T04:00:00Z) is the scheduler, chosen by the owner in place of launchd. Its prompt was updated on 2026-12-16 to read .luros/schedule.json and to run weekend-cron routines on the next weekday. Unverified until its first run after this change",
-      "scheduler_id": "scheduled-task:0d27f169-ccac-4bab-a60f-9001dff73c48",
-      "cadence": "quarterly (20 3 1 */3 *)",
-      "timezone": "machine local (GMT)",
-      "next_run": "2026-12-17T04:00:00.000Z (next daily run; this routine's own cron decides if it is due)"
+      "blocker": null,
+      "scheduler_id": "dev.luros.routine.users-sydlawrence-minithlabs-visualiser.channel-map",
+      "cadence": "quarterly",
+      "timezone": "Europe/London",
+      "next_run": "2027-01-01T03:20:00.000Z"
     },
     {
       "capability": "luros-search",
       "job_id": "routine:fact-routing",
       "phase": "first-run",
-      "status": "complete",
-      "output_path": "docs/proof/routes.md",
-      "run_time": "2026-12-16T09:00:00.000Z",
-      "blocker": null
+      "status": "blocked",
+      "output_path": [
+        "docs/proof/runs/2026-12-19.md",
+        "docs/proof/routes.md"
+      ],
+      "run_time": "2026-12-26T03:37:05.861Z",
+      "blocker": "SkillsVault could not read references/onboarding.json: The SkillsVault sign-in is missing or has expired (~/.skillsvault/oauth.json is missing and SKILLSVAULT_TOKEN is not set). For interactive use, run `npx -y @skillsvault-dev/cli login` once. For scheduled or unattended routines, create a skills-only access token at https://skillsvault.dev/app/organisation#tokens and set SKILLSVAULT_TOKEN in this environment.\n"
     },
     {
       "capability": "luros-search",
       "job_id": "routine:fact-routing",
       "phase": "schedule",
-      "status": "awaiting-review",
-      "output_path": null,
-      "run_time": "2026-12-16T09:00:00.000Z",
-      "blocker": "Daily T3 task 'Vibresia Daily Routines' (weekdays 04:00, enabled, next 2026-12-17T04:00:00Z) is the scheduler, chosen by the owner in place of launchd. Its prompt was updated on 2026-12-16 to read .luros/schedule.json and to run a routine whose cron fell on a weekend on the next weekday. Unverified until its first run after this change",
-      "scheduler_id": "scheduled-task:0d27f169-ccac-4bab-a60f-9001dff73c48",
-      "cadence": "weekly (37 3 * * 6)",
-      "timezone": "machine local (GMT)",
-      "next_run": "2026-12-17T04:00:00.000Z (next daily run; this routine's cron fell on a weekend, so it runs on the next weekday)"
+      "status": "blocked",
+      "output_path": [
+        "docs/proof/runs/2026-12-19.md",
+        "docs/proof/routes.md"
+      ],
+      "run_time": "2026-12-26T03:37:05.861Z",
+      "blocker": "SkillsVault could not read references/onboarding.json: The SkillsVault sign-in is missing or has expired (~/.skillsvault/oauth.json is missing and SKILLSVAULT_TOKEN is not set). For interactive use, run `npx -y @skillsvault-dev/cli login` once. For scheduled or unattended routines, create a skills-only access token at https://skillsvault.dev/app/organisation#tokens and set SKILLSVAULT_TOKEN in this environment.\n",
+      "scheduler_id": "dev.luros.routine.users-sydlawrence-minithlabs-visualiser.fact-routing",
+      "cadence": "weekly",
+      "timezone": "Europe/London",
+      "next_run": "2026-12-19T03:37:00.000Z"
     },
     {
       "capability": "luros-conversion",
@@ -456,6 +462,18 @@
       "cadence": "weekly (22 3 * * 0)",
       "timezone": "machine local (GMT)",
       "next_run": "2026-12-17T04:00:00.000Z (next daily run; this routine's cron fell on a weekend, so it runs on the next weekday)"
+    },
+    {
+      "job_id": "routine:guarantee-tracking",
+      "phase": "schedule",
+      "status": "complete",
+      "output_path": null,
+      "run_time": null,
+      "blocker": null,
+      "scheduler_id": "dev.luros.routine.users-sydlawrence-minithlabs-visualiser.guarantee-tracking",
+      "cadence": "daily",
+      "timezone": "Europe/London",
+      "next_run": "2026-12-18T08:17:00.000Z"
     }
   ]
 }

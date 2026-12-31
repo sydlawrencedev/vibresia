@@ -1,0 +1,28 @@
+{
+  "run_id": "0da29da5-30d1-4aec-ae9c-6a5a963a43bc",
+  "capability": "luros-search",
+  "job_id": "routine:ai-visibility-check",
+  "started_at": "2026-12-29T03:48:05.148Z",
+  "status": "blocked",
+  "optimisation": {
+    "strategy_id": null,
+    "capacity_mode": null
+  },
+  "error": "SkillsVault could not read references/onboarding.json: The SkillsVault sign-in is missing or has expired (~/.skillsvault/oauth.json is missing and SKILLSVAULT_TOKEN is not set). For interactive use, run `npx -y @skillsvault-dev/cli login` once. For scheduled or unattended routines, create a skills-only access token at https://skillsvault.dev/app/organisation#tokens and set SKILLSVAULT_TOKEN in this environment.\n",
+  "completed_at": "2026-12-29T03:49:15.788Z",
+  "analytics": {
+    "recorded": true,
+    "telemetry": {
+      "sent": false,
+      "reason": "unconfigured"
+    },
+    "file": "docs/analytics/runs/2026-12.jsonl",
+    "asset_ids": [],
+    "gaps": 7,
+    "dashboard": [
+      "governance/measurements.json",
+      "governance/costs.json"
+    ],
+    "guarantees": 1
+  }
+}

@@ -1,0 +1,136 @@
+{
+  "version": "1.0.0",
+  "updatedISO": "2026-11-23",
+  "decision": ".luros/docs/decisions/0092-criterion-level.md",
+  "readme": "references/cinematic/README.md",
+  "problems": [
+    {
+      "id": "scene-setting",
+      "question": "Where is the piece before anything can happen in it?",
+      "covers": "Scene setting: the place, the frame and the state of the world a scene opens in."
+    },
+    {
+      "id": "pacing",
+      "question": "How long does the piece hold, and where does it change speed?",
+      "covers": "Pacing: the rate at which the piece moves, and the holds that give the rate something to work against."
+    },
+    {
+      "id": "cutting",
+      "question": "Where does the piece change shot, and what does the change do?",
+      "covers": "Cutting: where a shot ends, what replaces it, and what the viewer is asked to carry across."
+    },
+    {
+      "id": "tension",
+      "question": "How is the audience kept expecting something?",
+      "covers": "Tension: how the state of expecting is built, held and released."
+    },
+    {
+      "id": "shot-selection",
+      "question": "What does the camera look at, and what does it refuse to show?",
+      "covers": "Shot selection: the choice of what is in the frame, and the withholding that gives the frame its pull."
+    },
+    {
+      "id": "music-as-tempo",
+      "question": "How does sound set the speed of a scene, or hold it still?",
+      "covers": "Music as scene tempo: the score, the silence and the sound that set the rate a scene runs at."
+    }
+  ],
+  "entries": [
+    {
+      "id": "jaws-the-theme-and-its-silence",
+      "work": "Jaws",
+      "year": 1975,
+      "version": "theatrical release; the score described here is the same across the later releases this source describes",
+      "scene": "the two-note theme across the film, and the silence at the climax",
+      "problems": ["tension", "music-as-tempo", "shot-selection"],
+      "file": "entries/jaws-the-theme-and-its-silence.md",
+      "sources": [
+        {
+          "label": "Wikipedia: Jaws (film), revision 1387221169",
+          "url": "https://en.wikipedia.org/w/index.php?title=Jaws_(film)&oldid=1387221169",
+          "revid": 1387221169,
+          "verifiedISO": "2026-11-23"
+        }
+      ],
+      "rights": "The analysis is the kit's; the film, the score and the recordings are not. No clip, frame, cue, sound or line of dialogue may be reused on the strength of this entry, and anything reused needs its own clearance."
+    },
+    {
+      "id": "blade-runner-the-line-that-survived",
+      "work": "Blade Runner",
+      "year": 1982,
+      "version": "the Final Cut of 2007, the only version over which Ridley Scott retained artistic control",
+      "scene": "Roy Batty's last words, in the rain on the roof",
+      "problems": ["cutting", "tension", "pacing"],
+      "file": "entries/blade-runner-the-line-that-survived.md",
+      "sources": [
+        {
+          "label": "Wikipedia: Tears in rain monologue, revision 1386409507",
+          "url": "https://en.wikipedia.org/w/index.php?title=Tears_in_rain_monologue&oldid=1386409507",
+          "revid": 1386409507,
+          "verifiedISO": "2026-11-23"
+        },
+        {
+          "label": "Wikipedia: Blade Runner, revision 1387117339",
+          "url": "https://en.wikipedia.org/w/index.php?title=Blade_Runner&oldid=1387117339",
+          "revid": 1387117339,
+          "verifiedISO": "2026-11-23"
+        }
+      ],
+      "rights": "The analysis is the kit's; the film, the performance and the words are not. No clip, frame, cue, sound or line of dialogue may be reused on the strength of this entry, and anything reused needs its own clearance. The one line quoted here is quoted to make a point about the writing, and it is not for reuse in a script or a caption."
+    },
+    {
+      "id": "seven-samurai-the-battle-without-music",
+      "work": "Seven Samurai",
+      "year": 1954,
+      "version": "the Japanese release of 26 April 1954, recut before the Venice Film Festival and recut again for the Columbia Pictures release of November 1956",
+      "scene": "the final battle, and the music that is not in it",
+      "problems": ["music-as-tempo", "shot-selection", "cutting", "pacing"],
+      "file": "entries/seven-samurai-the-battle-without-music.md",
+      "sources": [
+        {
+          "label": "Wikipedia: Seven Samurai, revision 1386730307",
+          "url": "https://en.wikipedia.org/w/index.php?title=Seven_Samurai&oldid=1386730307",
+          "revid": 1386730307,
+          "verifiedISO": "2026-11-23"
+        }
+      ],
+      "rights": "The analysis is the kit's; the film, the score and the recordings are not. No clip, frame, cue, sound or line of dialogue may be reused on the strength of this entry, and anything reused needs its own clearance."
+    },
+    {
+      "id": "apocalypse-now-the-air-assault",
+      "work": "Apocalypse Now",
+      "year": 1979,
+      "version": "the 1979 release; the Redux cut of 2001 exists and this entry does not claim to describe it",
+      "scene": "the air assault on the village, with the music on the loudspeakers",
+      "problems": ["tension", "music-as-tempo", "shot-selection"],
+      "file": "entries/apocalypse-now-the-air-assault.md",
+      "sources": [
+        {
+          "label": "Wikipedia: Apocalypse Now, revision 1386750443",
+          "url": "https://en.wikipedia.org/w/index.php?title=Apocalypse_Now&oldid=1386750443",
+          "revid": 1386750443,
+          "verifiedISO": "2026-11-23"
+        }
+      ],
+      "rights": "The analysis is the kit's; the film, the score and the recordings are not. No clip, frame, cue, sound or line of dialogue may be reused on the strength of this entry, and anything reused needs its own clearance."
+    },
+    {
+      "id": "solaris-the-slow-open",
+      "work": "Solaris",
+      "year": 1972,
+      "version": "the 1972 release; the interpretation quoted here is of the 1976 English-language release Roger Ebert reviewed",
+      "scene": "the film's slow arrival, and the set that was built to look lived-in",
+      "problems": ["pacing", "scene-setting", "shot-selection"],
+      "file": "entries/solaris-the-slow-open.md",
+      "sources": [
+        {
+          "label": "Wikipedia: Solaris (1972 film), revision 1386647376",
+          "url": "https://en.wikipedia.org/w/index.php?title=Solaris_(1972_film)&oldid=1386647376",
+          "revid": 1386647376,
+          "verifiedISO": "2026-11-23"
+        }
+      ],
+      "rights": "The analysis is the kit's; the film and the score are not. No clip, frame, cue, sound or line of dialogue may be reused on the strength of this entry, and anything reused needs its own clearance."
+    }
+  ]
+}

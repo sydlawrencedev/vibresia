@@ -1,0 +1,209 @@
+{
+  "_note": "The modules. What a customer buys, and what each module is made of. A module is a piece of work: the jobs (the playbooks and the routines) and the people who run them. The prices live in `content/site.json`, because the price is the site's own fact and the site is where it is quoted; this file is the kit's half, and the module id is what the two halves share. A test holds them together: every module here has a price on the site, every part named here is a part of the kit, and every job the kit does is in exactly one place. The included layer is the small plan every module carries; the add-ons are the rest of the kit, free with any module and sold on their own nowhere, so a module carries only the agents its own jobs need.",
+  "included": {
+    "planning": {
+      "title": "The starter plan",
+      "why": "It is what decides which work to run, so it comes with every module: the positioning the module writes from, the proof library every number it publishes comes from, the routine that keeps those numbers the same on every page, and the channel map that says which lanes are worth the effort. It is small on purpose. The full plan is an add-on, so a module does not carry the whole marketing department.",
+      "jobs": [
+        "playbook:positioning",
+        "playbook:proof-library",
+        "routine:channel-map",
+        "routine:fact-routing"
+      ],
+      "agents": [
+        "gtm-owner",
+        "market-strategy-synthesizer",
+        "icp",
+        "content-brand"
+      ]
+    }
+  },
+  "modules": [
+    {
+      "id": "search",
+      "title": "SEO / GEO",
+      "tagline": "Be found, by the search engine and by the assistant.",
+      "what": "The pages that answer a question, the audit that finds the ones that do not, the harvest that turns a query into a page, the links that say the page is worth citing, and the measurement every later module is judged against.",
+      "lead": "growth",
+      "first_job": "routine:seo-audit",
+      "jobs": [
+        "playbook:seo",
+        "playbook:measurement",
+        "routine:seo-audit",
+        "routine:gsc-keyword-harvesting",
+        "routine:internal-linking",
+        "routine:ai-visibility-check",
+        "routine:link-building",
+        "routine:original-statistics"
+      ],
+      "agents": [
+        "growth"
+      ]
+    },
+    {
+      "id": "social",
+      "title": "Social Content",
+      "tagline": "Be known, on the channels nobody pays for.",
+      "what": "The week of posts and the video it is made of, the rooms the project is in, and the creators whose audience already has the problem.",
+      "lead": "content-brand",
+      "first_job": "routine:social-week",
+      "jobs": [
+        "playbook:social",
+        "playbook:creators",
+        "playbook:events",
+        "playbook:video",
+        "routine:social-week",
+        "routine:founder-voice",
+        "routine:video-pipeline",
+        "routine:community-review"
+      ],
+      "agents": [
+        "content-brand",
+        "storyteller",
+        "community-lead",
+        "publicist",
+        "motion-designer",
+        "motion-editor",
+        "voice-over-artist"
+      ]
+    },
+    {
+      "id": "ads",
+      "title": "Paid Media",
+      "tagline": "Buy attention, and know what it cost.",
+      "what": "The plan, the account structure, the budget split, the creative, the weekly reading of what the campaigns actually cost, and the queue that turns a test verdict into the next set of concepts.",
+      "lead": "paid-media",
+      "first_job": "playbook:ad-creative",
+      "jobs": [
+        "playbook:ads",
+        "playbook:ad-creative",
+        "routine:paid-media-review",
+        "routine:creative-queue"
+      ],
+      "agents": [
+        "paid-media"
+      ]
+    },
+    {
+      "id": "conversion",
+      "title": "Conversion Optimisation",
+      "tagline": "Turn the visit into the customer.",
+      "what": "The offer, the page, the form, the signup, the first run, and the launch that points at all of it. The measurement of what each one does and the test that changes it.",
+      "lead": "growth",
+      "first_job": "playbook:offers",
+      "jobs": [
+        "playbook:conversion",
+        "playbook:homepage",
+        "playbook:delight",
+        "playbook:launch",
+        "playbook:waitlist",
+        "playbook:offers",
+        "routine:conversion-rate-optimisation",
+        "routine:organic-conversion-review"
+      ],
+      "agents": [
+        "growth",
+        "design-delight"
+      ]
+    },
+    {
+      "id": "lifecycle",
+      "title": "Lifecycle Marketing",
+      "tagline": "Keep the customers you already have.",
+      "what": "The journey a customer actually takes, the step where they leave, how many are still here week by week, the list it writes to and the messages it sends, the review programme that proves the product is worth saying, and the referral loop that turns a happy customer into the next one.",
+      "lead": "customer-performance",
+      "first_job": "routine:customer-journey-review",
+      "jobs": [
+        "routine:customer-journey-review",
+        "routine:referral-review",
+        "routine:review-presence",
+        "routine:newsletter-review",
+        "routine:sms-review"
+      ],
+      "agents": [
+        "customer-performance",
+        "content-brand"
+      ]
+    },
+    {
+      "id": "distribution",
+      "title": "3rd Party Distribution",
+      "tagline": "Reach other people's audiences.",
+      "what": "The partners whose audience overlaps the project's, the joint campaigns, the store listing, and the files an assistant reads when it looks for a product to recommend.",
+      "lead": "partnerships",
+      "first_job": "routine:partner-prospecting",
+      "jobs": [
+        "playbook:co-marketing",
+        "playbook:app-store",
+        "playbook:agent-surfaces",
+        "routine:partner-prospecting",
+        "routine:agent-surface-check"
+      ],
+      "agents": [
+        "partnerships"
+      ]
+    }
+  ],
+  "store": {
+    "name": "SkillsVault",
+    "origin": "https://skillsvault.dev",
+    "catalogue": "https://skillsvault.dev/publishers/minith-labs",
+    "signIn": "https://skillsvault.dev/signin",
+    "createAccount": "https://skillsvault.dev/signup",
+    "packageFor": "https://skillsvault.dev/capabilities/luros-{id}",
+    "steps": [
+      "Ask your AI assistant to install luros.app. It reads luros.app/install.md.",
+      "Choose the modules you want. Marketing Plan and Engineering come free with any of them, and you are never asked to subscribe to those two.",
+      "Sign in to SkillsVault once, in the browser the installer opens.",
+      "Start the seven-day trial, or subscribe, for any module you do not hold yet. Then tell your assistant you are done.",
+      "Your assistant installs them and follows each one's SKILL.md: it says what to set up first and what to run."
+    ],
+    "cli": "@skillsvault-dev/cli@0.9.1",
+    "subscribe": "https://skillsvault.dev/subscribe?capabilities={slugs}"
+  },
+  "addons": [
+    {
+      "id": "plan",
+      "title": "Marketing Plan",
+      "tagline": "Run the module as a marketing department, not a pile of tasks.",
+      "what": "The go-to-market plan, the marketing department with a job description on every role and a reporting line that reaches somebody, the ledger that says which channel paid for itself, the scanner that watches the market, and the people who make the calls nobody else is set up to make.",
+      "why": "It is the layer above the modules. A founder running one module does not need fourteen agents to run it; a founder running three wants somebody deciding between them.",
+      "lead": "gtm-owner",
+      "jobs": [
+        "playbook:gtm-plan",
+        "playbook:marketing-department",
+        "routine:channel-ledger",
+        "routine:ongoing-market-scanner"
+      ],
+      "agents": [
+        "ceo",
+        "product-manager",
+        "biz-ops",
+        "business-experimenter"
+      ]
+    },
+    {
+      "id": "engineering",
+      "title": "Engineering",
+      "tagline": "Keep the kit safe on a site somebody cares about.",
+      "what": "The exploratory test before a release, the issue triage that turns a report into a fix, the daily error check, the security advisory check, and the engineering agents that run them.",
+      "why": "None of it is marketing work, and none of the module jobs needs it to run. It is what a team that ships the site from the same project wants beside the marketing.",
+      "lead": "tech-team",
+      "jobs": [
+        "routine:dogfood-testing",
+        "routine:github-issue-triage",
+        "routine:posthog-error-check",
+        "routine:security-advisory-check"
+      ],
+      "agents": [
+        "cto",
+        "tech-team",
+        "devops",
+        "frontend-engineer",
+        "security-researcher",
+        "test-manager",
+        "version-control"
+      ]
+    }
+  ]
+}

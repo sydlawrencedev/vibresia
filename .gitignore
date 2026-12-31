@@ -72,3 +72,19 @@ ops/seo/pulse/data/
 .npm-cache/
 .codex/
 .skillsvault/written.json
+
+# Luros: the run logs and the per-machine install state.
+#
+# .luros/logs/ is rewritten by every served routine run, and nothing reads it
+# back - it is the runner's own trace, not a record of anything. The same is
+# true of the seo-audit's scratch directory.
+#
+# .luros/harness-applied.json and .luros/schedules.json are per-machine the
+# way .agents/.kitstate.json is: the first records the hash of the harness
+# that is installed here, the second records this machine's absolute path and
+# the moment the schedule was installed. Both are rewritten on install and
+# sync, and neither belongs in the repository.
+.luros/logs/
+.luros/harness-applied.json
+.luros/schedules.json
+.seo-audit-tmp/

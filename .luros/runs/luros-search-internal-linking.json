@@ -1,0 +1,27 @@
+{
+  "run_id": "995797c9-d8c0-4bb5-a691-ae99e1b97081",
+  "capability": "luros-search",
+  "job_id": "routine:internal-linking",
+  "started_at": "2026-12-28T03:05:00.537Z",
+  "status": "blocked",
+  "error": "stuck_reservation",
+  "blockers": [
+    "stuck_reservation"
+  ],
+  "completed_at": "2026-12-28T03:05:00.547Z",
+  "analytics": {
+    "recorded": true,
+    "telemetry": {
+      "sent": false,
+      "reason": "unconfigured"
+    },
+    "file": "docs/analytics/runs/2026-12.jsonl",
+    "asset_ids": [],
+    "gaps": 7,
+    "dashboard": [
+      "governance/measurements.json",
+      "governance/costs.json"
+    ],
+    "guarantees": 1
+  }
+}

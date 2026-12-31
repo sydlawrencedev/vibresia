@@ -1,0 +1,73 @@
+# Market scanning: atomic facts
+
+- id: market-scan-001
+  fact: "Trustpilot is unreachable from this environment. Every route returns HTTP 403 with a 991-byte bot challenge, including the www and uk review pages, the ?stars=1 filter, the web fetch tool, and api.trustpilot.com/v1/business-units/find. No Trustpilot review count can be reported as real."
+  category: status
+  timestamp: "2026-11-12"
+  source: "2026-11-12"
+  status: active
+  superseded_by: null
+  related_entities:
+    - projects/market-scanning
+  last_accessed: "2026-11-12"
+  access_count: 1
+
+- id: market-scan-002
+  fact: "The App Store review RSS feed returns HTTP 200 with zero review entries for every app tried, and Apple's customer-reviews API returns HTTP 401 without a bearer token. The App Store web review page is the working route, and it serves Apple's 'most helpful' set per app rather than the complete dated list."
+  category: status
+  timestamp: "2026-11-12"
+  source: "2026-11-12"
+  status: active
+  superseded_by: null
+  related_entities:
+    - projects/market-scanning
+  last_accessed: "2026-11-12"
+  access_count: 1
+
+- id: market-scan-003
+  fact: "The plain App Store review URL and the &platform=mac variant of the same app serve different reviews, because the 'most helpful' set rotates. The Vythm VJ page with &platform=mac carries a 23 June 2023 1-star review that the plain URL does not show. Every quote in a scan must be verified against the live page at the URL given."
+  category: status
+  timestamp: "2026-11-12"
+  source: "2026-11-12"
+  status: active
+  superseded_by: null
+  related_entities:
+    - projects/market-scanning
+  last_accessed: "2026-11-12"
+  access_count: 1
+
+- id: market-scan-004
+  fact: "A theme must repeat three or more times inside the 30-day window to become a page brief. A theme with seven complaints across all time and one inside the window counts as one. On 12 November 2026 the paywall theme had exactly one in-window review (LIQUIDWAVE, 24 October) and the breaks-and-controls theme had two (both Prism), so no review-theme brief was written."
+  category: milestone
+  timestamp: "2026-11-12"
+  source: "2026-11-12"
+  status: active
+  superseded_by: null
+  related_entities:
+    - projects/market-scanning
+  last_accessed: "2026-11-12"
+  access_count: 1
+
+- id: market-scan-005
+  fact: "The Discord webhook is a Worker secret and cannot be read from a scan session. There is no .dev.vars in the checkout. The Discord API is reachable from the network, so the route is a missing secret, not a blocked network. The routine's fallback is the five-line paste-and-send block at the end of the scan file."
+  category: status
+  timestamp: "2026-11-12"
+  source: "2026-11-12"
+  status: active
+  superseded_by: null
+  related_entities:
+    - projects/market-scanning
+  last_accessed: "2026-11-12"
+  access_count: 1
+
+- id: market-scan-006
+  fact: "The routine's coverage check is 'git grep -il \"<topic>\" origin/main'. A session with no shell cannot run it, and the repository's grep tool over the working tree is the same sweep minus the commit scoping. The difference must be stated in the scan file rather than hidden, and the closing command recorded."
+  category: status
+  timestamp: "2026-11-12"
+  source: "2026-11-12"
+  status: active
+  superseded_by: null
+  related_entities:
+    - projects/market-scanning
+  last_accessed: "2026-11-12"
+  access_count: 1

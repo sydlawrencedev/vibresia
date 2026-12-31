@@ -1,0 +1,8 @@
+{
+  "id": "update",
+  "label": "Update Luros in this project",
+  "state": "needs_review",
+  "detail": "Managed files were refreshed. Local edits and removed kit files were preserved. sync: kept 75 file(s), not overwritten Review: .opencode/agents/biz-ops.md (modified since the kit wrote it), .opencode/agents/business-experimenter.md (modified since the kit wrote it), .opencode/agents/ceo.md (modified since the kit wrote it), .opencode/agents/community-lead.md (modified since the kit wrote it), .opencode/agents/content-brand.md (modified since the kit wrote it), .opencode/agents/cto.md (modified since the kit wrote it), .opencode/agents/customer-performance.md (modified since the kit wrote it), .opencode/agents/design-delight.md (modified since the kit wrote it), .opencode/agents/devops.md (modified since the kit wrote it), .opencode/agents/frontend-engineer.md (modified since the kit wrote it), .opencode/agents/growth.md (modified since the kit wrote it), .opencode/agents/gtm-owner.md (modified since the kit wrote it)",
+  "code": 1,
+  "at": "2026-12-19T17:57:58.014Z"
+}

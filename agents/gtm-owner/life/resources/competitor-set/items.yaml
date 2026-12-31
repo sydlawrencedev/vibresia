@@ -1,0 +1,49 @@
+# Competitor set: atomic facts
+
+- id: competitor-set-001
+  fact: "LIQUIDWAVE (Appnics LLC) is a free Mac music visualiser launched 13 September 2026, 70+ curated scenes in ten styles, system-audio capture with no virtual driver, macOS 14.2+ on Apple silicon and Intel, also shipping for Windows, Linux, iOS, iPad and Android. Free download with two scenes; the rest is US$34.99 once on the direct download, or US$39.99 once / US$19.99 a year on the App Store. It is the closest thing to Vibresia in product shape and was not on the competitor set as of 12 November 2026."
+  category: status
+  timestamp: "2026-11-12"
+  source: "2026-11-12"
+  status: active
+  superseded_by: null
+  related_entities:
+    - resources/competitor-set
+  last_accessed: "2026-11-12"
+  access_count: 1
+
+- id: competitor-set-002
+  fact: "Fosfora (kevinraymond) is a free, open-source, cross-platform music visualiser and VJ engine launched 26 February 2026. 58 effects, MIDI, OSC, Syphon, Spout, NDI and virtual camera output, signed and notarised on macOS. It needs BlackHole on macOS for system audio. It was not on the competitor set as of 12 November 2026."
+  category: status
+  timestamp: "2026-11-12"
+  source: "2026-11-12"
+  status: active
+  superseded_by: null
+  related_entities:
+    - resources/competitor-set
+  last_accessed: "2026-11-12"
+  access_count: 1
+
+- id: competitor-set-003
+  fact: "A page cannot name a price or a platform that is not in a record in content/data/competitors.json. A new competitor needs both a line in docs/competitors.md and a sourced record with price, platform, licence and a verified date before any page may mention it."
+  category: status
+  timestamp: "2026-11-12"
+  source: "2026-11-12"
+  status: active
+  superseded_by: null
+  related_entities:
+    - resources/competitor-set
+  last_accessed: "2026-11-12"
+  access_count: 1
+
+- id: competitor-set-004
+  fact: "Synesthesia's price is US$199 once for Standard and US$399 once for Pro, against synesthesia.live/pricing. arkestra.app quotes US$129 to US$259 and is wrong. RenderWave ships 85 shaders, not the 73 arkestra.app claims. These are guardrails: if copy picks up a secondary figure, correct it against the maker's own page."
+  category: status
+  timestamp: "2026-11-12"
+  source: "2026-11-12"
+  status: active
+  superseded_by: null
+  related_entities:
+    - resources/competitor-set
+  last_accessed: "2026-11-12"
+  access_count: 1

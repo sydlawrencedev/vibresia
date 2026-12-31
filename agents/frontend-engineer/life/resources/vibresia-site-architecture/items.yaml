@@ -1,0 +1,179 @@
+- id: site-001
+  fact: "site/_partials/nav.html and site/_partials/footer.html are the single source of truth for the shared chrome. python3 scripts/inject-chrome.py rewrites every page's chrome:nav and chrome:footer regions from them, and --check fails the build if any page has drifted. The blog, comparison and share pages are changed by editing the partial and re-running the script, never by hand."
+  category: milestone
+  timestamp: "2026-11-17"
+  source: "2026-11-17"
+  status: active
+  superseded_by: null
+  related_entities:
+    - projects/windows-download-site
+  last_accessed: "2026-11-17"
+  access_count: 2
+
+- id: site-002
+  fact: "Deferred scripts run in document order, and the order of the footer scripts is load-bearing: downloads.js must come before mobile.js. mobile.js remembers each button's label so it can put it back when the visitor is not on a phone, and it takes that label from the button as it finds it. The other way round it remembers 'Download for Mac' and puts that back on a Windows desktop. scripts/inject-chrome.py fails a page that loads them the other way round."
+  category: milestone
+  timestamp: "2026-11-17"
+  source: "2026-11-17"
+  status: active
+  superseded_by: null
+  related_entities:
+    - projects/windows-download-site
+  last_accessed: "2026-11-17"
+  access_count: 2
+
+- id: site-003
+  fact: "site/downloads.js detects the visitor's platform and changes every [data-install] button. It preserves the link's query string, because the src on the link is which button was pressed and the analytics read it."
+  category: milestone
+  timestamp: "2026-11-17"
+  source: "2026-11-17"
+  status: active
+  superseded_by: null
+  related_entities:
+    - projects/windows-download-site
+  last_accessed: "2026-11-17"
+  access_count: 1
+
+- id: site-004
+  fact: "site/analytics.js appends '&seen=0' to every a[href*='/download'] link, which matches /download/windows as well as /download. It runs after the footer, so the platform detection has already chosen the route by the time the parameter is added."
+  category: milestone
+  timestamp: "2026-11-17"
+  source: "2026-11-17"
+  status: active
+  superseded_by: null
+  related_entities:
+    - projects/windows-download-site
+  last_accessed: "2026-11-17"
+  access_count: 1
+
+- id: site-005
+  fact: "scripts/check-links.mjs has a WORKER_ROUTES list of the paths the Worker answers rather than a file in site/. A new Worker route has to be added to it, or the link check reads the link as a link to nowhere and fails the build."
+  category: milestone
+  timestamp: "2026-11-17"
+  source: "2026-11-17"
+  status: active
+  superseded_by: null
+  related_entities:
+    - projects/windows-download-site
+  last_accessed: "2026-11-17"
+  access_count: 1
+
+- id: site-006
+  fact: "The site's scripts are plain classic browser scripts with no bundler and no module loader, and there is no DOM library in the repository. A script that needs unit testing leaves its API on globalThis, and the Node test imports the file for its side effect and reads the API off the global."
+  category: milestone
+  timestamp: "2026-11-17"
+  source: "2026-11-17"
+  status: active
+  superseded_by: null
+  related_entities:
+    - projects/windows-download-site
+  last_accessed: "2026-11-17"
+  access_count: 1
+
+- id: site-007
+  fact: "An iPhone's user agent says 'like Mac OS X', so a platform check that matches Macintosh or Mac OS X alone calls a phone a Mac. The phone check has to come first, or a phone is handed a package it cannot install."
+  category: milestone
+  timestamp: "2026-11-17"
+  source: "2026-11-17"
+  status: active
+  superseded_by: null
+  related_entities:
+    - projects/windows-download-site
+  last_accessed: "2026-11-17"
+  access_count: 1
+
+- id: site-008
+  fact: "The download button attribute contract: data-install means 'this is a download button, its route changes to match the visitor's platform'. data-install-platform means 'its text IS a platform label, so the text may be rewritten too'. A button with only data-install is an editorial CTA and keeps its words. The search pages say 'Try Vibresia free with Spotify', which is the page's editorial point and is still true on Windows, so it must not be rewritten into 'Download for Windows'."
+  category: milestone
+  timestamp: "2026-11-17"
+  source: "2026-11-17"
+  status: active
+  superseded_by: null
+  related_entities:
+    - projects/windows-download-site
+  last_accessed: "2026-11-17"
+  access_count: 2
+
+- id: site-009
+  fact: "The site names its packages by its own routes (/download and /download/windows) and never by a GitHub asset URL. The Worker holds the one copy of a release asset URL, so a release republished under a new tag changes one constant rather than the page and the Worker at once. A copy on the page goes stale the day the release moves, and a stale copy points at a file that is not there."
+  category: milestone
+  timestamp: "2026-11-17"
+  source: "2026-11-17"
+  status: active
+  superseded_by: null
+  related_entities:
+    - projects/windows-download-site
+  last_accessed: "2026-11-17"
+  access_count: 2
+
+- id: site-010
+  fact: "The dataset pages under site/stats/data/ were left out of scripts/inject-chrome.py's page list, so their footer was a hand-maintained copy that had drifted: it worked, and it was the one place on the site whose download button never learned about the Windows package. They are on the list now. A page being off the list is not a way of saying it does not need the shared chrome."
+  category: milestone
+  timestamp: "2026-11-17"
+  source: "2026-11-17"
+  status: active
+  superseded_by: null
+  related_entities:
+    - projects/windows-download-site
+  last_accessed: "2026-11-17"
+  access_count: 1
+
+- id: site-011
+  fact: "The download script is loaded from the shared footer, not the nav. The footer is where mobile.js already lives, and the two have to load in that order. site/_partials/nav.html does not change and does not need to."
+  category: milestone
+  timestamp: "2026-11-17"
+  source: "2026-11-17"
+  status: active
+  superseded_by: null
+  related_entities:
+    - projects/windows-download-site
+  last_accessed: "2026-11-17"
+  access_count: 1
+
+- id: site-012
+  fact: "scripts/check-windows-release.py resolves the configured Windows asset URL against GitHub and fails when the release is not published, has no such asset, is a draft, is not a prerelease, or is tagged with a version other than VisualiserWindows/VERSION. It reads the URL out of worker/index.js rather than holding a copy, and it runs in the release script rather than the pull-request gate because it needs the network."
+  category: milestone
+  timestamp: "2026-11-17"
+  source: "2026-11-17"
+  status: active
+  superseded_by: null
+  related_entities:
+    - projects/windows-download-site
+  last_accessed: "2026-11-17"
+  access_count: 1
+
+- id: site-013
+  fact: "The structured FAQ and the visible FAQ have to agree word for word. site/index.test.js compares them both ways round. Three answers had drifted when the copy was rewritten for two platforms: the question was the same on both sides, so nothing noticed."
+  category: milestone
+  timestamp: "2026-11-17"
+  source: "2026-11-17"
+  status: active
+  superseded_by: null
+  related_entities:
+    - projects/windows-download-site
+  last_accessed: "2026-11-17"
+  access_count: 1
+
+- id: site-014
+  fact: "A download posts nothing to Discord. The Worker sends a gallery announcement and a crash report, and nothing else; site/privacy.html and README.md say so, and their tests read the Worker's own source to check the prose and the Worker agree."
+  category: milestone
+  timestamp: "2026-11-17"
+  source: "2026-11-17"
+  status: active
+  superseded_by: null
+  related_entities:
+    - projects/windows-download-site
+  last_accessed: "2026-11-17"
+  access_count: 2
+
+- id: site-015
+  fact: "A tracked click sends the platform with the event when the element has one. site/downloads.js puts data-platform on every [data-install] button it changes, and the explicit chooser links carry it in the markup, because a link that says 'Windows beta' knows what it is offering whether or not any JavaScript ran. The property is only sent when the element has one: a click on the coffee button was not for a platform."
+  category: milestone
+  timestamp: "2026-11-17"
+  source: "2026-11-17"
+  status: active
+  superseded_by: null
+  related_entities:
+    - projects/windows-download-site
+  last_accessed: "2026-11-17"
+  access_count: 1
