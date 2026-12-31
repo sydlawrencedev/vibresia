@@ -9,6 +9,41 @@ addresses, no personal data.
 
 ---
 
+## 2026-12-31: weekly CRO check
+
+### Data health
+
+Read at 2026-12-31 about 05:15 UTC. Windows are pinned: 7 days from 2026-12-24 00:00:00 to 2026-12-31 00:00:00, and 28 days from 2026-12-03 00:00:00 to 2026-12-31 00:00:00. Filter: `properties.$lib = 'vibresia-web'`. Visit event: `$pageview` on `properties.path`. Conversion for a rate: `download_clicked`, because `download_requested` uses one distinct id (`downloads`) and counts every fetch of the public download URL.
+
+7 days: 585 pageviews from 472 people, 43 download clicks from 38 people, 5 install-command copies, 596 worker `download_requested` events. 28 days: 2,599 pageviews from 2,183 people, 174 download clicks from 143 people, 10 install-command copies, 2,277 worker events.
+
+The worker count is not a person rate. Clicks are the rate used below. No download target is set in `agents/growth/NOTES.md`, so this run is compared with the 11 November baseline (236 worker downloads, 30 browser clicks, over 28 days to that date) only as a level, not as a pass or fail against a goal. Browser clicks are higher than that baseline. Worker events are higher too, and still include non-download fetches.
+
+### Page types, 7 days, browser clicks over visits
+
+| Type | Visits | Clicks | People who clicked | Rate |
+|---|---|---|---|---|
+| Home `/` | 134 | 37 | 32 | 27.6% |
+| Share `/share/*` and `/s/*` | 173 | 1 | 1 | 0.6% |
+| Comparison `/comparison*` | 124 | 0 | 0 | 0% |
+| Blog `/blog/*` | 76 | 5 | 5 | 6.6% |
+| Gallery `/vibescapes` | 55 | 0 | 0 | 0% |
+| Other | 23 | 0 | 0 | 0% |
+
+Bottom of the set with enough visits to read: comparison (0 of 124) and gallery (0 of 55). Share is next, at 1 of 173. A copy change across the comparison template is a template-level change, so it stays a proposal and is not shipped. The 1 December title cooldown ended on 29 December, and no query cleared a ship bar in the harvest, so no title was rewritten from this check either.
+
+The same proposal as 17 December and 24 December still stands: one download call to action at the end of a comparison verdict, written by content-brand, judged on comparison landing sessions with a download click, over 28 days, and blocked until crawler traffic can be separated. No page was edited. SHIP=none.
+
+## Organic acquisition
+
+Search Console, 4 December to 31 December: 117 clicks, 4,118 impressions, CTR 2.84%, average position 10.92. Latest complete date 2026-12-31. Page dimension: 76 pages.
+
+28-day pageviews whose referrer looks like a search engine: google.com 204, duckduckgo.com 26, bing.com 10, www.bing.com 6, yandex.com 5, gemini.google.com 4, yandex.ru 4, search.brave.com 3, plus one each for cn.bing.com, www.google.de, and search.yahoo.com. People with at least one of those pageviews, by the path of that pageview: home 131, comparison 53, blog 37, share 13, gallery 1. Among those people, a `download_clicked` anywhere in the window landed on home for 74 people, blog for 7, comparison for 3, share for 1, and gallery for 1. That is not a landing-page rate. A person can arrive from search and click download on a later page. No non-home type has 10 of those clicks. Home is mostly the brand query. The queue is empty. Insufficient signal.
+
+Search numbers and analytics numbers are not divided into one rate.
+
+---
+
 ## 2026-12-24: weekly CRO check
 
 ### Data health
