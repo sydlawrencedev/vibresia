@@ -22,6 +22,7 @@ the page rather than republishing under a new path.
 
 | Metric | Question it answers | Status |
 |---|---|---|
+| Which built-in scene people use | Of people who changed scene, which vibescape did they use? | Draft 2027-01-01, not published. Needs the owner's sign-off. `drafts/2027-01-which-scene.md`. Cohort 214 people, 2026-10-01 to 2027-01-01. |
 
 ## Sign-off
 

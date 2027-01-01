@@ -4,7 +4,7 @@ The set of products Vibresia is compared against, and what each one is. The
 market scanner checks this list for new entrants and the harvest uses it to
 decide which comparisons are worth writing.
 
-Last reviewed: 24 December 2026. Derived from the comparison pages that exist
+Last reviewed: 1 January 2027. Derived from the comparison pages that exist
 in `site/comparison/`, plus competitors the market scanner has flagged.
 
 ## Direct competitors
@@ -25,7 +25,8 @@ a Mac.
 | MilkDrop | Free, open source | Free for any use, with no output cap and no licence tiers. |
 | NestDrop | Free, open source | The NestDrop competitor page. |
 | LUME | Free, system-audio visualiser | Imaginando, announced 10 December 2026. macOS 14.2 or later and Windows. Listens to system output. Fourteen visuals. No comparison page yet: brand search is under 20 impressions a month. |
-| SoundVisualizer | Free, system-audio visualiser | CaYaDev, version 4.0.1 released 11 December 2026. Windows, Apple silicon Mac, Linux, and Android. Listens to system output. No comparison page yet: no disclosed brand query in the 28-day export ending 2026-12-22. |
+| SoundVisualizer | Free, system-audio visualiser | CaYaDev, version 4.0.1 released 11 December 2026. Windows, Apple silicon Mac, Linux, and Android. Listens to system output. No comparison page yet: no disclosed brand query in the 28-day export ending 2027-01-01. |
+| Audiolume | Free, with a one-time unlock | TADOO LLC. Mac App Store listing read 1 January 2027, version 1.3.3 dated 6 December 2026. Full-screen visuals for whatever the Mac is playing. Six visualisers free, the rest one in-app purchase. System audio needs macOS 15.2 or later. No comparison page yet: no disclosed "audiolume" query in the export ending 2027-01-01. |
 | VVVV | Paid | Live visuals and installations. |
 | Houdini | Paid | Procedural 3D, heavy for this job. |
 | Blender | Free and open source | The Blender comparison page. |
